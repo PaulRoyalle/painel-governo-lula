@@ -1,0 +1,74 @@
+{
+  "_leia": "Comparativo prometido x implementado da reforma tributária do consumo. Cada item: o que foi prometido (com fonte e data) e o que está sendo implementado (com fonte e data). situacao: dentro | acima | abaixo | pendente. Os números de carga tributária anual ficam em manuais.json (carga_tributaria).",
+  "resumo": "A reforma do consumo começa a ser cobrada em 2027 (CBS). A promessa central foi neutralidade: trocar cinco tributos por IBS e CBS sem aumentar a carga, com teto de 26,5% para a soma das alíquotas de referência.",
+  "itens": [
+    {
+      "id": "aliquota-referencia",
+      "tema": "Alíquota de referência total (IBS + CBS)",
+      "prometido": {
+        "valor": 26.5,
+        "texto": "Fazenda estimou 26,5% (8,8% CBS + 17,7% IBS); a LC 214/2025 fixou 26,5% como teto.",
+        "fonte": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/apresentacoes/2024/abril/2024-04-24_Regulamentacao-da-Reforma-Tributaria.pdf",
+        "data": "2024-04-24"
+      },
+      "implementado": {
+        "valor": 27.91,
+        "texto": "Comitê Gestor do IBS usou 27,91% (18,70% IBS + 9,21% CBS) como estimativa para projetar a arrecadação de 2027. Não é a alíquota definitiva.",
+        "fonte": "https://fenacon.org.br/reforma-tributaria/comite-gestor-estima-aliquota-do-iva-em-2791-acima-do-teto-previsto-na-reforma-tributaria/",
+        "data": "2026-07-29"
+      },
+      "unidade": "%",
+      "situacao": "acima",
+      "nota": "Se a estimativa oficial passar de 26,5%, a lei manda o Executivo enviar ao Congresso um projeto com medidas para reduzir a alíquota; não há corte automático."
+    },
+    {
+      "id": "cbs-2027",
+      "tema": "Alíquota da CBS em 2027",
+      "prometido": {
+        "valor": 11.3,
+        "texto": "Cálculo do TCU para manter a arrecadação federal (neutralidade).",
+        "fonte": "https://www.spacemoney.com.br/economia/legislacao/cae-aprova-cbs-10-5-2027/",
+        "data": "2026-12-09"
+      },
+      "implementado": {
+        "valor": 10.5,
+        "texto": "Senado fixou 10,5% por resolução, com premissas de menor sonegação e só 2024 como ano-base. Alíquota média efetiva estimada: 7,1% numa cesta de consumo das famílias.",
+        "fonte": "https://www.cnnbrasil.com.br/economia/comissao-do-senado-aprova-aliquota-de-105-para-cbs-em-2027/",
+        "data": "2026-12-09"
+      },
+      "unidade": "%",
+      "situacao": "abaixo"
+    },
+    {
+      "id": "cronograma",
+      "tema": "Início da cobrança da CBS em 2027",
+      "prometido": {
+        "texto": "2026 como ano de teste; CBS cobrada a partir de 2027; transição completa até 2033.",
+        "fonte": "https://www12.senado.leg.br/noticias/destaques/reforma-tributaria/",
+        "data": "2026-01-02"
+      },
+      "implementado": {
+        "texto": "Entidades empresariais e a OAB pediram adiamento ao STF; Toffoli rejeitou os pedidos e manteve a cobrança da CBS em 2027.",
+        "fonte": "https://exame.com/arquivo/reforma-tributaria-especial/",
+        "data": "2026-12-16"
+      },
+      "situacao": "dentro"
+    },
+    {
+      "id": "neutralidade",
+      "tema": "Neutralidade: a carga total não sobe",
+      "prometido": {
+        "texto": "Alíquotas calculadas para preservar a arrecadação, sem aumentar a carga.",
+        "fonte": "https://legis.senado.leg.br/sdleg-getter/documento?dm=9861594",
+        "data": null
+      },
+      "implementado": {
+        "texto": "Só será medível a partir de 2027. A carga bruta já estava em recorde em 2025 (32,4% do PIB), puxada por Imposto de Renda e IOF, não pela reforma do consumo.",
+        "fonte": "https://www.infomoney.com.br/?p=3288224",
+        "data": "2026-04-10"
+      },
+      "situacao": "pendente",
+      "indicador": "carga_tributaria"
+    }
+  ]
+}

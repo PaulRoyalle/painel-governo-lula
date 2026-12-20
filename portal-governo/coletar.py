@@ -81,7 +81,13 @@ SGS = [
     ("desemprego", 24369, "Taxa de desemprego (PNAD Contínua)", "%", "mensal", "baixo"),
     ("divida_bruta", 13762, "Dívida bruta do governo geral", "% do PIB", "mensal", "baixo"),
     ("dolar", 1, "Dólar (PTAX compra)", "R$", "diaria", "neutro"),
+    ("endividamento", 29037, "Endividamento das famílias", "% da renda anual", "mensal", "baixo"),
+    ("endividamento_sem_casa", 29038, "Endividamento das famílias sem financiamento imobiliário", "% da renda anual", "mensal", "baixo"),
+    ("comprometimento", 29034, "Renda comprometida com dívidas", "% da renda", "mensal", "baixo"),
+    ("inadimplencia_pf", 21112, "Inadimplência das pessoas físicas (atraso > 90 dias)", "% da carteira", "mensal", "baixo"),
 ]
+GRUPO_SGS = {"endividamento": "familias", "endividamento_sem_casa": "familias",
+             "comprometimento": "familias", "inadimplencia_pf": "familias"}
 
 def sgs(codigo, diaria):
     ini = "01/01/2019" if not diaria else "01/01/2023"
@@ -139,7 +145,12 @@ BANCO_MUNDIAL = [
     ("gini", "SI.POV.GINI", "Índice de Gini (desigualdade)", "índice", "baixo"),
     ("subalimentacao", "SN.ITK.DEFC.ZS", "Subalimentação (FAO)", "% da população", "baixo"),
     ("pib_per_capita", "NY.GDP.PCAP.KD", "PIB per capita", "US$ constantes", "alto"),
+    ("pobreza_aprendizagem", "SE.LPV.PRIM", "Pobreza de aprendizagem (crianças de 10 anos que não leem um texto simples)", "%", "baixo"),
+    ("capital_humano", "HD.HCI.OVRL", "Índice de Capital Humano (Banco Mundial)", "0 a 1", "alto"),
+    ("alfabetizacao_adultos", "SE.ADT.LITR.ZS", "Alfabetização de adultos", "% (15 anos ou mais)", "alto"),
 ]
+GRUPO_BM = {"pib_per_capita": "economia", "pobreza_aprendizagem": "educacao",
+            "capital_humano": "educacao", "alfabetizacao_adultos": "educacao"}
 
 def banco_mundial(codigo):
     url = f"https://api.worldbank.org/v2/country/BRA/indicator/{codigo}?format=json&per_page=60"
@@ -162,7 +173,7 @@ def coletar_indicadores(antigo):
             ind[id_] = dict(velhos[id_], aviso="fonte indisponível na última coleta")
     for id_, cod, nome, un, per, melhor in SGS:
         log(f"SGS {cod} {nome}")
-        guardar(id_, {"nome": nome, "unidade": un, "melhor": melhor, "grupo": "economia",
+        guardar(id_, {"nome": nome, "unidade": un, "melhor": melhor, "grupo": GRUPO_SGS.get(id_, "economia"),
                       "fonte": f"Banco Central, SGS {cod}",
                       "link": f"https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie={cod}"},
                sgs(cod, per == "diaria"))
@@ -177,14 +188,14 @@ def coletar_indicadores(antigo):
                       "link": "https://sidra.ibge.gov.br/tabela/5932"}, (p or {}).get("pontos"))
     for id_, cod, nome, un, melhor in BANCO_MUNDIAL:
         log(f"Banco Mundial {cod}")
-        guardar(id_, {"nome": nome, "unidade": un, "melhor": melhor, "grupo": "social",
+        guardar(id_, {"nome": nome, "unidade": un, "melhor": melhor, "grupo": GRUPO_BM.get(id_, "social"),
                       "fonte": f"Banco Mundial, {cod}",
                       "link": f"https://data.worldbank.org/indicator/{cod}?locations=BR"},
                banco_mundial(cod))
     man = ler(os.path.join(CFG, "manuais.json"), {}).get("series", {})
     for id_, s in man.items():
-        ind[id_] = {"nome": s["nome"], "unidade": s["unidade"], "grupo": "social",
-                    "melhor": "baixo" if id_ == "prodes" else "alto",
+        ind[id_] = {"nome": s["nome"], "unidade": s["unidade"], "grupo": s.get("grupo", "social"),
+                    "melhor": s.get("melhor", "baixo" if id_ == "prodes" else "alto"), "referencia": s.get("referencia"),
                     "fonte": "Registro manual", "link": s.get("fonte"), "nota": s.get("nota"),
                     "pontos": s["pontos"], "manual": True}
     # poder de compra: ganho real do salário mínimo = reajuste / IPCA de dezembro do ano anterior
@@ -450,6 +461,12 @@ def gerar_noticias(antigo, novo, noticias):
             add(f"der-{v['id']}", v["data"], "derrota", "Governo foi derrotado numa votação do Plenário da Câmara",
                 f'Orientação do governo: {v.get("orientacao_governo")}. {v["descricao"]}',
                 f'https://www.camara.leg.br/propostas-legislativas/{v["proposicao_id"]}')
+    for r in novo["cortes"].get("relatorios", []):
+        add(f"corte-{r['ano']}-{r['bimestre']}", r["data"], "corte",
+            f"Orçamento {r['ano']}, {r['bimestre']}º bimestre: R$ {fmt(r['bloqueio'] + r['contingenciamento'])} bi contidos",
+            f"Bloqueio R$ {fmt(r['bloqueio'])} bi, contingenciamento R$ {fmt(r['contingenciamento'])} bi. {r.get('nota','')}", r.get("fonte", ""))
+    for m in novo["fora_plano"]:
+        add(f"fora-{m.get('data')}-{m.get('titulo','')[:40]}", m.get("data"), "fora_plano", m.get("titulo", ""), m.get("descricao", ""), m.get("link", ""))
     for f in novo["sancoes"]:
         add(f"san-{f['id']}", f["data"], "sancao", "Presidente comunicou sanção de lei", f["ementa"], f["link"])
     ind_ant = antigo.get("indicadores", {})
@@ -513,6 +530,9 @@ def main():
             "plenario": sorted(plen, key=lambda v: v["data"], reverse=True)[:400],
             "governo_plenario": governo, "promessas": avaliadas, "placar": placar(avaliadas),
             "fonte_plano": ler(os.path.join(CFG, "promessas.json"), {}).get("fonte_plano"),
+            "tributaria": ler(os.path.join(CFG, "tributaria.json"), {}),
+            "cortes": ler(os.path.join(CFG, "cortes.json"), {}),
+            "fora_plano": ler(os.path.join(CFG, "fora_plano.json"), {}).get("medidas", []),
             "log": LOG[-60:]}
     noticias = gerar_noticias(antigo, novo, ler(arq_not, []))
     gravar(arq_dados, novo)

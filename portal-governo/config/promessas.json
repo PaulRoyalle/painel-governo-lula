@@ -9,7 +9,16 @@
       "descricao": "O plano condiciona a criação do ministério à aprovação da PEC da Segurança Pública.",
       "tipo": "legislativa",
       "requer_execucao": true,
-      "proposicoes": [{"sigla": "PEC", "numero": 18, "ano": 2025}]
+      "proposicoes": [
+        {
+          "sigla": "PEC",
+          "numero": 18,
+          "ano": 2025
+        }
+      ],
+      "palavras": [
+        "Ministério da Segurança Pública"
+      ]
     },
     {
       "id": "fim-6x1",
@@ -17,8 +26,18 @@
       "titulo": "Acabar com a escala 6x1",
       "descricao": "Duas folgas semanais e redução gradual da jornada, sem redução salarial.",
       "tipo": "legislativa",
-      "proposicoes": [{"sigla": "PEC", "numero": 221, "ano": 2019}],
-      "manual": {"status": "cumprida", "nota": "Emenda Constitucional 141/2026 promulgada em 16/10/2026, antes do início do novo mandato.", "data": "2026-10-16"}
+      "proposicoes": [
+        {
+          "sigla": "PEC",
+          "numero": 221,
+          "ano": 2019
+        }
+      ],
+      "manual": {
+        "status": "cumprida",
+        "nota": "Emenda Constitucional 141/2026 promulgada em 16/10/2026, antes do início do novo mandato.",
+        "data": "2026-10-16"
+      }
     },
     {
       "id": "aplicativos",
@@ -26,8 +45,22 @@
       "titulo": "Regulamentar o trabalho por aplicativos",
       "descricao": "Remuneração e direitos previdenciários de motoristas e entregadores de plataformas.",
       "tipo": "legislativa",
-      "proposicoes": [{"sigla": "PLP", "numero": 152, "ano": 2025}, {"sigla": "PLP", "numero": 12, "ano": 2024}],
-      "palavras": ["aplicativo", "plataforma digital"]
+      "proposicoes": [
+        {
+          "sigla": "PLP",
+          "numero": 152,
+          "ano": 2025
+        },
+        {
+          "sigla": "PLP",
+          "numero": 12,
+          "ano": 2024
+        }
+      ],
+      "palavras": [
+        "aplicativo",
+        "plataforma digital"
+      ]
     },
     {
       "id": "negociacao-servidores",
@@ -36,7 +69,10 @@
       "descricao": "Depende de lei; ainda sem projeto identificado.",
       "tipo": "legislativa",
       "proposicoes": [],
-      "palavras": ["negociação coletiva", "servidores públicos"]
+      "palavras": [
+        "negociação coletiva",
+        "servidores públicos"
+      ]
     },
     {
       "id": "emendas",
@@ -45,7 +81,10 @@
       "descricao": "Depende de aprovação no Congresso.",
       "tipo": "legislativa",
       "proposicoes": [],
-      "palavras": ["emendas parlamentares", "emendas individuais"]
+      "palavras": [
+        "emendas parlamentares",
+        "emendas individuais"
+      ]
     },
     {
       "id": "tarifa-zero",
@@ -54,7 +93,10 @@
       "descricao": "Promessa de campanha, sem prazo definido.",
       "tipo": "legislativa",
       "proposicoes": [],
-      "palavras": ["tarifa zero", "transporte público coletivo"]
+      "palavras": [
+        "tarifa zero",
+        "transporte público coletivo"
+      ]
     },
     {
       "id": "pe-de-meia",
@@ -63,7 +105,9 @@
       "descricao": "Ampliação do programa de poupança para estudantes.",
       "tipo": "legislativa",
       "proposicoes": [],
-      "palavras": ["Pé-de-Meia"]
+      "palavras": [
+        "Pé-de-Meia"
+      ]
     },
     {
       "id": "salario-minimo",
@@ -108,7 +152,15 @@
       "titulo": "Implementar a reforma tributária do consumo e o cashback para baixa renda",
       "descricao": "As leis já foram aprovadas; a promessa é cumprir as etapas de transição.",
       "tipo": "execucao",
-      "manual": {"status": "andamento", "nota": "Transição prevista em lei, de 2026 a 2033.", "data": "2026-12-14"}
+      "manual": {
+        "status": "andamento",
+        "nota": "Transição prevista em lei, de 2026 a 2033.",
+        "data": "2026-12-14"
+      },
+      "palavras": [
+        "Imposto Seletivo",
+        "Bens e Serviços"
+      ]
     },
     {
       "id": "novo-pac",
@@ -151,7 +203,11 @@
       "titulo": "Elevar o teto do MEI para R$ 110 mil",
       "descricao": "Limite de faturamento anual do microempreendedor individual.",
       "tipo": "execucao",
-      "manual": {"status": "cumprida", "nota": "Imprensa noticiou a sanção antes da eleição; confira a lei e ajuste se necessário.", "data": "2026-10-25"}
+      "manual": {
+        "status": "cumprida",
+        "nota": "Imprensa noticiou a sanção antes da eleição; confira a lei e ajuste se necessário.",
+        "data": "2026-10-25"
+      }
     }
   ]
 }

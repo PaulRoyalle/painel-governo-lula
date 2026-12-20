@@ -6,28 +6,211 @@
       "unidade": "índice",
       "fonte": "https://hdr.undp.org/",
       "nota": "Cada ponto vem de um relatório diferente do PNUD; a metodologia pode mudar entre edições.",
-      "pontos": [["2023", 0.786], ["2025", 0.798]]
+      "pontos": [
+        [
+          "2023",
+          0.786
+        ],
+        [
+          "2025",
+          0.798
+        ]
+      ],
+      "grupo": "social"
     },
     "prodes": {
       "nome": "Desmatamento na Amazônia (Prodes)",
       "unidade": "km²/ano",
       "fonte": "https://terrabrasilis.dpi.inpe.br/",
       "nota": "Ano Prodes vai de agosto a julho. 2026 é estimativa; a taxa consolidada sai no 1º semestre seguinte.",
-      "pontos": [["2021", 13038], ["2022", 11594], ["2023", 9064], ["2024", 6518], ["2025", 5731], ["2026", 3335]]
+      "pontos": [
+        [
+          "2021",
+          13038
+        ],
+        [
+          "2022",
+          11594
+        ],
+        [
+          "2023",
+          9064
+        ],
+        [
+          "2024",
+          6518
+        ],
+        [
+          "2025",
+          5731
+        ],
+        [
+          "2026",
+          3335
+        ]
+      ],
+      "grupo": "ambiente"
     },
     "salario_minimo": {
       "nome": "Salário mínimo",
       "unidade": "R$",
       "fonte": "https://www.planalto.gov.br/",
       "nota": "2027 é o valor da proposta de Orçamento; troque pelo valor do decreto quando sair.",
-      "pontos": [["2022", 1212], ["2023", 1320], ["2024", 1412], ["2025", 1518], ["2026", 1621], ["2027", 1741]]
+      "pontos": [
+        [
+          "2022",
+          1212
+        ],
+        [
+          "2023",
+          1320
+        ],
+        [
+          "2024",
+          1412
+        ],
+        [
+          "2025",
+          1518
+        ],
+        [
+          "2026",
+          1621
+        ],
+        [
+          "2027",
+          1741
+        ]
+      ],
+      "grupo": "social"
     },
     "mapa_fome": {
       "nome": "Mapa da Fome (FAO)",
       "unidade": "situação",
       "fonte": "https://www.fao.org/publications/home/fao-flagship-publications/the-state-of-food-security-and-nutrition-in-the-world",
       "nota": "Relatório SOFI anual. 'Fora' = subalimentação abaixo de 2,5% da população.",
-      "pontos": [["2025", "Fora"]]
+      "pontos": [
+        [
+          "2025",
+          "Fora"
+        ]
+      ],
+      "grupo": "social"
+    },
+    "carga_tributaria": {
+      "nome": "Carga tributária bruta",
+      "unidade": "% do PIB",
+      "grupo": "tributos",
+      "melhor": "baixo",
+      "fonte": "https://www.gov.br/tesouronacional/pt-br/estatisticas-fiscais-e-planejamento/estatisticas-fiscais",
+      "nota": "Governo geral (União, estados e municípios), metodologia revisada do Tesouro. Sai uma vez por ano, em março ou abril.",
+      "pontos": [
+        [
+          "2023",
+          30.3
+        ],
+        [
+          "2024",
+          32.22
+        ],
+        [
+          "2025",
+          32.4
+        ]
+      ]
+    },
+    "pisa_mat": {
+      "nome": "PISA: matemática",
+      "unidade": "pontos",
+      "grupo": "educacao",
+      "melhor": "alto",
+      "fonte": "https://www.oecd.org/pt/publications/resultdos-do-pisa-2025-volume-i_afb355f4-pt/brasil_c7e013c5-pt",
+      "nota": "Estudantes de 15 anos, a cada 3 anos. Média OCDE em 2025: 469. Próxima edição: 2028.",
+      "referencia": 469,
+      "pontos": [
+        [
+          "2009",
+          386
+        ],
+        [
+          "2015",
+          377
+        ],
+        [
+          "2018",
+          384
+        ],
+        [
+          "2022",
+          379
+        ],
+        [
+          "2025",
+          377
+        ]
+      ]
+    },
+    "pisa_leit": {
+      "nome": "PISA: leitura",
+      "unidade": "pontos",
+      "grupo": "educacao",
+      "melhor": "alto",
+      "fonte": "https://www.oecd.org/pt/publications/resultdos-do-pisa-2025-volume-i_afb355f4-pt/brasil_c7e013c5-pt",
+      "nota": "Estudantes de 15 anos, a cada 3 anos. Média OCDE em 2025: 466. Próxima edição: 2028.",
+      "referencia": 466,
+      "pontos": [
+        [
+          "2009",
+          412
+        ],
+        [
+          "2015",
+          407
+        ],
+        [
+          "2018",
+          413
+        ],
+        [
+          "2022",
+          410
+        ],
+        [
+          "2025",
+          408
+        ]
+      ]
+    },
+    "pisa_cien": {
+      "nome": "PISA: ciências",
+      "unidade": "pontos",
+      "grupo": "educacao",
+      "melhor": "alto",
+      "fonte": "https://www.oecd.org/pt/publications/resultdos-do-pisa-2025-volume-i_afb355f4-pt/brasil_c7e013c5-pt",
+      "nota": "Estudantes de 15 anos, a cada 3 anos. Média OCDE em 2025: 486. Próxima edição: 2028.",
+      "referencia": 486,
+      "pontos": [
+        [
+          "2009",
+          405
+        ],
+        [
+          "2015",
+          401
+        ],
+        [
+          "2018",
+          404
+        ],
+        [
+          "2022",
+          403
+        ],
+        [
+          "2025",
+          409
+        ]
+      ]
     }
   }
 }

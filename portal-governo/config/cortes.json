@@ -1,0 +1,52 @@
+{
+  "_leia": "Bloqueios e contingenciamentos do Orçamento federal (Relatórios Bimestrais de Avaliação de Receitas e Despesas). Valores acumulados no ano, em R$ bilhões. Bloqueio = para caber no limite de gastos; contingenciamento = para cumprir a meta de resultado. Acrescente cada relatório novo (sai a cada dois meses). Em 'outros' entram cortes de programas e áreas fora desses relatórios.",
+  "fonte": "https://www.gov.br/planejamento/pt-br/assuntos/orcamento/relatorios-de-avaliacao-fiscal",
+  "relatorios": [
+    {
+      "ano": 2026,
+      "bimestre": 1,
+      "data": "2026-03-24",
+      "bloqueio": 1.6,
+      "contingenciamento": 0.0,
+      "nota": "Primeiro bloqueio do ano.",
+      "fonte": "https://www.band.com.br/noticias/governo-bloqueia-r-16-bilhao-do-orcamento-de-2026-202603241715"
+    },
+    {
+      "ano": 2026,
+      "bimestre": 2,
+      "data": "2026-05-22",
+      "bloqueio": 23.7,
+      "contingenciamento": 0.0,
+      "nota": "Bloqueio adicional de R$ 22,1 bi; Defesa e Cidades foram as pastas mais afetadas.",
+      "fonte": "https://www.infomoney.com.br/?p=3353851"
+    },
+    {
+      "ano": 2026,
+      "bimestre": 3,
+      "data": "2026-07-24",
+      "bloqueio": 17.9,
+      "contingenciamento": 0.0,
+      "nota": "Desbloqueio de R$ 5,7 bi; R$ 3,77 bi do bloqueio recaem sobre emendas.",
+      "fonte": "https://www.gov.br/planejamento/pt-br/assuntos/noticias-defeso-eleitoral-2026/publicado-decreto-de-programacao-que-detalha-reducao-de-r-5-741-bilhoes-em-bloqueio-de-despesas"
+    },
+    {
+      "ano": 2026,
+      "bimestre": 4,
+      "data": "2026-09",
+      "bloqueio": 2.4,
+      "contingenciamento": 13.6,
+      "nota": "Primeiro contingenciamento do ano.",
+      "fonte": "https://correiodoestado.com.br/brasil/2026/12/01/governo-detalha-contencao-de-r-126-bilhoes-no-orcamento-de-2026.html"
+    },
+    {
+      "ano": 2026,
+      "bimestre": 5,
+      "data": "2026-11-24",
+      "bloqueio": 0.3,
+      "contingenciamento": 12.3,
+      "nota": "Contenção total de R$ 12,6 bi; decreto encerrou o faseamento de empenho.",
+      "fonte": "https://www.agrolink.com.br/noticias/governo-libera-r--3-43-bilhoes-do-orcamento-apos-ajuste-fiscal_521471.html"
+    }
+  ],
+  "outros": []
+}

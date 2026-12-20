@@ -36,6 +36,9 @@ Depois disso você não precisa fazer nada: o robô roda às :17 a cada 3 horas.
 
 - `config/promessas.json`: lista de promessas. Para ligar uma promessa a um projeto, acrescente em `proposicoes`
   `{"sigla": "PL", "numero": 123, "ano": 2027}`. Para fixar um status, use `"manual": {"status": "cumprida", "nota": "...", "data": "2027-05-01"}`.
+- `config/tributaria.json`: comparativo prometido x implementado da reforma tributária.
+- `config/cortes.json`: bloqueios e contingenciamentos de cada relatório bimestral (a cada 2 meses) e outros cortes.
+- `config/fora_plano.json`: medidas fora do plano que não passam pelo Congresso (decretos, portarias). As que passam entram sozinhas.
 - `config/manuais.json`: dados anuais sem API (IDH, Prodes, salário mínimo, Mapa da Fome). Acrescente o ponto novo quando sair.
 
 Projetos novos do Executivo cuja ementa contém as `palavras` de uma promessa são ligados a ela sozinhos.
