@@ -1,0 +1,45 @@
+name: Atualizar portal
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+  push:
+    paths: ["config/**", "site/index.html", "coletar.py"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: portal
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Coletar dados oficiais
+        run: python coletar.py
+      - name: Salvar dados no repositório
+        run: |
+          git config user.name "robo-do-portal"
+          git config user.email "robo@users.noreply.github.com"
+          git add site/dados.json site/noticias.json
+          git diff --cached --quiet || git commit -m "Dados atualizados $(date -u +%F_%H%M)"
+          git pull --rebase --quiet || true
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
