@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T15:06+00:00",
+ "gerado_em": "2026-12-20T15:46+00:00",
  "inicio_mandato": "2027-01-05",
  "inicio_feed": "2026-11-01",
  "indicadores": {
@@ -7985,7 +7985,226 @@
   "Câmara PEC 221/2019",
   "Câmara PLP 152/2025",
   "Câmara PLP 12/2024",
+  "  falhou: https://dadosabertos.camara.leg.br/api/v2/proposicoes/2419243 -> <urlopen error timed out>",
   "Câmara: feed do Executivo",
+  "  falhou: https://dadosabertos.camara.leg.br/api/v2/proposicoes?autor=Poder%20Executivo&dataApresentacaoInicio=2026-11-01&itens=100&pagina=1&ordem=DESC&ordenarPor=id -> <urlopen error timed out>",
+  "  tempo da coleta esgotado: fontes restantes ficam com o último valor bom",
   "Câmara: votações do Plenário"
+ ],
+ "aprovacao": {
+  "_leia": "Pesquisa de aprovação do governo. A série principal usa um único instituto (Genial/Quaest) para não misturar metodologias. Acrescente cada rodada nova em 'pontos' como [\"AAAA-MM-01\", aprova, desaprova]. Em 'outras' ficam as últimas rodadas de outros institutos, só para comparação.",
+  "instituto": "Genial/Quaest",
+  "pergunta": "Aprova ou desaprova o trabalho do governo Lula?",
+  "fonte": "https://www.band.com.br/politica/apos-eleicao-48-aprovam-e-44-desaprovam-governo-lula",
+  "pontos": [
+   [
+    "2024-12-01",
+    52,
+    47
+   ],
+   [
+    "2025-01-01",
+    47,
+    49
+   ],
+   [
+    "2025-05-01",
+    40,
+    57
+   ],
+   [
+    "2025-08-01",
+    46,
+    51
+   ],
+   [
+    "2025-09-01",
+    46,
+    51
+   ],
+   [
+    "2025-11-01",
+    47,
+    50
+   ],
+   [
+    "2025-12-01",
+    48,
+    49
+   ],
+   [
+    "2026-01-01",
+    47,
+    49
+   ],
+   [
+    "2026-02-01",
+    45,
+    49
+   ],
+   [
+    "2026-04-01",
+    43,
+    52
+   ],
+   [
+    "2026-05-01",
+    46,
+    49
+   ],
+   [
+    "2026-06-01",
+    47,
+    48
+   ],
+   [
+    "2026-07-01",
+    48,
+    47
+   ],
+   [
+    "2026-08-01",
+    46,
+    48
+   ],
+   [
+    "2026-10-01",
+    48,
+    45
+   ],
+   [
+    "2026-11-01",
+    48,
+    44
+   ]
+  ],
+  "outras": [
+   {
+    "instituto": "AtlasIntel/Bloomberg",
+    "data": "2026-12-14",
+    "aprova": 46.8,
+    "desaprova": 50.5,
+    "fonte": "https://www.oliberal.com/politica/desaprovacao-a-lula-e-de-50-5-e-aprovacao-46-8-aponta-pesquisa-atlasintel-bloomberg-1.1204991"
+   },
+   {
+    "instituto": "PoderData",
+    "data": "2026-12-17",
+    "aprova": 42,
+    "desaprova": 52,
+    "fonte": "https://www.cartacapital.com.br/?p=569863"
+   }
+  ]
+ },
+ "nota": {
+  "nota": 6.3,
+  "situacao": "regular",
+  "faixas": {
+   "bom": 7,
+   "regular": 5
+  },
+  "pilares": [
+   {
+    "id": "promessas",
+    "nome": "Promessas",
+    "pergunta": "Está cumprindo o que prometeu?",
+    "nota": 4.6,
+    "situacao": "ruim",
+    "itens": [
+     {
+      "nome": "Índice de cumprimento",
+      "nota": 4.6,
+      "valor": "46 de 100",
+      "explica": "3 cumpridas e 5 em andamento, de 12 avaliadas.",
+      "situacao": "ruim"
+     }
+    ]
+   },
+   {
+    "id": "economia",
+    "nome": "Economia",
+    "pergunta": "A economia vai bem?",
+    "nota": 8.1,
+    "situacao": "bom",
+    "itens": [
+     {
+      "nome": "Inflação em 12 meses",
+      "nota": 6.2,
+      "valor": "4,82 % (nov/2026)",
+      "explica": "Meta de 3%, com tolerância até 4,5%.",
+      "situacao": "regular"
+     },
+     {
+      "nome": "Desemprego",
+      "nota": 9.9,
+      "valor": "5,1 % (out/2026)",
+      "explica": "Vale 10 com 5 e 0 com 12.",
+      "situacao": "bom"
+     },
+     {
+      "nome": "Crescimento do PIB",
+      "nota": 8.3,
+      "valor": "2 % (2026 T3)",
+      "explica": "Vale 10 com 3 e 0 com -3.",
+      "situacao": "bom"
+     }
+    ]
+   },
+   {
+    "id": "bolso",
+    "nome": "Bolso das famílias",
+    "pergunta": "A vida das pessoas melhorou?",
+    "nota": 6.5,
+    "situacao": "regular",
+    "itens": [
+     {
+      "nome": "Ganho real do salário mínimo",
+      "nota": 9.8,
+      "valor": "2,42 % acima do IPCA (2026)",
+      "explica": "Vale 10 com 2,5 e 0 com -2,5.",
+      "situacao": "bom"
+     },
+     {
+      "nome": "Renda comprometida com dívidas",
+      "nota": 1.0,
+      "valor": "29,02 % da renda (set/2026)",
+      "explica": "Vale 10 com 20 e 0 com 30.",
+      "situacao": "ruim"
+     },
+     {
+      "nome": "Pobreza extrema",
+      "nota": 8.8,
+      "valor": "3 % da população (2024)",
+      "explica": "Vale 10 com 2 e 0 com 10.",
+      "situacao": "bom"
+     }
+    ]
+   },
+   {
+    "id": "aprovacao",
+    "nome": "Aprovação",
+    "pergunta": "A população aprova?",
+    "nota": 6.0,
+    "situacao": "regular",
+    "itens": [
+     {
+      "nome": "Saldo aprova − desaprova",
+      "nota": 6.0,
+      "valor": "48% aprovam, 44% desaprovam",
+      "explica": "Saldo de +4 pontos (Genial/Quaest, nov/2026). Saldo zero vale 5; +20 vale 10.",
+      "situacao": "regular"
+     }
+    ]
+   }
+  ]
+ },
+ "historico_nota": [
+  [
+   "2026-12-20",
+   6.3,
+   4.6,
+   8.1,
+   6.5,
+   6.0
+  ]
  ]
 }

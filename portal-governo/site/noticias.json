@@ -261,6 +261,15 @@
   "detectado": "2026-12-20"
  },
  {
+  "chave": "aprov-2026-11-01",
+  "data": "2026-11-01",
+  "tipo": "aprovacao",
+  "titulo": "Pesquisa Genial/Quaest: 48% aprovam e 44% desaprovam o governo",
+  "texto": "",
+  "link": "https://www.band.com.br/politica/apos-eleicao-48-aprovam-e-44-desaprovam-governo-lula",
+  "detectado": "2026-12-20"
+ },
+ {
   "chave": "corte-2026-4",
   "data": "2026-09",
   "tipo": "corte",
