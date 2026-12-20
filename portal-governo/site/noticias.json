@@ -216,6 +216,15 @@
   "detectado": "2026-12-20"
  },
  {
+  "chave": "corte-2026-5",
+  "data": "2026-11-24",
+  "tipo": "corte",
+  "titulo": "Orçamento 2026, 5º bimestre: R$ 12,6 bi contidos",
+  "texto": "Bloqueio R$ 0,3 bi, contingenciamento R$ 12,3 bi. Contenção total de R$ 12,6 bi; decreto encerrou o faseamento de empenho.",
+  "link": "https://www.agrolink.com.br/noticias/governo-libera-r--3-43-bilhoes-do-orcamento-apos-ajuste-fiscal_521471.html",
+  "detectado": "2026-12-20"
+ },
+ {
   "chave": "nova-2651386",
   "data": "2026-11-09",
   "tipo": "projeto",
@@ -249,6 +258,24 @@
   "titulo": "Governo apresentou PL 5742/2026",
   "texto": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil.",
   "link": "https://www.camara.leg.br/propostas-legislativas/2650051",
+  "detectado": "2026-12-20"
+ },
+ {
+  "chave": "corte-2026-4",
+  "data": "2026-09",
+  "tipo": "corte",
+  "titulo": "Orçamento 2026, 4º bimestre: R$ 16 bi contidos",
+  "texto": "Bloqueio R$ 2,4 bi, contingenciamento R$ 13,6 bi. Primeiro contingenciamento do ano.",
+  "link": "https://correiodoestado.com.br/brasil/2026/12/01/governo-detalha-contencao-de-r-126-bilhoes-no-orcamento-de-2026.html",
+  "detectado": "2026-12-20"
+ },
+ {
+  "chave": "corte-2026-3",
+  "data": "2026-07-24",
+  "tipo": "corte",
+  "titulo": "Orçamento 2026, 3º bimestre: R$ 17,9 bi contidos",
+  "texto": "Bloqueio R$ 17,9 bi, contingenciamento R$ 0 bi. Desbloqueio de R$ 5,7 bi; R$ 3,77 bi do bloqueio recaem sobre emendas.",
+  "link": "https://www.gov.br/planejamento/pt-br/assuntos/noticias-defeso-eleitoral-2026/publicado-decreto-de-programacao-que-detalha-reducao-de-r-5-741-bilhoes-em-bloqueio-de-despesas",
   "detectado": "2026-12-20"
  },
  {
@@ -339,6 +366,24 @@
   "titulo": "Plenário da Câmara: PEC 221/2019 — rejeitado",
   "texto": "Rejeitado o Requerimento.",
   "link": "https://www.camara.leg.br/propostas-legislativas/2233802",
+  "detectado": "2026-12-20"
+ },
+ {
+  "chave": "corte-2026-2",
+  "data": "2026-05-22",
+  "tipo": "corte",
+  "titulo": "Orçamento 2026, 2º bimestre: R$ 23,7 bi contidos",
+  "texto": "Bloqueio R$ 23,7 bi, contingenciamento R$ 0 bi. Bloqueio adicional de R$ 22,1 bi; Defesa e Cidades foram as pastas mais afetadas.",
+  "link": "https://www.infomoney.com.br/?p=3353851",
+  "detectado": "2026-12-20"
+ },
+ {
+  "chave": "corte-2026-1",
+  "data": "2026-03-24",
+  "tipo": "corte",
+  "titulo": "Orçamento 2026, 1º bimestre: R$ 1,6 bi contidos",
+  "texto": "Bloqueio R$ 1,6 bi, contingenciamento R$ 0 bi. Primeiro bloqueio do ano.",
+  "link": "https://www.band.com.br/noticias/governo-bloqueia-r-16-bilhao-do-orcamento-de-2026-202603241715",
   "detectado": "2026-12-20"
  },
  {

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T14:10+00:00",
+ "gerado_em": "2026-12-20T15:06+00:00",
  "inicio_mandato": "2027-01-05",
  "inicio_feed": "2026-11-01",
  "indicadores": {
@@ -1579,6 +1579,1546 @@
    "atualizado": "2026-12-20",
    "variacao": 0.131
   },
+  "endividamento": {
+   "nome": "Endividamento das famílias",
+   "unidade": "% da renda anual",
+   "melhor": "baixo",
+   "grupo": "familias",
+   "fonte": "Banco Central, SGS 29037",
+   "link": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=29037",
+   "pontos": [
+    [
+     "2019-01-01",
+     39.27
+    ],
+    [
+     "2019-02-01",
+     39.55
+    ],
+    [
+     "2019-03-01",
+     39.6
+    ],
+    [
+     "2019-04-01",
+     39.83
+    ],
+    [
+     "2019-05-01",
+     40.13
+    ],
+    [
+     "2019-06-01",
+     40.56
+    ],
+    [
+     "2019-07-01",
+     40.72
+    ],
+    [
+     "2019-08-01",
+     41.11
+    ],
+    [
+     "2019-09-01",
+     41.21
+    ],
+    [
+     "2019-10-01",
+     41.33
+    ],
+    [
+     "2019-11-01",
+     41.56
+    ],
+    [
+     "2019-12-01",
+     41.46
+    ],
+    [
+     "2020-01-01",
+     41.55
+    ],
+    [
+     "2020-02-01",
+     41.53
+    ],
+    [
+     "2020-03-01",
+     41.62
+    ],
+    [
+     "2020-04-01",
+     40.91
+    ],
+    [
+     "2020-05-01",
+     40.05
+    ],
+    [
+     "2020-06-01",
+     39.38
+    ],
+    [
+     "2020-07-01",
+     39.21
+    ],
+    [
+     "2020-08-01",
+     39.17
+    ],
+    [
+     "2020-09-01",
+     39.57
+    ],
+    [
+     "2020-10-01",
+     40.2
+    ],
+    [
+     "2020-11-01",
+     41.04
+    ],
+    [
+     "2020-12-01",
+     41.78
+    ],
+    [
+     "2021-01-01",
+     42.11
+    ],
+    [
+     "2021-02-01",
+     42.31
+    ],
+    [
+     "2021-03-01",
+     42.47
+    ],
+    [
+     "2021-04-01",
+     42.89
+    ],
+    [
+     "2021-05-01",
+     43.85
+    ],
+    [
+     "2021-06-01",
+     44.53
+    ],
+    [
+     "2021-07-01",
+     45.2
+    ],
+    [
+     "2021-08-01",
+     46.46
+    ],
+    [
+     "2021-09-01",
+     47.5
+    ],
+    [
+     "2021-10-01",
+     48.19
+    ],
+    [
+     "2021-11-01",
+     48.95
+    ],
+    [
+     "2021-12-01",
+     49.48
+    ],
+    [
+     "2022-01-01",
+     49.67
+    ],
+    [
+     "2022-02-01",
+     49.54
+    ],
+    [
+     "2022-03-01",
+     49.6
+    ],
+    [
+     "2022-04-01",
+     49.67
+    ],
+    [
+     "2022-05-01",
+     49.56
+    ],
+    [
+     "2022-06-01",
+     49.67
+    ],
+    [
+     "2022-07-01",
+     49.89
+    ],
+    [
+     "2022-08-01",
+     49.66
+    ],
+    [
+     "2022-09-01",
+     49.59
+    ],
+    [
+     "2022-10-01",
+     49.76
+    ],
+    [
+     "2022-11-01",
+     49.51
+    ],
+    [
+     "2022-12-01",
+     49.14
+    ],
+    [
+     "2023-01-01",
+     49.11
+    ],
+    [
+     "2023-02-01",
+     48.78
+    ],
+    [
+     "2023-03-01",
+     48.7
+    ],
+    [
+     "2023-04-01",
+     48.6
+    ],
+    [
+     "2023-05-01",
+     48.91
+    ],
+    [
+     "2023-06-01",
+     48.46
+    ],
+    [
+     "2023-07-01",
+     48.06
+    ],
+    [
+     "2023-08-01",
+     48.25
+    ],
+    [
+     "2023-09-01",
+     48.14
+    ],
+    [
+     "2023-10-01",
+     48.2
+    ],
+    [
+     "2023-11-01",
+     48.19
+    ],
+    [
+     "2023-12-01",
+     47.75
+    ],
+    [
+     "2024-01-01",
+     47.96
+    ],
+    [
+     "2024-02-01",
+     47.93
+    ],
+    [
+     "2024-03-01",
+     47.79
+    ],
+    [
+     "2024-04-01",
+     47.66
+    ],
+    [
+     "2024-05-01",
+     47.61
+    ],
+    [
+     "2024-06-01",
+     47.7
+    ],
+    [
+     "2024-07-01",
+     47.93
+    ],
+    [
+     "2024-08-01",
+     48.14
+    ],
+    [
+     "2024-09-01",
+     48.14
+    ],
+    [
+     "2024-10-01",
+     48.19
+    ],
+    [
+     "2024-11-01",
+     48.33
+    ],
+    [
+     "2024-12-01",
+     48.45
+    ],
+    [
+     "2025-01-01",
+     48.64
+    ],
+    [
+     "2025-02-01",
+     48.6
+    ],
+    [
+     "2025-03-01",
+     48.87
+    ],
+    [
+     "2025-04-01",
+     48.93
+    ],
+    [
+     "2025-05-01",
+     48.87
+    ],
+    [
+     "2025-06-01",
+     48.82
+    ],
+    [
+     "2025-07-01",
+     48.78
+    ],
+    [
+     "2025-08-01",
+     48.93
+    ],
+    [
+     "2025-09-01",
+     49.11
+    ],
+    [
+     "2025-10-01",
+     49.46
+    ],
+    [
+     "2025-11-01",
+     49.63
+    ],
+    [
+     "2025-12-01",
+     49.7
+    ],
+    [
+     "2026-01-01",
+     49.92
+    ],
+    [
+     "2026-02-01",
+     49.81
+    ],
+    [
+     "2026-03-01",
+     49.85
+    ],
+    [
+     "2026-04-01",
+     49.88
+    ],
+    [
+     "2026-05-01",
+     49.82
+    ],
+    [
+     "2026-06-01",
+     49.66
+    ],
+    [
+     "2026-07-01",
+     49.93
+    ],
+    [
+     "2026-08-01",
+     50.07
+    ],
+    [
+     "2026-09-01",
+     50.02
+    ]
+   ],
+   "atualizado": "2026-12-20",
+   "variacao": -0.05
+  },
+  "endividamento_sem_casa": {
+   "nome": "Endividamento das famílias sem financiamento imobiliário",
+   "unidade": "% da renda anual",
+   "melhor": "baixo",
+   "grupo": "familias",
+   "fonte": "Banco Central, SGS 29038",
+   "link": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=29038",
+   "pontos": [
+    [
+     "2019-01-01",
+     23.5
+    ],
+    [
+     "2019-02-01",
+     23.69
+    ],
+    [
+     "2019-03-01",
+     23.72
+    ],
+    [
+     "2019-04-01",
+     23.94
+    ],
+    [
+     "2019-05-01",
+     24.2
+    ],
+    [
+     "2019-06-01",
+     24.48
+    ],
+    [
+     "2019-07-01",
+     24.67
+    ],
+    [
+     "2019-08-01",
+     25.03
+    ],
+    [
+     "2019-09-01",
+     25.14
+    ],
+    [
+     "2019-10-01",
+     25.29
+    ],
+    [
+     "2019-11-01",
+     25.49
+    ],
+    [
+     "2019-12-01",
+     25.51
+    ],
+    [
+     "2020-01-01",
+     25.69
+    ],
+    [
+     "2020-02-01",
+     25.69
+    ],
+    [
+     "2020-03-01",
+     25.7
+    ],
+    [
+     "2020-04-01",
+     25.05
+    ],
+    [
+     "2020-05-01",
+     24.31
+    ],
+    [
+     "2020-06-01",
+     23.81
+    ],
+    [
+     "2020-07-01",
+     23.69
+    ],
+    [
+     "2020-08-01",
+     23.69
+    ],
+    [
+     "2020-09-01",
+     23.98
+    ],
+    [
+     "2020-10-01",
+     24.48
+    ],
+    [
+     "2020-11-01",
+     25.13
+    ],
+    [
+     "2020-12-01",
+     25.62
+    ],
+    [
+     "2021-01-01",
+     25.84
+    ],
+    [
+     "2021-02-01",
+     25.94
+    ],
+    [
+     "2021-03-01",
+     26.0
+    ],
+    [
+     "2021-04-01",
+     26.27
+    ],
+    [
+     "2021-05-01",
+     26.91
+    ],
+    [
+     "2021-06-01",
+     27.39
+    ],
+    [
+     "2021-07-01",
+     27.84
+    ],
+    [
+     "2021-08-01",
+     28.73
+    ],
+    [
+     "2021-09-01",
+     29.47
+    ],
+    [
+     "2021-10-01",
+     30.0
+    ],
+    [
+     "2021-11-01",
+     30.6
+    ],
+    [
+     "2021-12-01",
+     31.03
+    ],
+    [
+     "2022-01-01",
+     31.21
+    ],
+    [
+     "2022-02-01",
+     31.1
+    ],
+    [
+     "2022-03-01",
+     31.14
+    ],
+    [
+     "2022-04-01",
+     31.34
+    ],
+    [
+     "2022-05-01",
+     31.29
+    ],
+    [
+     "2022-06-01",
+     31.36
+    ],
+    [
+     "2022-07-01",
+     31.5
+    ],
+    [
+     "2022-08-01",
+     31.42
+    ],
+    [
+     "2022-09-01",
+     31.39
+    ],
+    [
+     "2022-10-01",
+     31.59
+    ],
+    [
+     "2022-11-01",
+     31.44
+    ],
+    [
+     "2022-12-01",
+     31.16
+    ],
+    [
+     "2023-01-01",
+     31.2
+    ],
+    [
+     "2023-02-01",
+     30.94
+    ],
+    [
+     "2023-03-01",
+     30.81
+    ],
+    [
+     "2023-04-01",
+     30.7
+    ],
+    [
+     "2023-05-01",
+     30.9
+    ],
+    [
+     "2023-06-01",
+     30.49
+    ],
+    [
+     "2023-07-01",
+     30.16
+    ],
+    [
+     "2023-08-01",
+     30.31
+    ],
+    [
+     "2023-09-01",
+     30.14
+    ],
+    [
+     "2023-10-01",
+     30.18
+    ],
+    [
+     "2023-11-01",
+     30.19
+    ],
+    [
+     "2023-12-01",
+     29.86
+    ],
+    [
+     "2024-01-01",
+     30.13
+    ],
+    [
+     "2024-02-01",
+     30.11
+    ],
+    [
+     "2024-03-01",
+     29.99
+    ],
+    [
+     "2024-04-01",
+     29.9
+    ],
+    [
+     "2024-05-01",
+     29.84
+    ],
+    [
+     "2024-06-01",
+     29.85
+    ],
+    [
+     "2024-07-01",
+     30.03
+    ],
+    [
+     "2024-08-01",
+     30.15
+    ],
+    [
+     "2024-09-01",
+     30.12
+    ],
+    [
+     "2024-10-01",
+     30.17
+    ],
+    [
+     "2024-11-01",
+     30.28
+    ],
+    [
+     "2024-12-01",
+     30.3
+    ],
+    [
+     "2025-01-01",
+     30.52
+    ],
+    [
+     "2025-02-01",
+     30.45
+    ],
+    [
+     "2025-03-01",
+     30.62
+    ],
+    [
+     "2025-04-01",
+     30.68
+    ],
+    [
+     "2025-05-01",
+     30.58
+    ],
+    [
+     "2025-06-01",
+     30.53
+    ],
+    [
+     "2025-07-01",
+     30.52
+    ],
+    [
+     "2025-08-01",
+     30.61
+    ],
+    [
+     "2025-09-01",
+     30.69
+    ],
+    [
+     "2025-10-01",
+     30.99
+    ],
+    [
+     "2025-11-01",
+     31.13
+    ],
+    [
+     "2025-12-01",
+     31.16
+    ],
+    [
+     "2026-01-01",
+     31.35
+    ],
+    [
+     "2026-02-01",
+     31.24
+    ],
+    [
+     "2026-03-01",
+     31.24
+    ],
+    [
+     "2026-04-01",
+     31.19
+    ],
+    [
+     "2026-05-01",
+     31.05
+    ],
+    [
+     "2026-06-01",
+     30.78
+    ],
+    [
+     "2026-07-01",
+     30.86
+    ],
+    [
+     "2026-08-01",
+     30.93
+    ],
+    [
+     "2026-09-01",
+     30.84
+    ]
+   ],
+   "atualizado": "2026-12-20",
+   "variacao": -0.09
+  },
+  "comprometimento": {
+   "nome": "Renda comprometida com dívidas",
+   "unidade": "% da renda",
+   "melhor": "baixo",
+   "grupo": "familias",
+   "fonte": "Banco Central, SGS 29034",
+   "link": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=29034",
+   "pontos": [
+    [
+     "2019-01-01",
+     22.75
+    ],
+    [
+     "2019-02-01",
+     22.96
+    ],
+    [
+     "2019-03-01",
+     22.96
+    ],
+    [
+     "2019-04-01",
+     23.5
+    ],
+    [
+     "2019-05-01",
+     23.85
+    ],
+    [
+     "2019-06-01",
+     25.13
+    ],
+    [
+     "2019-07-01",
+     24.69
+    ],
+    [
+     "2019-08-01",
+     24.73
+    ],
+    [
+     "2019-09-01",
+     23.91
+    ],
+    [
+     "2019-10-01",
+     23.53
+    ],
+    [
+     "2019-11-01",
+     22.99
+    ],
+    [
+     "2019-12-01",
+     22.65
+    ],
+    [
+     "2020-01-01",
+     22.59
+    ],
+    [
+     "2020-02-01",
+     22.64
+    ],
+    [
+     "2020-03-01",
+     23.71
+    ],
+    [
+     "2020-04-01",
+     23.25
+    ],
+    [
+     "2020-05-01",
+     21.83
+    ],
+    [
+     "2020-06-01",
+     20.54
+    ],
+    [
+     "2020-07-01",
+     19.92
+    ],
+    [
+     "2020-08-01",
+     19.77
+    ],
+    [
+     "2020-09-01",
+     20.03
+    ],
+    [
+     "2020-10-01",
+     20.45
+    ],
+    [
+     "2020-11-01",
+     21.25
+    ],
+    [
+     "2020-12-01",
+     21.84
+    ],
+    [
+     "2021-01-01",
+     22.17
+    ],
+    [
+     "2021-02-01",
+     21.97
+    ],
+    [
+     "2021-03-01",
+     22.32
+    ],
+    [
+     "2021-04-01",
+     22.39
+    ],
+    [
+     "2021-05-01",
+     22.78
+    ],
+    [
+     "2021-06-01",
+     22.96
+    ],
+    [
+     "2021-07-01",
+     23.27
+    ],
+    [
+     "2021-08-01",
+     23.63
+    ],
+    [
+     "2021-09-01",
+     24.51
+    ],
+    [
+     "2021-10-01",
+     25.15
+    ],
+    [
+     "2021-11-01",
+     25.45
+    ],
+    [
+     "2021-12-01",
+     25.58
+    ],
+    [
+     "2022-01-01",
+     26.02
+    ],
+    [
+     "2022-02-01",
+     25.65
+    ],
+    [
+     "2022-03-01",
+     25.4
+    ],
+    [
+     "2022-04-01",
+     25.6
+    ],
+    [
+     "2022-05-01",
+     25.45
+    ],
+    [
+     "2022-06-01",
+     25.96
+    ],
+    [
+     "2022-07-01",
+     26.5
+    ],
+    [
+     "2022-08-01",
+     26.91
+    ],
+    [
+     "2022-09-01",
+     27.17
+    ],
+    [
+     "2022-10-01",
+     27.21
+    ],
+    [
+     "2022-11-01",
+     27.32
+    ],
+    [
+     "2022-12-01",
+     27.57
+    ],
+    [
+     "2023-01-01",
+     27.67
+    ],
+    [
+     "2023-02-01",
+     27.69
+    ],
+    [
+     "2023-03-01",
+     27.71
+    ],
+    [
+     "2023-04-01",
+     27.81
+    ],
+    [
+     "2023-05-01",
+     27.96
+    ],
+    [
+     "2023-06-01",
+     27.78
+    ],
+    [
+     "2023-07-01",
+     27.33
+    ],
+    [
+     "2023-08-01",
+     26.89
+    ],
+    [
+     "2023-09-01",
+     26.78
+    ],
+    [
+     "2023-10-01",
+     26.79
+    ],
+    [
+     "2023-11-01",
+     26.49
+    ],
+    [
+     "2023-12-01",
+     25.84
+    ],
+    [
+     "2024-01-01",
+     25.72
+    ],
+    [
+     "2024-02-01",
+     25.83
+    ],
+    [
+     "2024-03-01",
+     26.13
+    ],
+    [
+     "2024-04-01",
+     26.13
+    ],
+    [
+     "2024-05-01",
+     26.02
+    ],
+    [
+     "2024-06-01",
+     26.38
+    ],
+    [
+     "2024-07-01",
+     26.53
+    ],
+    [
+     "2024-08-01",
+     26.73
+    ],
+    [
+     "2024-09-01",
+     26.49
+    ],
+    [
+     "2024-10-01",
+     26.39
+    ],
+    [
+     "2024-11-01",
+     26.39
+    ],
+    [
+     "2024-12-01",
+     26.8
+    ],
+    [
+     "2025-01-01",
+     26.71
+    ],
+    [
+     "2025-02-01",
+     26.85
+    ],
+    [
+     "2025-03-01",
+     26.96
+    ],
+    [
+     "2025-04-01",
+     27.12
+    ],
+    [
+     "2025-05-01",
+     27.19
+    ],
+    [
+     "2025-06-01",
+     27.17
+    ],
+    [
+     "2025-07-01",
+     27.32
+    ],
+    [
+     "2025-08-01",
+     27.55
+    ],
+    [
+     "2025-09-01",
+     27.77
+    ],
+    [
+     "2025-10-01",
+     27.92
+    ],
+    [
+     "2025-11-01",
+     27.89
+    ],
+    [
+     "2025-12-01",
+     28.09
+    ],
+    [
+     "2026-01-01",
+     28.23
+    ],
+    [
+     "2026-02-01",
+     28.27
+    ],
+    [
+     "2026-03-01",
+     28.24
+    ],
+    [
+     "2026-04-01",
+     28.38
+    ],
+    [
+     "2026-05-01",
+     28.47
+    ],
+    [
+     "2026-06-01",
+     28.68
+    ],
+    [
+     "2026-07-01",
+     28.82
+    ],
+    [
+     "2026-08-01",
+     28.93
+    ],
+    [
+     "2026-09-01",
+     29.02
+    ]
+   ],
+   "atualizado": "2026-12-20",
+   "variacao": 0.09
+  },
+  "inadimplencia_pf": {
+   "nome": "Inadimplência das pessoas físicas (atraso > 90 dias)",
+   "unidade": "% da carteira",
+   "melhor": "baixo",
+   "grupo": "familias",
+   "fonte": "Banco Central, SGS 21112",
+   "link": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=21112",
+   "pontos": [
+    [
+     "2019-01-01",
+     4.89
+    ],
+    [
+     "2019-02-01",
+     4.78
+    ],
+    [
+     "2019-03-01",
+     4.81
+    ],
+    [
+     "2019-04-01",
+     4.81
+    ],
+    [
+     "2019-05-01",
+     4.89
+    ],
+    [
+     "2019-06-01",
+     4.87
+    ],
+    [
+     "2019-07-01",
+     4.92
+    ],
+    [
+     "2019-08-01",
+     4.95
+    ],
+    [
+     "2019-09-01",
+     5.07
+    ],
+    [
+     "2019-10-01",
+     5.07
+    ],
+    [
+     "2019-11-01",
+     5.06
+    ],
+    [
+     "2019-12-01",
+     5.1
+    ],
+    [
+     "2020-01-01",
+     5.05
+    ],
+    [
+     "2020-02-01",
+     5.17
+    ],
+    [
+     "2020-03-01",
+     5.29
+    ],
+    [
+     "2020-04-01",
+     5.6
+    ],
+    [
+     "2020-05-01",
+     5.69
+    ],
+    [
+     "2020-06-01",
+     5.39
+    ],
+    [
+     "2020-07-01",
+     5.2
+    ],
+    [
+     "2020-08-01",
+     4.95
+    ],
+    [
+     "2020-09-01",
+     4.73
+    ],
+    [
+     "2020-10-01",
+     4.59
+    ],
+    [
+     "2020-11-01",
+     4.36
+    ],
+    [
+     "2020-12-01",
+     4.23
+    ],
+    [
+     "2021-01-01",
+     4.2
+    ],
+    [
+     "2021-02-01",
+     4.13
+    ],
+    [
+     "2021-03-01",
+     4.09
+    ],
+    [
+     "2021-04-01",
+     4.1
+    ],
+    [
+     "2021-05-01",
+     4.17
+    ],
+    [
+     "2021-06-01",
+     4.1
+    ],
+    [
+     "2021-07-01",
+     4.16
+    ],
+    [
+     "2021-08-01",
+     4.2
+    ],
+    [
+     "2021-09-01",
+     4.29
+    ],
+    [
+     "2021-10-01",
+     4.31
+    ],
+    [
+     "2021-11-01",
+     4.34
+    ],
+    [
+     "2021-12-01",
+     4.45
+    ],
+    [
+     "2022-01-01",
+     4.72
+    ],
+    [
+     "2022-02-01",
+     4.81
+    ],
+    [
+     "2022-03-01",
+     4.94
+    ],
+    [
+     "2022-04-01",
+     5.13
+    ],
+    [
+     "2022-05-01",
+     5.35
+    ],
+    [
+     "2022-06-01",
+     5.34
+    ],
+    [
+     "2022-07-01",
+     5.56
+    ],
+    [
+     "2022-08-01",
+     5.72
+    ],
+    [
+     "2022-09-01",
+     5.8
+    ],
+    [
+     "2022-10-01",
+     5.91
+    ],
+    [
+     "2022-11-01",
+     5.92
+    ],
+    [
+     "2022-12-01",
+     6.02
+    ],
+    [
+     "2023-01-01",
+     6.22
+    ],
+    [
+     "2023-02-01",
+     6.25
+    ],
+    [
+     "2023-03-01",
+     6.19
+    ],
+    [
+     "2023-04-01",
+     6.35
+    ],
+    [
+     "2023-05-01",
+     6.47
+    ],
+    [
+     "2023-06-01",
+     6.42
+    ],
+    [
+     "2023-07-01",
+     6.31
+    ],
+    [
+     "2023-08-01",
+     6.2
+    ],
+    [
+     "2023-09-01",
+     6.07
+    ],
+    [
+     "2023-10-01",
+     6.05
+    ],
+    [
+     "2023-11-01",
+     5.91
+    ],
+    [
+     "2023-12-01",
+     5.73
+    ],
+    [
+     "2024-01-01",
+     5.7
+    ],
+    [
+     "2024-02-01",
+     5.66
+    ],
+    [
+     "2024-03-01",
+     5.58
+    ],
+    [
+     "2024-04-01",
+     5.63
+    ],
+    [
+     "2024-05-01",
+     5.72
+    ],
+    [
+     "2024-06-01",
+     5.59
+    ],
+    [
+     "2024-07-01",
+     5.65
+    ],
+    [
+     "2024-08-01",
+     5.65
+    ],
+    [
+     "2024-09-01",
+     5.69
+    ],
+    [
+     "2024-10-01",
+     5.59
+    ],
+    [
+     "2024-11-01",
+     5.47
+    ],
+    [
+     "2024-12-01",
+     5.4
+    ],
+    [
+     "2025-01-01",
+     5.74
+    ],
+    [
+     "2025-02-01",
+     5.81
+    ],
+    [
+     "2025-03-01",
+     5.91
+    ],
+    [
+     "2025-04-01",
+     6.21
+    ],
+    [
+     "2025-05-01",
+     6.38
+    ],
+    [
+     "2025-06-01",
+     6.5
+    ],
+    [
+     "2025-07-01",
+     6.73
+    ],
+    [
+     "2025-08-01",
+     6.97
+    ],
+    [
+     "2025-09-01",
+     6.89
+    ],
+    [
+     "2025-10-01",
+     6.86
+    ],
+    [
+     "2025-11-01",
+     6.94
+    ],
+    [
+     "2025-12-01",
+     7.06
+    ],
+    [
+     "2026-01-01",
+     7.17
+    ],
+    [
+     "2026-02-01",
+     7.42
+    ],
+    [
+     "2026-03-01",
+     7.25
+    ],
+    [
+     "2026-04-01",
+     7.37
+    ],
+    [
+     "2026-05-01",
+     7.56
+    ],
+    [
+     "2026-06-01",
+     7.38
+    ],
+    [
+     "2026-07-01",
+     7.79
+    ],
+    [
+     "2026-08-01",
+     8.03
+    ],
+    [
+     "2026-09-01",
+     8.1
+    ],
+    [
+     "2026-10-01",
+     8.2
+    ]
+   ],
+   "atualizado": "2026-12-20",
+   "variacao": 0.1
+  },
   "pib_4tri": {
    "nome": "PIB: crescimento em 4 trimestres",
    "unidade": "%",
@@ -2133,7 +3673,7 @@
    "nome": "PIB per capita",
    "unidade": "US$ constantes",
    "melhor": "alto",
-   "grupo": "social",
+   "grupo": "economia",
    "fonte": "Banco Mundial, NY.GDP.PCAP.KD",
    "link": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=BR",
    "pontos": [
@@ -2241,11 +3781,168 @@
    "atualizado": "2026-12-20",
    "variacao": 181.251
   },
+  "pobreza_aprendizagem": {
+   "nome": "Pobreza de aprendizagem (crianças de 10 anos que não leem um texto simples)",
+   "unidade": "%",
+   "melhor": "baixo",
+   "grupo": "educacao",
+   "fonte": "Banco Mundial, SE.LPV.PRIM",
+   "link": "https://data.worldbank.org/indicator/SE.LPV.PRIM?locations=BR",
+   "pontos": [
+    [
+     "2006",
+     51.291
+    ],
+    [
+     "2013",
+     48.247
+    ],
+    [
+     "2019",
+     46.898
+    ]
+   ],
+   "atualizado": "2026-12-20",
+   "variacao": -1.349
+  },
+  "capital_humano": {
+   "nome": "Índice de Capital Humano (Banco Mundial)",
+   "unidade": "0 a 1",
+   "melhor": "alto",
+   "grupo": "educacao",
+   "fonte": "Banco Mundial, HD.HCI.OVRL",
+   "link": "https://data.worldbank.org/indicator/HD.HCI.OVRL?locations=BR",
+   "pontos": [
+    [
+     "2010",
+     0.533
+    ],
+    [
+     "2017",
+     0.56
+    ],
+    [
+     "2018",
+     0.546
+    ],
+    [
+     "2020",
+     0.551
+    ]
+   ],
+   "atualizado": "2026-12-20",
+   "variacao": 0.005
+  },
+  "alfabetizacao_adultos": {
+   "nome": "Alfabetização de adultos",
+   "unidade": "% (15 anos ou mais)",
+   "melhor": "alto",
+   "grupo": "educacao",
+   "fonte": "Banco Mundial, SE.ADT.LITR.ZS",
+   "link": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=BR",
+   "pontos": [
+    [
+     "1980",
+     74.59
+    ],
+    [
+     "2000",
+     86.37
+    ],
+    [
+     "2004",
+     88.62
+    ],
+    [
+     "2006",
+     89.62
+    ],
+    [
+     "2007",
+     90.01
+    ],
+    [
+     "2008",
+     90.04
+    ],
+    [
+     "2009",
+     90.3
+    ],
+    [
+     "2010",
+     90.38
+    ],
+    [
+     "2011",
+     91.41
+    ],
+    [
+     "2012",
+     91.34
+    ],
+    [
+     "2013",
+     91.48
+    ],
+    [
+     "2014",
+     91.73
+    ],
+    [
+     "2015",
+     92.05
+    ],
+    [
+     "2016",
+     92.81
+    ],
+    [
+     "2017",
+     93.08
+    ],
+    [
+     "2018",
+     93.23
+    ],
+    [
+     "2019",
+     93.893
+    ],
+    [
+     "2020",
+     94.744
+    ],
+    [
+     "2021",
+     94.773
+    ],
+    [
+     "2022",
+     95.09
+    ],
+    [
+     "2023",
+     94.573
+    ],
+    [
+     "2024",
+     94.74
+    ],
+    [
+     "2025",
+     95.09
+    ]
+   ],
+   "atualizado": "2026-12-20",
+   "variacao": 0.35
+  },
   "idh": {
    "nome": "IDH (PNUD)",
    "unidade": "índice",
    "grupo": "social",
    "melhor": "alto",
+   "referencia": null,
    "fonte": "Registro manual",
    "link": "https://hdr.undp.org/",
    "nota": "Cada ponto vem de um relatório diferente do PNUD; a metodologia pode mudar entre edições.",
@@ -2265,8 +3962,9 @@
   "prodes": {
    "nome": "Desmatamento na Amazônia (Prodes)",
    "unidade": "km²/ano",
-   "grupo": "social",
+   "grupo": "ambiente",
    "melhor": "baixo",
+   "referencia": null,
    "fonte": "Registro manual",
    "link": "https://terrabrasilis.dpi.inpe.br/",
    "nota": "Ano Prodes vai de agosto a julho. 2026 é estimativa; a taxa consolidada sai no 1º semestre seguinte.",
@@ -2304,6 +4002,7 @@
    "unidade": "R$",
    "grupo": "social",
    "melhor": "alto",
+   "referencia": null,
    "fonte": "Registro manual",
    "link": "https://www.planalto.gov.br/",
    "nota": "2027 é o valor da proposta de Orçamento; troque pelo valor do decreto quando sair.",
@@ -2341,6 +4040,7 @@
    "unidade": "situação",
    "grupo": "social",
    "melhor": "alto",
+   "referencia": null,
    "fonte": "Registro manual",
    "link": "https://www.fao.org/publications/home/fao-flagship-publications/the-state-of-food-security-and-nutrition-in-the-world",
    "nota": "Relatório SOFI anual. 'Fora' = subalimentação abaixo de 2,5% da população.",
@@ -2351,6 +4051,134 @@
     ]
    ],
    "manual": true
+  },
+  "carga_tributaria": {
+   "nome": "Carga tributária bruta",
+   "unidade": "% do PIB",
+   "grupo": "tributos",
+   "melhor": "baixo",
+   "referencia": null,
+   "fonte": "Registro manual",
+   "link": "https://www.gov.br/tesouronacional/pt-br/estatisticas-fiscais-e-planejamento/estatisticas-fiscais",
+   "nota": "Governo geral (União, estados e municípios), metodologia revisada do Tesouro. Sai uma vez por ano, em março ou abril.",
+   "pontos": [
+    [
+     "2023",
+     30.3
+    ],
+    [
+     "2024",
+     32.22
+    ],
+    [
+     "2025",
+     32.4
+    ]
+   ],
+   "manual": true,
+   "variacao": 0.18
+  },
+  "pisa_mat": {
+   "nome": "PISA: matemática",
+   "unidade": "pontos",
+   "grupo": "educacao",
+   "melhor": "alto",
+   "referencia": 469,
+   "fonte": "Registro manual",
+   "link": "https://www.oecd.org/pt/publications/resultdos-do-pisa-2025-volume-i_afb355f4-pt/brasil_c7e013c5-pt",
+   "nota": "Estudantes de 15 anos, a cada 3 anos. Média OCDE em 2025: 469. Próxima edição: 2028.",
+   "pontos": [
+    [
+     "2009",
+     386
+    ],
+    [
+     "2015",
+     377
+    ],
+    [
+     "2018",
+     384
+    ],
+    [
+     "2022",
+     379
+    ],
+    [
+     "2025",
+     377
+    ]
+   ],
+   "manual": true,
+   "variacao": -2
+  },
+  "pisa_leit": {
+   "nome": "PISA: leitura",
+   "unidade": "pontos",
+   "grupo": "educacao",
+   "melhor": "alto",
+   "referencia": 466,
+   "fonte": "Registro manual",
+   "link": "https://www.oecd.org/pt/publications/resultdos-do-pisa-2025-volume-i_afb355f4-pt/brasil_c7e013c5-pt",
+   "nota": "Estudantes de 15 anos, a cada 3 anos. Média OCDE em 2025: 466. Próxima edição: 2028.",
+   "pontos": [
+    [
+     "2009",
+     412
+    ],
+    [
+     "2015",
+     407
+    ],
+    [
+     "2018",
+     413
+    ],
+    [
+     "2022",
+     410
+    ],
+    [
+     "2025",
+     408
+    ]
+   ],
+   "manual": true,
+   "variacao": -2
+  },
+  "pisa_cien": {
+   "nome": "PISA: ciências",
+   "unidade": "pontos",
+   "grupo": "educacao",
+   "melhor": "alto",
+   "referencia": 486,
+   "fonte": "Registro manual",
+   "link": "https://www.oecd.org/pt/publications/resultdos-do-pisa-2025-volume-i_afb355f4-pt/brasil_c7e013c5-pt",
+   "nota": "Estudantes de 15 anos, a cada 3 anos. Média OCDE em 2025: 486. Próxima edição: 2028.",
+   "pontos": [
+    [
+     "2009",
+     405
+    ],
+    [
+     "2015",
+     401
+    ],
+    [
+     "2018",
+     404
+    ],
+    [
+     "2022",
+     403
+    ],
+    [
+     "2025",
+     409
+    ]
+   ],
+   "manual": true,
+   "variacao": 6
   },
   "sm_ganho_real": {
    "nome": "Ganho real do salário mínimo",
@@ -3096,7 +4924,7 @@
    ]
   },
   "2537739": {
-   "id": 2537739,
+   "id": "2537739",
    "rotulo": "PLP 152/2025",
    "sigla": "PLP",
    "numero": 152,
@@ -3437,7 +5265,7 @@
    ]
   },
   "2419243": {
-   "id": 2419243,
+   "id": "2419243",
    "rotulo": "PLP 12/2024",
    "sigla": "PLP",
    "numero": 12,
@@ -3546,7 +5374,7 @@
    ]
   },
   "2664602": {
-   "id": 2664602,
+   "id": "2664602",
    "rotulo": "MPV 1407/2026",
    "sigla": "MPV",
    "numero": 1407,
@@ -3567,10 +5395,11 @@
     "info": "EVENTO_LEGISLATIVO"
    },
    "votacoes": [],
+   "promessas": [],
    "do_executivo": true
   },
   "2664149": {
-   "id": 2664149,
+   "id": "2664149",
    "rotulo": "MPV 1406/2026",
    "sigla": "MPV",
    "numero": 1406,
@@ -3591,10 +5420,11 @@
     "info": "EVENTO_LEGISLATIVO"
    },
    "votacoes": [],
+   "promessas": [],
    "do_executivo": true
   },
   "2662268": {
-   "id": 2662268,
+   "id": "2662268",
    "rotulo": "PL 6120/2026",
    "sigla": "PL",
    "numero": 6120,
@@ -3609,10 +5439,11 @@
    "situacao": "Aguardando Chancela e Publicação do Despacho",
    "link": "https://www.camara.leg.br/propostas-legislativas/2662268",
    "votacoes": [],
+   "promessas": [],
    "do_executivo": true
   },
   "2662264": {
-   "id": 2662264,
+   "id": "2662264",
    "rotulo": "MPV 1405/2026",
    "sigla": "MPV",
    "numero": 1405,
@@ -3633,10 +5464,13 @@
     "info": "EVENTO_LEGISLATIVO"
    },
    "votacoes": [],
+   "promessas": [
+    "ministerio-seguranca"
+   ],
    "do_executivo": true
   },
   "2662263": {
-   "id": 2662263,
+   "id": "2662263",
    "rotulo": "MPV 1404/2026",
    "sigla": "MPV",
    "numero": 1404,
@@ -3657,10 +5491,11 @@
     "info": "EVENTO_LEGISLATIVO"
    },
    "votacoes": [],
+   "promessas": [],
    "do_executivo": true
   },
   "2660824": {
-   "id": 2660824,
+   "id": "2660824",
    "rotulo": "MPV 1403/2026",
    "sigla": "MPV",
    "numero": 1403,
@@ -3681,10 +5516,11 @@
     "info": "EVENTO_LEGISLATIVO"
    },
    "votacoes": [],
+   "promessas": [],
    "do_executivo": true
   },
   "2660823": {
-   "id": 2660823,
+   "id": "2660823",
    "rotulo": "MPV 1402/2026",
    "sigla": "MPV",
    "numero": 1402,
@@ -3705,10 +5541,11 @@
     "info": "EVENTO_LEGISLATIVO"
    },
    "votacoes": [],
+   "promessas": [],
    "do_executivo": true
   },
   "2660822": {
-   "id": 2660822,
+   "id": "2660822",
    "rotulo": "MPV 1401/2026",
    "sigla": "MPV",
    "numero": 1401,
@@ -3729,10 +5566,11 @@
     "info": "DOCUMENTO"
    },
    "votacoes": [],
+   "promessas": [],
    "do_executivo": true
   },
   "2660568": {
-   "id": 2660568,
+   "id": "2660568",
    "rotulo": "PL 6017/2026",
    "sigla": "PL",
    "numero": 6017,
@@ -3747,10 +5585,11 @@
    "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
    "link": "https://www.camara.leg.br/propostas-legislativas/2660568",
    "votacoes": [],
+   "promessas": [],
    "do_executivo": true
   },
   "2651386": {
-   "id": 2651386,
+   "id": "2651386",
    "rotulo": "MPV 1400/2026",
    "sigla": "MPV",
    "numero": 1400,
@@ -3771,10 +5610,11 @@
     "info": "EVENTO_LEGISLATIVO"
    },
    "votacoes": [],
+   "promessas": [],
    "do_executivo": true
   },
   "2651183": {
-   "id": 2651183,
+   "id": "2651183",
    "rotulo": "MPV 1399/2026",
    "sigla": "MPV",
    "numero": 1399,
@@ -3804,10 +5644,13 @@
      "proposicao_id": "2651384"
     }
    ],
+   "promessas": [
+    "reforma-tributaria"
+   ],
    "do_executivo": true
   },
   "2651102": {
-   "id": 2651102,
+   "id": "2651102",
    "rotulo": "PEC 22/2026",
    "sigla": "PEC",
    "numero": 22,
@@ -3822,10 +5665,13 @@
    "situacao": "Tramitação Finalizada",
    "link": "https://www.camara.leg.br/propostas-legislativas/2651102",
    "votacoes": [],
+   "promessas": [
+    "reforma-tributaria"
+   ],
    "do_executivo": true
   },
   "2650051": {
-   "id": 2650051,
+   "id": "2650051",
    "rotulo": "PL 5742/2026",
    "sigla": "PL",
    "numero": 5742,
@@ -3865,6 +5711,7 @@
      "orientacao_governo": null
     }
    ],
+   "promessas": [],
    "do_executivo": true
   }
  },
@@ -4840,6 +6687,24 @@
    "orientacao_governo": null
   },
   {
+   "id": "2650051-30",
+   "data": "2026-12-09",
+   "orgao": "PLEN",
+   "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Soraya Santos (PL/RJ).",
+   "aprovada": 1,
+   "proposicao_id": "2650051",
+   "orientacao_governo": null
+  },
+  {
+   "id": "2650051-27",
+   "data": "2026-12-09",
+   "orgao": "PLEN",
+   "descricao": "Aprovado o Substitutivo Reformulado ao Projeto de Lei nº 5.742, de 2026, adotado pela relatora da Comissão de Finanças e Tributação.",
+   "aprovada": 1,
+   "proposicao_id": "2650051",
+   "orientacao_governo": null
+  },
+  {
    "id": "2532113-40",
    "data": "2026-11-26",
    "orgao": "PLEN",
@@ -5761,7 +7626,8 @@
    "descricao": "O plano condiciona a criação do ministério à aprovação da PEC da Segurança Pública.",
    "tipo": "legislativa",
    "proposicoes": [
-    2500080
+    2500080,
+    "2662264"
    ],
    "status": "andamento",
    "motivo": "PEC 18/2025: Virou lei ou emenda. Falta o governo executar."
@@ -5787,8 +7653,8 @@
    "descricao": "Remuneração e direitos previdenciários de motoristas e entregadores de plataformas.",
    "tipo": "legislativa",
    "proposicoes": [
-    2537739,
-    2419243
+    "2537739",
+    "2419243"
    ],
    "status": "andamento",
    "motivo": "PLP 152/2025: Pronta para Pauta."
@@ -5883,7 +7749,10 @@
    "titulo": "Implementar a reforma tributária do consumo e o cashback para baixa renda",
    "descricao": "As leis já foram aprovadas; a promessa é cumprir as etapas de transição.",
    "tipo": "execucao",
-   "proposicoes": [],
+   "proposicoes": [
+    "2651183",
+    "2651102"
+   ],
    "manual": true,
    "data_manual": "2026-12-14",
    "status": "andamento",
@@ -5967,17 +7836,151 @@
   "total": 18
  },
  "fonte_plano": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/propostas-de-governo-dos-candidatos-ao-cargo-de-presidente-da-republica-eleicoes-2026/lula-propostas-de-governo",
+ "tributaria": {
+  "_leia": "Comparativo prometido x implementado da reforma tributária do consumo. Cada item: o que foi prometido (com fonte e data) e o que está sendo implementado (com fonte e data). situacao: dentro | acima | abaixo | pendente. Os números de carga tributária anual ficam em manuais.json (carga_tributaria).",
+  "resumo": "A reforma do consumo começa a ser cobrada em 2027 (CBS). A promessa central foi neutralidade: trocar cinco tributos por IBS e CBS sem aumentar a carga, com teto de 26,5% para a soma das alíquotas de referência.",
+  "itens": [
+   {
+    "id": "aliquota-referencia",
+    "tema": "Alíquota de referência total (IBS + CBS)",
+    "prometido": {
+     "valor": 26.5,
+     "texto": "Fazenda estimou 26,5% (8,8% CBS + 17,7% IBS); a LC 214/2025 fixou 26,5% como teto.",
+     "fonte": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/apresentacoes/2024/abril/2024-04-24_Regulamentacao-da-Reforma-Tributaria.pdf",
+     "data": "2024-04-24"
+    },
+    "implementado": {
+     "valor": 27.91,
+     "texto": "Comitê Gestor do IBS usou 27,91% (18,70% IBS + 9,21% CBS) como estimativa para projetar a arrecadação de 2027. Não é a alíquota definitiva.",
+     "fonte": "https://fenacon.org.br/reforma-tributaria/comite-gestor-estima-aliquota-do-iva-em-2791-acima-do-teto-previsto-na-reforma-tributaria/",
+     "data": "2026-07-29"
+    },
+    "unidade": "%",
+    "situacao": "acima",
+    "nota": "Se a estimativa oficial passar de 26,5%, a lei manda o Executivo enviar ao Congresso um projeto com medidas para reduzir a alíquota; não há corte automático."
+   },
+   {
+    "id": "cbs-2027",
+    "tema": "Alíquota da CBS em 2027",
+    "prometido": {
+     "valor": 11.3,
+     "texto": "Cálculo do TCU para manter a arrecadação federal (neutralidade).",
+     "fonte": "https://www.spacemoney.com.br/economia/legislacao/cae-aprova-cbs-10-5-2027/",
+     "data": "2026-12-09"
+    },
+    "implementado": {
+     "valor": 10.5,
+     "texto": "Senado fixou 10,5% por resolução, com premissas de menor sonegação e só 2024 como ano-base. Alíquota média efetiva estimada: 7,1% numa cesta de consumo das famílias.",
+     "fonte": "https://www.cnnbrasil.com.br/economia/comissao-do-senado-aprova-aliquota-de-105-para-cbs-em-2027/",
+     "data": "2026-12-09"
+    },
+    "unidade": "%",
+    "situacao": "abaixo"
+   },
+   {
+    "id": "cronograma",
+    "tema": "Início da cobrança da CBS em 2027",
+    "prometido": {
+     "texto": "2026 como ano de teste; CBS cobrada a partir de 2027; transição completa até 2033.",
+     "fonte": "https://www12.senado.leg.br/noticias/destaques/reforma-tributaria/",
+     "data": "2026-01-02"
+    },
+    "implementado": {
+     "texto": "Entidades empresariais e a OAB pediram adiamento ao STF; Toffoli rejeitou os pedidos e manteve a cobrança da CBS em 2027.",
+     "fonte": "https://exame.com/arquivo/reforma-tributaria-especial/",
+     "data": "2026-12-16"
+    },
+    "situacao": "dentro"
+   },
+   {
+    "id": "neutralidade",
+    "tema": "Neutralidade: a carga total não sobe",
+    "prometido": {
+     "texto": "Alíquotas calculadas para preservar a arrecadação, sem aumentar a carga.",
+     "fonte": "https://legis.senado.leg.br/sdleg-getter/documento?dm=9861594",
+     "data": null
+    },
+    "implementado": {
+     "texto": "Só será medível a partir de 2027. A carga bruta já estava em recorde em 2025 (32,4% do PIB), puxada por Imposto de Renda e IOF, não pela reforma do consumo.",
+     "fonte": "https://www.infomoney.com.br/?p=3288224",
+     "data": "2026-04-10"
+    },
+    "situacao": "pendente",
+    "indicador": "carga_tributaria"
+   }
+  ]
+ },
+ "cortes": {
+  "_leia": "Bloqueios e contingenciamentos do Orçamento federal (Relatórios Bimestrais de Avaliação de Receitas e Despesas). Valores acumulados no ano, em R$ bilhões. Bloqueio = para caber no limite de gastos; contingenciamento = para cumprir a meta de resultado. Acrescente cada relatório novo (sai a cada dois meses). Em 'outros' entram cortes de programas e áreas fora desses relatórios.",
+  "fonte": "https://www.gov.br/planejamento/pt-br/assuntos/orcamento/relatorios-de-avaliacao-fiscal",
+  "relatorios": [
+   {
+    "ano": 2026,
+    "bimestre": 1,
+    "data": "2026-03-24",
+    "bloqueio": 1.6,
+    "contingenciamento": 0.0,
+    "nota": "Primeiro bloqueio do ano.",
+    "fonte": "https://www.band.com.br/noticias/governo-bloqueia-r-16-bilhao-do-orcamento-de-2026-202603241715"
+   },
+   {
+    "ano": 2026,
+    "bimestre": 2,
+    "data": "2026-05-22",
+    "bloqueio": 23.7,
+    "contingenciamento": 0.0,
+    "nota": "Bloqueio adicional de R$ 22,1 bi; Defesa e Cidades foram as pastas mais afetadas.",
+    "fonte": "https://www.infomoney.com.br/?p=3353851"
+   },
+   {
+    "ano": 2026,
+    "bimestre": 3,
+    "data": "2026-07-24",
+    "bloqueio": 17.9,
+    "contingenciamento": 0.0,
+    "nota": "Desbloqueio de R$ 5,7 bi; R$ 3,77 bi do bloqueio recaem sobre emendas.",
+    "fonte": "https://www.gov.br/planejamento/pt-br/assuntos/noticias-defeso-eleitoral-2026/publicado-decreto-de-programacao-que-detalha-reducao-de-r-5-741-bilhoes-em-bloqueio-de-despesas"
+   },
+   {
+    "ano": 2026,
+    "bimestre": 4,
+    "data": "2026-09",
+    "bloqueio": 2.4,
+    "contingenciamento": 13.6,
+    "nota": "Primeiro contingenciamento do ano.",
+    "fonte": "https://correiodoestado.com.br/brasil/2026/12/01/governo-detalha-contencao-de-r-126-bilhoes-no-orcamento-de-2026.html"
+   },
+   {
+    "ano": 2026,
+    "bimestre": 5,
+    "data": "2026-11-24",
+    "bloqueio": 0.3,
+    "contingenciamento": 12.3,
+    "nota": "Contenção total de R$ 12,6 bi; decreto encerrou o faseamento de empenho.",
+    "fonte": "https://www.agrolink.com.br/noticias/governo-libera-r--3-43-bilhoes-do-orcamento-apos-ajuste-fiscal_521471.html"
+   }
+  ],
+  "outros": []
+ },
+ "fora_plano": [],
  "log": [
   "SGS 432 Taxa Selic (meta)",
   "SGS 13522 Inflação IPCA em 12 meses",
   "SGS 24369 Taxa de desemprego (PNAD Contínua)",
   "SGS 13762 Dívida bruta do governo geral",
   "SGS 1 Dólar (PTAX compra)",
+  "SGS 29037 Endividamento das famílias",
+  "SGS 29038 Endividamento das famílias sem financiamento imobiliário",
+  "SGS 29034 Renda comprometida com dívidas",
+  "SGS 21112 Inadimplência das pessoas físicas (atraso > 90 dias)",
   "IBGE PIB",
   "Banco Mundial SI.POV.DDAY",
   "Banco Mundial SI.POV.GINI",
   "Banco Mundial SN.ITK.DEFC.ZS",
   "Banco Mundial NY.GDP.PCAP.KD",
+  "Banco Mundial SE.LPV.PRIM",
+  "Banco Mundial HD.HCI.OVRL",
+  "Banco Mundial SE.ADT.LITR.ZS",
   "Câmara PEC 18/2025",
   "Câmara PEC 221/2019",
   "Câmara PLP 152/2025",
