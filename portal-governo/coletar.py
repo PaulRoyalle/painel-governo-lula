@@ -32,6 +32,13 @@ def get_json(url, tentativas=3):
                 "Accept": "application/json"})
             with urllib.request.urlopen(req, timeout=40) as r:
                 return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code == 404:  # recurso inexistente (ex.: votação simbólica sem orientação): não é falha
+                return None
+            if i == tentativas - 1:
+                log(f"  falhou: {url} -> {e}")
+                return None
+            time.sleep(2 * (i + 1))
         except Exception as e:
             if i == tentativas - 1:
                 log(f"  falhou: {url} -> {e}")
@@ -83,6 +90,7 @@ def sgs(codigo, diaria):
                 pts.append([f"{aa}-{mm}-{dd}", v])
         except Exception:
             pass
+    pts = [p for p in pts if p[0] <= HOJE]  # Selic (432) vem preenchida até a próxima reunião do Copom
     pts.sort()
     if diaria:  # último valor de cada mês, para o gráfico ficar leve
         mens = {}
