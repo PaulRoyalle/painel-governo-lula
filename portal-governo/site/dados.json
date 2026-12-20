@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T13:16+00:00",
+ "gerado_em": "2026-12-20T14:10+00:00",
  "inicio_mandato": "2027-01-05",
  "inicio_feed": "2026-11-01",
  "indicadores": {
@@ -200,11 +200,7 @@
      13.75
     ],
     [
-     "2026-12-31",
-     13.75
-    ],
-    [
-     "2027-01-27",
+     "2026-12-20",
      13.75
     ]
    ],
@@ -5987,12 +5983,6 @@
   "Câmara PLP 152/2025",
   "Câmara PLP 12/2024",
   "Câmara: feed do Executivo",
-  "Câmara: votações do Plenário",
-  "  falhou: https://dadosabertos.camara.leg.br/api/v2/votacoes/2420059-21/orientacoes -> HTTP Error 404: Not Found",
-  "  falhou: https://dadosabertos.camara.leg.br/api/v2/votacoes/2340806-55/orientacoes -> HTTP Error 404: Not Found",
-  "  falhou: https://dadosabertos.camara.leg.br/api/v2/votacoes/2420059-20/orientacoes -> HTTP Error 404: Not Found",
-  "  falhou: https://dadosabertos.camara.leg.br/api/v2/votacoes/2641396-20/orientacoes -> HTTP Error 404: Not Found",
-  "  falhou: https://dadosabertos.camara.leg.br/api/v2/votacoes/2641072-20/orientacoes -> HTTP Error 404: Not Found",
-  "  falhou: https://dadosabertos.camara.leg.br/api/v2/votacoes/2640985-19/orientacoes -> HTTP Error 404: Not Found"
+  "Câmara: votações do Plenário"
  ]
 }
