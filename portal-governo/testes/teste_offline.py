@@ -68,7 +68,7 @@ def main():
     assert st["salario-minimo"] == "cumprida", d["indicadores"].get("sm_ganho_real")
     assert st["desmatamento"] == "andamento"
     assert "dolar" not in d["indicadores"]
-    assert d["governo_plenario"]["votacoes"] == 2
+    assert d["governo_plenario"]["votacoes"] == 1  # votação de março fica fora do feed (antes de nov/2026)
     tipos = {x["tipo"] for x in n}
     assert {"projeto", "sancao", "indicador", "derrota"} <= tipos, tipos
     print("placar", d["placar"])

@@ -323,51 +323,70 @@ def plenario(cache_vot):
         ini = fim + dt.timedelta(days=1)
     return out
 
+def terminal(p):
+    return p.get("estagio", 0) >= 4 or p.get("estagio", 0) < 0
+
 def coletar_congresso(promessas, antigo):
+    """Atualiza o que já se conhecia; nada some se uma fonte falhar ou o tempo acabar."""
     cache_vot = {v["id"]: v for v in antigo.get("plenario", [])}
     for p in antigo.get("proposicoes", {}).values():
         for v in p.get("votacoes", []):
             cache_vot.setdefault(v["id"], v)
-    props = {}
-    alvo = []
-    for pr in promessas:
-        for ref in pr.get("proposicoes", []):
-            alvo.append((ref["sigla"], ref["numero"], ref["ano"], pr["id"]))
-    for sigla, numero, ano, prid in alvo:
-        log(f"Câmara {sigla} {numero}/{ano}")
-        pid = buscar_proposicao(sigla, numero, ano)
-        if not pid:
-            continue
+    props = {k: dict(v, promessas=[]) for k, v in antigo.get("proposicoes", {}).items()}
+    def atualizar(pid):
+        pid = str(pid)
+        velho = props.get(pid)
+        if velho and terminal(velho):
+            return velho
         d = detalhar(pid, cache_vot)
         if d:
-            d.setdefault("promessas", []).append(prid)
-            props[str(pid)] = d
+            d["promessas"] = []
+            if velho and velho.get("do_executivo"):
+                d["do_executivo"] = True
+            props[pid] = d
+        return props.get(pid)
+    def achar(sigla, numero, ano):
+        return next((p for p in props.values() if p.get("sigla") == sigla and int(p.get("numero", 0)) == int(numero)
+                     and int(p.get("ano", 0)) == int(ano)), None)
+    for pr in promessas:
+        for ref in pr.get("proposicoes", []):
+            log(f"Câmara {ref['sigla']} {ref['numero']}/{ref['ano']}")
+            p = achar(ref["sigla"], ref["numero"], ref["ano"])
+            pid = p["id"] if p else buscar_proposicao(ref["sigla"], ref["numero"], ref["ano"])
+            if pid:
+                atualizar(pid)
     log("Câmara: feed do Executivo")
-    feed = []
+    sancoes = {str(f["id"]): f for f in antigo.get("sancoes", [])}
     for x in feed_executivo():
         sig = x.get("siglaTipo")
         ementa = x.get("ementa", "")
         if sig == "MSC" and "sanção" in ementa.lower():
-            feed.append({"id": x["id"], "tipo": "sancao", "rotulo": f'MSC {x["numero"]}/{x["ano"]}',
+            sancoes[str(x["id"])] = {"id": x["id"], "tipo": "sancao", "rotulo": f'MSC {x["numero"]}/{x["ano"]}',
                          "ementa": ementa, "data": (x.get("dataApresentacao") or "")[:10],
-                         "link": f'https://www.camara.leg.br/propostas-legislativas/{x["id"]}'})
+                         "link": f'https://www.camara.leg.br/propostas-legislativas/{x["id"]}'}
         elif sig in TIPOS_FEED:
-            pid = str(x["id"])
-            if pid not in props:
-                d = detalhar(x["id"], cache_vot)
-                if d: props[pid] = d
-            if pid in props:
-                props[pid]["do_executivo"] = True
-    # vincula projetos do Executivo às promessas por palavra-chave
+            p = atualizar(x["id"])
+            if p:
+                p["do_executivo"] = True
+    # projetos do Executivo já conhecidos que não vieram no feed desta vez também são atualizados
+    for pid, p in list(props.items()):
+        if p.get("do_executivo") and not terminal(p):
+            atualizar(pid)
+    # vínculos com promessas: refeitos a cada coleta a partir do config
     for pr in promessas:
+        for ref in pr.get("proposicoes", []):
+            p = achar(ref["sigla"], ref["numero"], ref["ano"])
+            if p and pr["id"] not in p["promessas"]:
+                p["promessas"].append(pr["id"])
         for pal in pr.get("palavras", []):
             for p in props.values():
-                if p.get("do_executivo") and pal.lower() in (p["ementa"] or "").lower():
-                    if pr["id"] not in p.setdefault("promessas", []):
+                if p.get("do_executivo") and pal.lower() in (p.get("ementa") or "").lower():
+                    if pr["id"] not in p["promessas"]:
                         p["promessas"].append(pr["id"])
     log("Câmara: votações do Plenário")
-    plen = plenario(cache_vot)
-    return props, feed, plen
+    plenario(cache_vot)
+    plen = [v for v in cache_vot.values() if v.get("orgao") == "PLEN" and (v.get("data") or "") >= INICIO_FEED]
+    return props, sorted(sancoes.values(), key=lambda f: f["data"], reverse=True)[:300], plen
 
 # ---------------------------------------------------------------- promessas
 def avaliar(promessas, ind, props):
