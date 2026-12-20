@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T15:46+00:00",
+ "gerado_em": "2026-12-20T16:53+00:00",
  "inicio_mandato": "2027-01-05",
  "inicio_feed": "2026-11-01",
  "indicadores": {
@@ -7985,10 +7985,7 @@
   "Câmara PEC 221/2019",
   "Câmara PLP 152/2025",
   "Câmara PLP 12/2024",
-  "  falhou: https://dadosabertos.camara.leg.br/api/v2/proposicoes/2419243 -> <urlopen error timed out>",
   "Câmara: feed do Executivo",
-  "  falhou: https://dadosabertos.camara.leg.br/api/v2/proposicoes?autor=Poder%20Executivo&dataApresentacaoInicio=2026-11-01&itens=100&pagina=1&ordem=DESC&ordenarPor=id -> <urlopen error timed out>",
-  "  tempo da coleta esgotado: fontes restantes ficam com o último valor bom",
   "Câmara: votações do Plenário"
  ],
  "aprovacao": {
