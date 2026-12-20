@@ -28,6 +28,9 @@ header{border-bottom:1px solid var(--rule)}
 nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px}
 nav a{flex:none;text-decoration:none;color:var(--ink);padding:8px 12px;border-radius:999px;font-size:14px;font-weight:500}
 nav a:hover{background:var(--soft)}
+nav a[aria-current=page]{background:var(--teal);color:var(--bg)}
+.aba{display:none}.aba.on{display:block}
+section.b.aba{border-top:0}
 @media(min-width:900px){header{position:sticky;top:0;background:var(--bg);z-index:5}}
 </style>
 <header><div class="w">
@@ -61,7 +64,7 @@ nav a:hover{background:var(--soft)}
 .tip b{display:block;font-weight:600}
 .out{font-size:13px;color:var(--mut);margin-top:6px}
 </style>
-<section id="resumo"><div class="w">
+<section class="aba" id="resumo"><div class="w">
  <h1 id="manchete">Acompanhamento do governo federal</h1>
  <p class="mut" id="sub">Uma nota de 0 a 10, feita só com dados oficiais e pesquisas, com regras abertas no fim da página.</p>
  <div class="hero">
@@ -102,7 +105,7 @@ section.b h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}
 .p .m{grid-column:2;font-size:14px}
 .tag{white-space:nowrap;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:2px}
 </style>
-<section class="b" id="promessas"><div class="w">
+<section class="b aba" id="promessas"><div class="w">
  <h2>Promessas</h2>
  <p class="mut">Cada promessa recebe um status automático. Onde não há dado oficial, o status é manual e aparece marcado.</p>
  <div class="big"><strong id="indice">–</strong><div><b>índice de cumprimento</b><div class="mut" id="indice-exp">de 0 a 100</div></div></div>
@@ -130,14 +133,14 @@ section.b h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}
 .carga .n{font:700 52px/1 "Libre Caslon Text",serif;color:var(--teal)}
 .carga svg{width:100%;height:110px;display:block}
 </style>
-<section class="b" id="tributaria"><div class="w">
+<section class="b aba" id="tributaria"><div class="w">
  <h2>Reforma tributária: prometido x implementado</h2>
  <p class="mut" id="tr-resumo"></p>
  <div class="carga" id="carga"></div>
  <div class="tr" id="tr"></div>
 </div></section>
 
-<section class="b" id="fora"><div class="w">
+<section class="b aba" id="fora"><div class="w">
  <h2>Fora do plano</h2>
  <p class="mut">Projetos, medidas provisórias e PECs que o governo mandou ao Congresso e que não se ligam a nenhuma promessa do plano. Entram sozinhos a cada coleta.</p>
  <div class="scroll"><table class="stack"><thead><tr><th>Medida</th><th>Apresentada</th><th>Situação</th></tr></thead><tbody id="fora-lista"></tbody></table></div>
@@ -151,7 +154,7 @@ section.b h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}
 .k{font-size:12px;font-weight:600;color:var(--teal);text-transform:none}
 .mais{margin-top:14px;border:1px solid var(--rule);background:none;border-radius:6px;padding:10px 16px;min-height:44px;cursor:pointer}
 </style>
-<section class="b" id="noticias"><div class="w">
+<section class="b aba" id="noticias"><div class="w">
  <h2>Notícias do painel</h2>
  <p class="mut">Gerado sozinho a cada coleta: projetos novos do governo, mudanças de tramitação, votações, sanções, derrotas no Plenário e indicadores novos.</p>
  <div class="filt" id="filtro-not"></div>
@@ -171,7 +174,7 @@ th{font-weight:600;color:var(--mut);font-size:13px}
 .estagio span.on{background:var(--teal)}.estagio.neg span.on{background:var(--bad)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
 </style>
-<section class="b" id="congresso"><div class="w">
+<section class="b aba" id="congresso"><div class="w">
  <h2>Congresso</h2>
  <div class="cg">
   <div>
@@ -198,7 +201,7 @@ th{font-weight:600;color:var(--mut);font-size:13px}
 .cr .bar span{display:block;height:100%}
 .cr small{grid-column:2/4;color:var(--mut);font-size:13px}
 </style>
-<section class="b" id="cortes"><div class="w">
+<section class="b aba" id="cortes"><div class="w">
  <h2>Cortes no Orçamento</h2>
  <div class="ct">
   <div><div class="mut">Contenção vigente</div><div class="n" id="ct-total">–</div><p class="mut" id="ct-sub"></p>
@@ -215,7 +218,7 @@ th{font-weight:600;color:var(--mut);font-size:13px}
 .ic .src{font-size:12px;color:var(--mut)}
 .aviso{color:var(--and);font-size:12px}
 </style>
-<section class="b" id="indicadores"><div class="w">
+<section class="b aba" id="indicadores"><div class="w">
  <h2>Indicadores do país</h2>
  <p class="mut">Mensais e trimestrais vêm direto do Banco Central e do IBGE; anuais do Banco Mundial, Tesouro, OCDE (PISA), PNUD, INPE e FAO.</p>
  <div class="filt" id="filtro-ind"></div>
@@ -227,7 +230,7 @@ th{font-weight:600;color:var(--mut);font-size:13px}
 #metodo h3{font:600 16px Inter,sans-serif;margin-bottom:6px}
 footer{padding:28px 0 40px;border-top:1px solid var(--rule)}
 </style>
-<section class="b" id="metodo"><div class="w">
+<section class="b aba" id="metodo"><div class="w">
  <h2>Como funciona</h2>
  <div class="cols">
   <div><h3>Nota do governo</h3>Média de quatro pilares (promessas, economia, bolso das famílias e aprovação), cada um de 0 a 10. 7 ou mais é bom; de 5 a 6,9, regular; abaixo de 5, ruim. Os critérios de cada item aparecem em "Por quê?" e podem ser mudados no arquivo config/nota.json. É uma convenção deste painel, não uma avaliação oficial.</div>
@@ -266,7 +269,7 @@ function render(){
  $('#barra').innerHTML=Object.keys(ST).filter(k=>c[k]).map(k=>`<span title="${ST[k][0]}: ${c[k]}" style="width:${100*c[k]/pl.total}%;background:${ST[k][1]}"></span>`).join('');
  $('#legenda').innerHTML=Object.keys(ST).filter(k=>c[k]).map(k=>`<span><i style="background:${ST[k][1]}"></i>${ST[k][0]} ${c[k]}</span>`).join('');
  resumo();
- promessas();tributaria();fora();noticias();congresso();cortes();indicadores();
+ promessas();tributaria();fora();noticias();congresso();cortes();indicadores();aba();
 }
 
 function botoes(el,opts,cur,cb){el.innerHTML=opts.map(([k,t])=>`<button data-k="${esc(k)}" aria-pressed="${k===cur}">${esc(t)}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(b)cb(b.dataset.k)}}
@@ -393,6 +396,17 @@ function desenhar(){
  document.querySelectorAll('#ig .ch').forEach(el=>{const i=D.indicadores[el.dataset.k];
   grafico(el,[{nome:i.nome,cor:'var(--teal)',pts:i.pontos.filter(p=>typeof p[1]==='number')}],{u:' '+i.unidade,h:120,ref:typeof i.referencia==='number'?i.referencia:null,refRot:'OCDE'})});
 }
+// uma página por aba: só a seção escolhida aparece
+const ABAS=[...document.querySelectorAll('.aba')].map(s=>s.id);
+function aba(){
+ const h=location.hash.slice(1),id=ABAS.includes(h)?h:'resumo';
+ document.querySelectorAll('.aba').forEach(s=>s.classList.toggle('on',s.id===id));
+ document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ const at=document.querySelector('nav a[aria-current]');if(at)at.scrollIntoView({block:'nearest',inline:'center'});
+ window.scrollTo(0,0);
+ if(D){document.querySelectorAll('#'+id+' .ch[data-g]').forEach(desenharG);if(id==='tributaria')tributaria()}
+}
+addEventListener('hashchange',aba);aba();
 let rw=0;const ro=new ResizeObserver(()=>{if(!D||Math.abs(innerWidth-rw)<8)return;rw=innerWidth;document.querySelectorAll('.ch[data-g]').forEach(desenharG);tributaria()});ro.observe(document.body);
 }
 </script>
