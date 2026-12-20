@@ -1,0 +1,18 @@
+{
+  "_leia": "Regras da nota do governo (0 a 10). Cada pilar é a média dos seus itens; a nota final é a média dos pilares com dado. Regra 'linear': x10 é o valor que vale nota 10 e x0 o que vale nota 0 (no meio, proporcional). Regra 'meta': nota 10 no centro da meta, 7 na borda da tolerância, caindo 2,5 pontos por ponto percentual fora dela. Mude os números se discordar dos critérios.",
+  "faixas": {"bom": 7, "regular": 5},
+  "pilares": [
+    {"id": "promessas", "nome": "Promessas", "pergunta": "Está cumprindo o que prometeu?", "itens": [{"tipo": "placar", "nome": "Índice de cumprimento"}]},
+    {"id": "economia", "nome": "Economia", "pergunta": "A economia vai bem?", "itens": [
+      {"indicador": "ipca12", "nome": "Inflação em 12 meses", "regra": "meta", "meta": 3, "tol": 1.5},
+      {"indicador": "desemprego", "nome": "Desemprego", "regra": "linear", "x10": 5, "x0": 12},
+      {"indicador": "pib_4tri", "nome": "Crescimento do PIB", "regra": "linear", "x10": 3, "x0": -3}
+    ]},
+    {"id": "bolso", "nome": "Bolso das famílias", "pergunta": "A vida das pessoas melhorou?", "itens": [
+      {"indicador": "sm_ganho_real", "nome": "Ganho real do salário mínimo", "regra": "linear", "x10": 2.5, "x0": -2.5},
+      {"indicador": "comprometimento", "nome": "Renda comprometida com dívidas", "regra": "linear", "x10": 20, "x0": 30},
+      {"indicador": "pobreza_extrema", "nome": "Pobreza extrema", "regra": "linear", "x10": 2, "x0": 10}
+    ]},
+    {"id": "aprovacao", "nome": "Aprovação", "pergunta": "A população aprova?", "itens": [{"tipo": "aprovacao", "nome": "Saldo aprova − desaprova", "x10": 20, "x0": -20}]}
+  ]
+}

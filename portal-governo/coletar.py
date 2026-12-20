@@ -453,6 +453,57 @@ def placar(avaliadas):
     indice = round(100 * sum(peso[a["status"]] for a in contaveis) / len(contaveis)) if contaveis else None
     return {"indice": indice, "contagem": cont, "avaliadas": len(contaveis), "total": len(avaliadas)}
 
+# ---------------------------------------------------------------- nota do governo
+def _clamp(x):
+    return max(0.0, min(10.0, x))
+
+def calcular_nota(cfg, ind, pl, aprov):
+    """Nota de 0 a 10 por pilar, com o porquê de cada item. Regras em config/nota.json."""
+    faixas = cfg.get("faixas", {"bom": 7, "regular": 5})
+    def rotulo(n):
+        return None if n is None else ("bom" if n >= faixas["bom"] else "regular" if n >= faixas["regular"] else "ruim")
+    pilares = []
+    for p in cfg.get("pilares", []):
+        itens = []
+        for it in p.get("itens", []):
+            r = {"nome": it.get("nome")}
+            if it.get("tipo") == "placar":
+                if pl.get("indice") is not None:
+                    r.update(nota=pl["indice"] / 10, valor=f'{pl["indice"]} de 100',
+                             explica=f'{pl["contagem"]["cumprida"]} cumpridas e {pl["contagem"]["andamento"]} em andamento, de {pl["avaliadas"]} avaliadas.')
+            elif it.get("tipo") == "aprovacao":
+                pts = aprov.get("pontos") or []
+                if pts:
+                    d, a, des = pts[-1]
+                    saldo = a - des
+                    r.update(nota=_clamp((saldo - it["x0"]) / (it["x10"] - it["x0"]) * 10), valor=f"{fmt(a)}% aprovam, {fmt(des)}% desaprovam",
+                             explica=f'Saldo de {saldo:+.0f} pontos ({aprov.get("instituto")}, {per(d)}). Saldo zero vale 5; +{it["x10"]} vale 10.')
+            else:
+                i = ind.get(it["indicador"], {})
+                pts = [x for x in i.get("pontos", []) if isinstance(x[1], (int, float))]
+                if pts:
+                    d, v = pts[-1]
+                    u = i.get("unidade", "")
+                    if it["regra"] == "meta":
+                        dist = abs(v - it["meta"])
+                        n = 10 - dist / it["tol"] * 3 if dist <= it["tol"] else 7 - (dist - it["tol"]) * 2.5
+                        exp = f'Meta de {fmt(it["meta"])}%, com tolerância até {fmt(it["meta"] + it["tol"])}%.'
+                    else:
+                        n = (v - it["x0"]) / (it["x10"] - it["x0"]) * 10
+                        exp = f'Vale 10 com {fmt(it["x10"])} e 0 com {fmt(it["x0"])}.'
+                    r.update(nota=_clamp(n), valor=f"{fmt(v)} {u} ({per(d)})", explica=exp)
+            if r.get("nota") is not None:
+                r["nota"] = round(r["nota"], 1)
+                r["situacao"] = rotulo(r["nota"])
+            itens.append(r)
+        ns = [x["nota"] for x in itens if x.get("nota") is not None]
+        n = round(sum(ns) / len(ns), 1) if ns else None
+        pilares.append({"id": p["id"], "nome": p["nome"], "pergunta": p.get("pergunta"), "nota": n,
+                        "situacao": rotulo(n), "itens": itens})
+    ns = [p["nota"] for p in pilares if p["nota"] is not None]
+    nota = round(sum(ns) / len(ns), 1) if ns else None
+    return {"nota": nota, "situacao": rotulo(nota), "faixas": faixas, "pilares": pilares}
+
 # ---------------------------------------------------------------- notícias (diferenças)
 def gerar_noticias(antigo, novo, noticias):
     vistos = {n["chave"] for n in noticias}
@@ -486,6 +537,15 @@ def gerar_noticias(antigo, novo, noticias):
             f"Bloqueio R$ {fmt(r['bloqueio'])} bi, contingenciamento R$ {fmt(r['contingenciamento'])} bi. {r.get('nota','')}", r.get("fonte", ""))
     for m in novo["fora_plano"]:
         add(f"fora-{m.get('data')}-{m.get('titulo','')[:40]}", m.get("data"), "fora_plano", m.get("titulo", ""), m.get("descricao", ""), m.get("link", ""))
+    na, nn = antigo.get("nota", {}), novo.get("nota", {})
+    if na.get("situacao") and nn.get("situacao") and na["situacao"] != nn["situacao"]:
+        add(f"nota-{HOJE}-{nn['situacao']}", HOJE, "nota", f"Nota do governo mudou de {na['situacao']} para {nn['situacao']}",
+            f"Nota atual: {fmt(nn['nota'])} de 10 (antes {fmt(na['nota'])}).")
+    ap = (novo.get("aprovacao") or {}).get("pontos") or []
+    if ap:
+        d, a, des = ap[-1]
+        add(f"aprov-{d}", d, "aprovacao", f"Pesquisa {novo['aprovacao'].get('instituto')}: {fmt(a)}% aprovam e {fmt(des)}% desaprovam o governo",
+            "", novo["aprovacao"].get("fonte", ""))
     for f in novo["sancoes"]:
         add(f"san-{f['id']}", f["data"], "sancao", "Presidente comunicou sanção de lei", f["ementa"], f["link"])
     ind_ant = antigo.get("indicadores", {})
@@ -553,6 +613,13 @@ def main():
             "cortes": ler(os.path.join(CFG, "cortes.json"), {}),
             "fora_plano": ler(os.path.join(CFG, "fora_plano.json"), {}).get("medidas", []),
             "log": LOG[-60:]}
+    aprov = ler(os.path.join(CFG, "aprovacao.json"), {})
+    novo["aprovacao"] = aprov
+    novo["nota"] = calcular_nota(ler(os.path.join(CFG, "nota.json"), {}), ind, novo["placar"], aprov)
+    hist = [h for h in antigo.get("historico_nota", []) if h[0] != HOJE]
+    if novo["nota"]["nota"] is not None:
+        hist.append([HOJE, novo["nota"]["nota"]] + [p["nota"] for p in novo["nota"]["pilares"]])
+    novo["historico_nota"] = sorted(hist)[-2000:]
     noticias = gerar_noticias(antigo, novo, ler(arq_not, []))
     gravar(arq_dados, novo)
     gravar(arq_not, noticias)

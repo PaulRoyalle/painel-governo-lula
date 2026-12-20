@@ -36,36 +36,59 @@ nav a:hover{background:var(--soft)}
 </div></header>
 
 <style>
-#resumo{padding:34px 0 40px;background:var(--soft)}
-.hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:36px}
-@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
-.hero h1{font-size:clamp(30px,4.6vw,50px);margin-bottom:12px}
-.big{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin:20px 0 10px}
-.big strong{font:700 clamp(64px,10vw,112px)/.9 "Libre Caslon Text",serif;color:var(--teal)}
+#resumo{padding:30px 0 40px;background:var(--soft)}
+#resumo h1{font-size:clamp(28px,4.2vw,46px);margin-bottom:6px}
+.hero{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:36px;margin-top:20px}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+.nt{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.nt strong{font:700 clamp(76px,11vw,120px)/.85 "Libre Caslon Text",serif}
+.nt .de{font-size:22px;color:var(--mut)}
+.selo{display:inline-block;font-weight:700;font-size:18px;padding:4px 12px;border-radius:6px;color:#fff}
+.escala{position:relative;height:14px;border-radius:7px;margin:18px 0 6px;background:linear-gradient(90deg,var(--bad) 0 50%,var(--and) 50% 70%,var(--ok) 70% 100%)}
+.escala i{position:absolute;top:-6px;width:4px;height:26px;background:var(--ink);border-radius:2px;transform:translateX(-2px)}
+.escala-l{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}
+.pil{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+@media(max-width:600px){.pil{grid-template-columns:minmax(0,1fr)}}
+.pc{background:var(--bg);border-radius:8px;padding:14px 16px;border-top:5px solid var(--rule)}
+.pc h3{font:600 16px/1.2 Inter,sans-serif}.pc .q{font-size:13px;color:var(--mut)}
+.pc .n{font:700 34px/1.1 "Libre Caslon Text",serif;margin:6px 0 2px}
+.pc details{font-size:13px;margin-top:6px}.pc summary{cursor:pointer;color:var(--teal);min-height:32px;display:flex;align-items:center}
+.pc li{margin:6px 0}.pc ul{padding-left:18px;margin:4px 0}
+.ap h3{font:600 17px/1.3 Inter,sans-serif}
+.ap .vals{display:flex;gap:24px;margin:6px 0 4px}.ap .vals b{display:block;font:700 30px/1 "Libre Caslon Text",serif}
+.ch{position:relative}.ch svg{width:100%;display:block;overflow:visible;touch-action:pan-y}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.35;padding:6px 9px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-110%);opacity:0;transition:opacity .1s;z-index:3}
+.tip b{display:block;font-weight:600}
+.out{font-size:13px;color:var(--mut);margin-top:6px}
+</style>
+<section id="resumo"><div class="w">
+ <h1 id="manchete">Acompanhamento do governo federal</h1>
+ <p class="mut" id="sub">Uma nota de 0 a 10, feita só com dados oficiais e pesquisas, com regras abertas no fim da página.</p>
+ <div class="hero">
+  <div>
+   <div class="nt"><div><strong id="nota-n">–</strong><span class="de">/10</span></div><div><span class="selo" id="nota-selo">…</span><p id="nota-frase" style="margin:8px 0 0;max-width:34ch"></p></div></div>
+   <div class="escala" id="escala"><i id="escala-m" style="left:0"></i></div>
+   <div class="escala-l"><span>0 · ruim</span><span>5 · regular</span><span>7 · bom</span><span>10</span></div>
+   <div class="pil" id="pilares"></div>
+  </div>
+  <div class="ap">
+   <h3>Aprovação do governo</h3>
+   <div class="vals" id="ap-vals"></div>
+   <div class="ch" id="ap-ch"></div>
+   <div class="out" id="ap-out"></div>
+   <h3 style="margin-top:22px">Nota ao longo do tempo</h3>
+   <div class="ch" id="hist-ch"></div>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.big{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin:16px 0 6px}
+.big strong{font:700 64px/.9 "Libre Caslon Text",serif;color:var(--teal)}
 .stack-bar{display:flex;height:18px;border-radius:4px;overflow:hidden;background:var(--rule);margin:14px 0 8px}
 .stack-bar span{display:block;height:100%}
 .leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px}
 .leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
-.figs{border-left:1px solid var(--rule);padding-left:24px}
-@media(max-width:820px){.figs{border-left:0;padding-left:0}}
-.fig{padding:12px 0;border-bottom:1px solid var(--rule)}
-.fig:last-child{border-bottom:0}
-.fig .v{font:700 28px/1.1 "Libre Caslon Text",serif}
-.fig small{display:block;color:var(--mut);font-size:13px}
-.up{color:var(--bad)}.down{color:var(--ok)}.neu{color:var(--mut)}
-</style>
-<section id="resumo"><div class="w hero">
- <div>
-  <h1 id="manchete">Acompanhamento do governo federal</h1>
-  <p class="mut" id="sub">Status de cada promessa do plano registrado no TSE, calculado a partir de dados oficiais.</p>
-  <div class="big"><strong id="indice">–</strong><div><b>índice de cumprimento</b><div class="mut" id="indice-exp">de 0 a 100</div></div></div>
-  <div class="stack-bar" id="barra"></div>
-  <div class="leg" id="legenda"></div>
- </div>
- <div class="figs" id="figs"></div>
-</div></section>
-
-<style>
 section.b{padding:44px 0;border-top:1px solid var(--rule)}
 section.b h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}
 .filt{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
@@ -82,6 +105,9 @@ section.b h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}
 <section class="b" id="promessas"><div class="w">
  <h2>Promessas</h2>
  <p class="mut">Cada promessa recebe um status automático. Onde não há dado oficial, o status é manual e aparece marcado.</p>
+ <div class="big"><strong id="indice">–</strong><div><b>índice de cumprimento</b><div class="mut" id="indice-exp">de 0 a 100</div></div></div>
+ <div class="stack-bar" id="barra"></div>
+ <div class="leg" id="legenda"></div>
  <div class="filt" id="filtro"></div>
  <div class="prom" id="lista-prom"></div>
 </div></section>
@@ -204,6 +230,7 @@ footer{padding:28px 0 40px;border-top:1px solid var(--rule)}
 <section class="b" id="metodo"><div class="w">
  <h2>Como funciona</h2>
  <div class="cols">
+  <div><h3>Nota do governo</h3>Média de quatro pilares (promessas, economia, bolso das famílias e aprovação), cada um de 0 a 10. 7 ou mais é bom; de 5 a 6,9, regular; abaixo de 5, ruim. Os critérios de cada item aparecem em "Por quê?" e podem ser mudados no arquivo config/nota.json. É uma convenção deste painel, não uma avaliação oficial.</div>
   <div><h3>Índice de cumprimento</h3>Cumprida vale 1, em andamento vale 0,5; não iniciada, parada ou descumprida vale 0. Promessas sem dado ou só em acompanhamento ficam fora da conta.</div>
   <div><h3>Promessas que dependem de lei</h3>O status segue o projeto mais avançado ligado à promessa, consultado na Câmara e no Senado. Se a promessa também exige ação do governo (ex.: criar ministério), ela só fica cumprida com confirmação manual.</div>
   <div><h3>Promessas medidas por indicador</h3>Salário mínimo: ganho real acima do IPCA. Desmatamento: queda da taxa Prodes até zero em 2030. Fome e pobreza: queda da pobreza extrema.</div>
@@ -234,13 +261,11 @@ function render(){
  $('#indice-exp').textContent=`${pl.avaliadas} de ${pl.total} promessas avaliadas`;
  const posse=new Date(D.inicio_mandato+'T12:00:00'),hoje=new Date();
  const dias=Math.round((hoje-posse)/864e5);
- $('#manchete').textContent=dias<0?`Faltam ${-dias} dias para a posse; ${c.cumprida} promessas já cumpridas`:`Dia ${dias+1} do mandato: ${c.cumprida} promessas cumpridas, ${c.andamento} em andamento`;
+ const NT=D.nota||{};
+ $('#manchete').textContent=(dias<0?`Faltam ${-dias} dias para a posse. `:`Dia ${dias+1} do mandato. `)+(NT.nota!=null?`Nota do governo: ${n1(NT.nota)}, ${({bom:'boa',regular:'regular',ruim:'ruim'})[NT.situacao]}.`:'');
  $('#barra').innerHTML=Object.keys(ST).filter(k=>c[k]).map(k=>`<span title="${ST[k][0]}: ${c[k]}" style="width:${100*c[k]/pl.total}%;background:${ST[k][1]}"></span>`).join('');
  $('#legenda').innerHTML=Object.keys(ST).filter(k=>c[k]).map(k=>`<span><i style="background:${ST[k][1]}"></i>${ST[k][0]} ${c[k]}</span>`).join('');
- const I=D.indicadores;
- $('#figs').innerHTML=['ipca12','desemprego','selic','divida_bruta','pib_4tri'].filter(k=>I[k]).map(k=>{const i=I[k],p=i.pontos.at(-1),dv=i.variacao;
-  const cls=dv==null||i.melhor==='neutro'?'neu':(dv>0)===(i.melhor==='baixo')?'up':'down';
-  return`<div class="fig"><small>${esc(i.nome)}</small><div class="v">${nf(p[1])} <span style="font-size:15px">${esc(i.unidade)}</span></div><small>${per(p[0])}${dv!=null?` · <span class="${cls}">${dv>0?'+':''}${nf(dv)} vs anterior</span>`:''}</small></div>`}).join('')||'<p class="mut">Indicadores aparecem após a primeira coleta.</p>';
+ resumo();
  promessas();tributaria();fora();noticias();congresso();cortes();indicadores();
 }
 
@@ -252,7 +277,7 @@ function tributaria(){
  const c=D.indicadores.carga_tributaria;
  if(c){const p=c.pontos.at(-1),a=c.pontos.at(-2);$('#carga').innerHTML=`<div><div class="mut">${esc(c.nome)} (${esc(p[0])})</div><div class="n">${nf(p[1])}%</div><div class="mut">do PIB${a?` · ${a[1]<p[1]?'+':''}${nf(p[1]-a[1])} p.p. frente a ${esc(a[0])}`:''}</div><div class="nota">${esc(c.nota||'')} <a href="${esc(c.link)}" target="_blank" rel="noopener">Tesouro Nacional</a></div></div><svg id="carga-svg"></svg>`;
   const s=$('#carga-svg'),W=s.clientWidth||400,H=110,P=c.pontos,mx=Math.max(...P.map(x=>x[1]))*1.08,bw=Math.min(70,(W-20)/P.length-12);
-  s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=P.map((x,j)=>{const cx=10+j*(W-20)/P.length+((W-20)/P.length-bw)/2,h=(H-34)*x[1]/mx;return`<rect x="${cx}" y="${H-18-h}" width="${bw}" height="${h}" fill="${j===P.length-1?'var(--teal)':'var(--rule)'}"/><text x="${cx+bw/2}" y="${H-22-h}" font-size="12" text-anchor="middle" fill="var(--ink)">${nf(x[1],1)}</text><text x="${cx+bw/2}" y="${H-4}" font-size="11" text-anchor="middle" fill="var(--mut)">${esc(x[0])}</text>`}).join('')}
+  s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=P.map((x,j)=>{const cx=10+j*(W-20)/P.length+((W-20)/P.length-bw)/2,h=(H-34)*x[1]/mx;return`<rect x="${cx}" y="${H-18-h}" width="${bw}" height="${h}" fill="${j===P.length-1?'var(--teal)':'var(--rule)'}"><title>${esc(x[0])}: ${nf(x[1])}% do PIB</title></rect><text x="${cx+bw/2}" y="${H-22-h}" font-size="12" text-anchor="middle" fill="var(--ink)">${nf(x[1],1)}</text><text x="${cx+bw/2}" y="${H-4}" font-size="11" text-anchor="middle" fill="var(--mut)">${esc(x[0])}</text>`}).join('')}
  $('#tr').innerHTML=(T.itens||[]).map(i=>{const s=SIT[i.situacao]||SIT.pendente,p=i.prometido||{},m=i.implementado||{},u=esc(i.unidade||'');
   const temN=typeof p.valor==='number'&&typeof m.valor==='number',mx=temN?Math.max(p.valor,m.valor):0;
   const fonte=(x,t)=>x.fonte?`<a href="${esc(x.fonte)}" target="_blank" rel="noopener">${t}${x.data?' ('+dbr(x.data)+')':''}</a>`:'';
@@ -277,6 +302,61 @@ function cortes(){
  const O=C.outros||[];$('#ct-outros').innerHTML=O.length?`<h3 style="margin-top:24px">Outros cortes</h3><ul>${O.map(o=>`<li>${dbr(o.data)} — ${esc(o.titulo)}${o.valor?` (R$ ${nf(o.valor)} bi)`:''} ${o.link?`<a href="${esc(o.link)}" target="_blank" rel="noopener">Fonte</a>`:''}</li>`).join('')}</ul>`:'';
 }
 
+const n1=v=>typeof v==='number'?v.toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1}):'–';
+const COR={bom:'var(--ok)',regular:'var(--and)',ruim:'var(--bad)'},TXT={bom:'Bom',regular:'Regular',ruim:'Ruim'};
+const GR_={};let gid=0;
+// gráfico de linhas interativo: passe o mouse (ou o dedo) para ver o valor de cada ponto
+function grafico(el,series,o={}){
+ const id='g'+(++gid);el.dataset.g=id;GR_[id]={series,o};
+ el.innerHTML='<svg role="img"></svg><div class="tip"></div>';desenharG(el);
+}
+function desenharG(el){
+ const {series,o}=GR_[el.dataset.g],s=el.querySelector('svg'),tip=el.querySelector('.tip');
+ const W=el.clientWidth||300,H=o.h||130,L=o.semEixo?4:34,R=8,T=10,B=20;s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.style.height=H+'px';
+ const xs=[...new Set(series.flatMap(x=>x.pts.map(p=>String(p[0]))))].sort();
+ const vals=series.flatMap(x=>x.pts.map(p=>p[1])).filter(v=>typeof v==='number');
+ if(xs.length<2||!vals.length){s.innerHTML=`<text x="0" y="${H/2}" fill="var(--mut)" font-size="13">${xs.length?'Só um dado até agora: '+per(xs[0])+(vals.length?' = '+nf(vals.at(-1))+(o.u||''):''):'Sem dado ainda'}</text>`;return}
+ let mn=Math.min(...vals,o.ref??Infinity,o.min??Infinity),mx=Math.max(...vals,o.ref??-Infinity,o.max??-Infinity);
+ if(o.min==null&&o.max==null){const pad=(mx-mn)*.12||1;mn-=pad;mx+=pad}
+ const X=v=>L+xs.indexOf(String(v))*(W-L-R)/(xs.length-1),Y=v=>T+(1-(v-mn)/(mx-mn||1))*(H-T-B);
+ const posse=xs.findIndex(x=>x>=D.inicio_mandato.slice(0,x.length));
+ let g='';
+ if(!o.semEixo)for(const v of [mn+(mx-mn)*.1,(mn+mx)/2,mx-(mx-mn)*.1])g+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)" stroke-width=".6"/><text x="${L-5}" y="${Y(v)+4}" font-size="11" fill="var(--mut)" text-anchor="end">${nf(v,Math.abs(v)<10?1:0)}</text>`;
+ if(o.faixas)g+=o.faixas.map(([a,b,c])=>`<rect x="${L}" width="${W-L-R}" y="${Y(b)}" height="${Y(a)-Y(b)}" fill="${c}" opacity=".08"/>`).join('');
+ if(o.ref!=null)g+=`<line x1="${L}" x2="${W-R}" y1="${Y(o.ref)}" y2="${Y(o.ref)}" stroke="var(--and)" stroke-dasharray="4 3"/><text x="${W-R}" y="${Y(o.ref)-4}" font-size="11" fill="var(--and)" text-anchor="end">${esc(o.refRot||'')} ${nf(o.ref)}</text>`;
+ if(posse>0)g+=`<line x1="${X(xs[posse])}" x2="${X(xs[posse])}" y1="${T}" y2="${H-B}" stroke="var(--mut)" stroke-dasharray="2 3"/><text x="${X(xs[posse])+3}" y="${T+9}" font-size="10" fill="var(--mut)">posse</text>`;
+ for(const se of series){const P=se.pts.filter(p=>typeof p[1]==='number');if(!P.length)continue;
+  g+=`<path d="${P.map((p,j)=>(j?'L':'M')+X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join('')}" fill="none" stroke="${se.cor}" stroke-width="2.2" stroke-linejoin="round"/>`;
+  if(P.length<40)g+=P.map(p=>`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="2.2" fill="${se.cor}"/>`).join('');
+  g+=`<circle cx="${X(P.at(-1)[0])}" cy="${Y(P.at(-1)[1])}" r="4" fill="${se.cor}"/>`}
+ g+=`<text x="${L}" y="${H-4}" font-size="11" fill="var(--mut)">${per(xs[0])}</text><text x="${W-R}" y="${H-4}" font-size="11" fill="var(--mut)" text-anchor="end">${per(xs.at(-1))}</text>`;
+ g+=`<g class="hv" style="display:none"><line y1="${T}" y2="${H-B}" stroke="var(--ink)" stroke-width="1"/>${series.map(se=>`<circle r="5" fill="var(--bg)" stroke="${se.cor}" stroke-width="2.5"/>`).join('')}</g><rect x="${L}" y="0" width="${W-L-R}" height="${H}" fill="transparent"/>`;
+ s.innerHTML=g;
+ const hv=s.querySelector('.hv'),ln=hv.querySelector('line'),cs=hv.querySelectorAll('circle'),rc=s.querySelector('rect:last-child');
+ const mover=ev=>{const r=s.getBoundingClientRect(),cx=(ev.touches?ev.touches[0].clientX:ev.clientX)-r.left,k=Math.max(0,Math.min(xs.length-1,Math.round((cx-L)/((W-L-R)/(xs.length-1)))));
+  const x=xs[k],px=X(x);hv.style.display='';ln.setAttribute('x1',px);ln.setAttribute('x2',px);
+  let lin='';series.forEach((se,j)=>{const p=se.pts.find(q=>String(q[0])===x);if(p&&typeof p[1]==='number'){cs[j].style.display='';cs[j].setAttribute('cx',px);cs[j].setAttribute('cy',Y(p[1]));lin+=`<div>${series.length>1?`<span style="color:${se.cor}">●</span> ${esc(se.nome)}: `:''}<b style="display:inline">${nf(p[1])}${esc(o.u||'')}</b></div>`}else cs[j].style.display='none'});
+  tip.innerHTML=`<b>${per(x)}</b>${lin||'sem dado'}`;tip.style.left=Math.max(60,Math.min(W-60,px))+'px';tip.style.top=Math.min(...series.map(se=>{const p=se.pts.find(q=>String(q[0])===x);return p&&typeof p[1]==='number'?Y(p[1]):H}))+'px';tip.style.opacity=1};
+ const sair=()=>{hv.style.display='none';tip.style.opacity=0};
+ rc.addEventListener('pointermove',mover);rc.addEventListener('pointerdown',mover);rc.addEventListener('touchmove',mover,{passive:true});rc.addEventListener('pointerleave',sair);
+}
+function resumo(){
+ const N=D.nota||{},sit=N.situacao;
+ $('#nota-n').textContent=N.nota!=null?n1(N.nota):'–';$('#nota-n').style.color=COR[sit]||'inherit';
+ $('#nota-selo').textContent=TXT[sit]||'Sem dado';$('#nota-selo').style.background=COR[sit]||'var(--par)';
+ const pior=(N.pilares||[]).filter(p=>p.nota!=null).sort((a,b)=>a.nota-b.nota),melhor=pior.at(-1),fraco=pior[0];
+ $('#nota-frase').textContent=melhor&&fraco?`Ponto mais forte: ${melhor.nome.toLowerCase()} (${n1(melhor.nota)}). Ponto mais fraco: ${fraco.nome.toLowerCase()} (${n1(fraco.nota)}).`:'';
+ $('#escala-m').style.left=(N.nota??0)*10+'%';
+ $('#pilares').innerHTML=(N.pilares||[]).map(p=>`<div class="pc" style="border-top-color:${COR[p.situacao]||'var(--rule)'}"><h3>${esc(p.nome)}</h3><div class="q">${esc(p.pergunta||'')}</div><div class="n" style="color:${COR[p.situacao]||'inherit'}">${p.nota!=null?n1(p.nota):'–'} <span class="selo" style="font-size:12px;vertical-align:middle;background:${COR[p.situacao]||'var(--par)'}">${TXT[p.situacao]||'sem dado'}</span></div>
+  <details><summary>Por quê?</summary><ul>${p.itens.map(i=>`<li><b>${esc(i.nome)}</b>: ${esc(i.valor||'sem dado')}${i.nota!=null?` → <b style="color:${COR[i.situacao]}">${n1(i.nota)}</b>`:''}<br><span class="mut">${esc(i.explica||'')}</span></li>`).join('')}</ul></details></div>`).join('');
+ const A=D.aprovacao||{},P=A.pontos||[];
+ if(P.length){const u=P.at(-1);$('#ap-vals').innerHTML=`<div><span class="mut">Aprovam</span><b style="color:var(--ok)">${nf(u[1])}%</b></div><div><span class="mut">Desaprovam</span><b style="color:var(--bad)">${nf(u[2])}%</b></div><div><span class="mut">Pesquisa</span><b style="font-size:16px;font-family:Inter">${esc(A.instituto)}<br>${per(u[0])}</b></div>`;
+  grafico($('#ap-ch'),[{nome:'Aprovam',cor:'var(--ok)',pts:P.map(p=>[p[0],p[1]])},{nome:'Desaprovam',cor:'var(--bad)',pts:P.map(p=>[p[0],p[2]])}],{u:'%',h:170});
+  $('#ap-out').innerHTML=(A.outras||[]).map(o=>`${esc(o.instituto)} (${dbr(o.data)}): ${nf(o.aprova)}% aprovam, ${nf(o.desaprova)}% desaprovam${o.fonte?` · <a href="${esc(o.fonte)}" target="_blank" rel="noopener">fonte</a>`:''}`).join('<br>')+(A.fonte?`<br>Série principal: <a href="${esc(A.fonte)}" target="_blank" rel="noopener">${esc(A.instituto)}</a>. Passe o mouse no gráfico para ver cada rodada.`:'')}
+ const Hn=D.historico_nota||[];
+ grafico($('#hist-ch'),[{nome:'Nota',cor:'var(--ink)',pts:Hn.map(x=>[x[0],x[1]])}],{h:110,min:0,max:10,faixas:[[0,5,'var(--bad)'],[5,7,'var(--and)'],[7,10,'var(--ok)']]});
+}
+
 function promessas(){
  const P=D.promessas;
  botoes($('#filtro'),[['todas','Todas ('+P.length+')'],...Object.keys(ST).filter(k=>P.some(p=>p.status===k)).map(k=>[k,ST[k][0]])],fp,k=>{fp=k;promessas()});
@@ -284,7 +364,7 @@ function promessas(){
  $('#lista-prom').innerHTML=P.filter(p=>fp==='todas'||p.status===fp).sort((a,b)=>ordem.indexOf(a.status)-ordem.indexOf(b.status)).map(p=>`<div class="p"><span class="dot" style="background:${ST[p.status][1]}"></span><div><div class="t">${esc(p.tema)}</div><h3>${esc(p.titulo)}<span class="tag" style="background:${ST[p.status][1]};color:${["sem_dado","nao_iniciada"].includes(p.status)?"var(--ink)":"var(--bg)"}">${ST[p.status][0]}</span>${p.manual?'<span class="tag" style="border:1px solid var(--rule)">manual</span>':''}</h3></div><div class="m">${esc(p.motivo)}${p.proposicoes?.length?' '+p.proposicoes.map(id=>D.proposicoes[id]).filter(Boolean).map(x=>`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.rotulo)}</a>`).join(', '):''}</div></div>`).join('');
 }
 
-const TN={corte:'Cortes no Orçamento',fora_plano:'Fora do plano',projeto:'Projeto do governo',tramitacao:'Tramitação',votacao:'Votação',derrota:'Derrota no Plenário',sancao:'Sanção',indicador:'Indicador',promessa:'Promessa'};
+const TN={nota:'Nota do governo',aprovacao:'Pesquisa de aprovação',corte:'Cortes no Orçamento',fora_plano:'Fora do plano',projeto:'Projeto do governo',tramitacao:'Tramitação',votacao:'Votação',derrota:'Derrota no Plenário',sancao:'Sanção',indicador:'Indicador',promessa:'Promessa'};
 function noticias(){
  const tipos=[...new Set(N.map(n=>n.tipo))];
  botoes($('#filtro-not'),[['todas','Todas'],...tipos.map(t=>[t,TN[t]||t])],fn,k=>{fn=k;nShow=25;noticias()});
@@ -306,19 +386,14 @@ function indicadores(){
  const GR=[['economia','Economia'],['familias','Endividamento das famílias'],['educacao','Educação'],['tributos','Impostos'],['social','Social'],['ambiente','Meio ambiente']].filter(([g])=>Object.values(I).some(i=>i.grupo===g));
  botoes($('#filtro-ind'),[['todos','Todos'],...GR],fi,k=>{fi=k;indicadores()});
  $('#ig').innerHTML=Object.entries(I).filter(([k,i])=>fi==='todos'||i.grupo===fi).map(([k,i])=>{const p=i.pontos.at(-1);
-  return`<div class="ic"><h3>${esc(i.nome)}</h3><div class="v">${nf(p[1])} <span style="font-size:14px">${esc(i.unidade)}</span></div><div class="mut" style="font-size:13px">${per(p[0])}</div><svg data-k="${esc(k)}" role="img" aria-label="Gráfico ${esc(i.nome)}"></svg><div class="src">${i.link?`<a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.fonte)}</a>`:esc(i.fonte)}${i.nota?' · '+esc(i.nota):''}</div>${i.aviso?`<div class="aviso">${esc(i.aviso)}</div>`:''}</div>`}).join('');
+  return`<div class="ic"><h3>${esc(i.nome)}</h3><div class="v">${nf(p[1])} <span style="font-size:14px">${esc(i.unidade)}</span></div><div class="mut" style="font-size:13px">${per(p[0])}</div><div class="ch" data-k="${esc(k)}"></div><div class="src">${i.link?`<a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.fonte)}</a>`:esc(i.fonte)}${i.nota?' · '+esc(i.nota):''}</div>${i.aviso?`<div class="aviso">${esc(i.aviso)}</div>`:''}</div>`}).join('');
  desenhar();
 }
 function desenhar(){
- document.querySelectorAll('#ig svg').forEach(s=>{const i=D.indicadores[s.dataset.k],pts=i.pontos.filter(p=>typeof p[1]==='number');const W=s.clientWidth||290,H=90;s.setAttribute('viewBox',`0 0 ${W} ${H}`);
-  if(pts.length<2){s.innerHTML=`<text x="0" y="50" fill="var(--mut)" font-size="13">${pts.length?'Só um dado até agora':'Sem dado numérico'}</text>`;return}
-  const ys=pts.map(p=>p[1]),ref=typeof i.referencia==='number'?i.referencia:null,mn=Math.min(...ys,ref??Infinity),mx=Math.max(...ys,ref??-Infinity),r=mx-mn||1;
-  const X=j=>4+j*(W-8)/(pts.length-1),Y=v=>H-16-(v-mn)/r*(H-30);
-  const d=pts.map((p,j)=>`${j?'L':'M'}${X(j).toFixed(1)},${Y(p[1]).toFixed(1)}`).join('');
-  const posse=pts.findIndex(p=>String(p[0])>=D.inicio_mandato.slice(0,String(p[0]).length));
-  s.innerHTML=`${ref!=null?`<line x1="4" x2="${W-4}" y1="${Y(ref)}" y2="${Y(ref)}" stroke="var(--and)" stroke-dasharray="4 3"/><text x="${W-4}" y="${Y(ref)-4}" font-size="11" fill="var(--and)" text-anchor="end">OCDE ${ref}</text>`:''}${posse>0?`<line x1="${X(posse)}" x2="${X(posse)}" y1="4" y2="${H-14}" stroke="var(--rule)" stroke-dasharray="3 3"/>`:''}<path d="${d}" fill="none" stroke="var(--teal)" stroke-width="2"/><circle cx="${X(pts.length-1)}" cy="${Y(ys.at(-1))}" r="3.5" fill="var(--teal)"/><text x="2" y="${H-2}" font-size="11" fill="var(--mut)">${per(pts[0][0])}</text><text x="${W-2}" y="${H-2}" font-size="11" fill="var(--mut)" text-anchor="end">${per(pts.at(-1)[0])}</text>`});
+ document.querySelectorAll('#ig .ch').forEach(el=>{const i=D.indicadores[el.dataset.k];
+  grafico(el,[{nome:i.nome,cor:'var(--teal)',pts:i.pontos.filter(p=>typeof p[1]==='number')}],{u:' '+i.unidade,h:120,ref:typeof i.referencia==='number'?i.referencia:null,refRot:'OCDE'})});
 }
-const ro=new ResizeObserver(()=>D&&(desenhar(),tributaria()));ro.observe(document.body);
+let rw=0;const ro=new ResizeObserver(()=>{if(!D||Math.abs(innerWidth-rw)<8)return;rw=innerWidth;document.querySelectorAll('.ch[data-g]').forEach(desenharG);tributaria()});ro.observe(document.body);
 }
 </script>
 </body>
