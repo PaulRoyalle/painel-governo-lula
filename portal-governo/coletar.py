@@ -23,14 +23,23 @@ def log(msg):
     LOG.append(msg)
     print(msg, flush=True)
 
+INICIO = time.time()
+LIMITE_SEG = 12 * 60   # orçamento total da coleta; depois disso as fontes restantes mantêm o último valor
+_estourou = []
+
 def get_json(url, tentativas=3):
     """GET com retentativa. Devolve None se falhar (nunca derruba a coleta)."""
     for i in range(tentativas):
+        if time.time() - INICIO > LIMITE_SEG:
+            if not _estourou:
+                _estourou.append(1)
+                log("  tempo da coleta esgotado: fontes restantes ficam com o último valor bom")
+            return None
         try:
             req = urllib.request.Request(url, headers={
                 "User-Agent": "portal-acompanhamento-governo/1.0 (+github pages)",
                 "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=40) as r:
+            with urllib.request.urlopen(req, timeout=20) as r:
                 return json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
             if e.code == 404:  # recurso inexistente (ex.: votação simbólica sem orientação): não é falha
