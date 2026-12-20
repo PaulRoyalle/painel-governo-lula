@@ -1,0 +1,157 @@
+{
+  "_leia": "Lista de promessas acompanhadas. Edite à vontade. tipo: legislativa (status vem do Congresso), indicador (status vem de um indicador), execucao (status manual). 'manual' sobrepõe o cálculo automático: status = cumprida | andamento | parada | descumprida, com nota e data.",
+  "fonte_plano": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/propostas-de-governo-dos-candidatos-ao-cargo-de-presidente-da-republica-eleicoes-2026/lula-propostas-de-governo",
+  "promessas": [
+    {
+      "id": "ministerio-seguranca",
+      "tema": "Segurança pública",
+      "titulo": "Criar o Ministério da Segurança Pública",
+      "descricao": "O plano condiciona a criação do ministério à aprovação da PEC da Segurança Pública.",
+      "tipo": "legislativa",
+      "requer_execucao": true,
+      "proposicoes": [{"sigla": "PEC", "numero": 18, "ano": 2025}]
+    },
+    {
+      "id": "fim-6x1",
+      "tema": "Trabalho",
+      "titulo": "Acabar com a escala 6x1",
+      "descricao": "Duas folgas semanais e redução gradual da jornada, sem redução salarial.",
+      "tipo": "legislativa",
+      "proposicoes": [{"sigla": "PEC", "numero": 221, "ano": 2019}],
+      "manual": {"status": "cumprida", "nota": "Emenda Constitucional 141/2026 promulgada em 16/10/2026, antes do início do novo mandato.", "data": "2026-10-16"}
+    },
+    {
+      "id": "aplicativos",
+      "tema": "Trabalho",
+      "titulo": "Regulamentar o trabalho por aplicativos",
+      "descricao": "Remuneração e direitos previdenciários de motoristas e entregadores de plataformas.",
+      "tipo": "legislativa",
+      "proposicoes": [{"sigla": "PLP", "numero": 152, "ano": 2025}, {"sigla": "PLP", "numero": 12, "ano": 2024}],
+      "palavras": ["aplicativo", "plataforma digital"]
+    },
+    {
+      "id": "negociacao-servidores",
+      "tema": "Administração",
+      "titulo": "Regulamentar a negociação coletiva com servidores públicos",
+      "descricao": "Depende de lei; ainda sem projeto identificado.",
+      "tipo": "legislativa",
+      "proposicoes": [],
+      "palavras": ["negociação coletiva", "servidores públicos"]
+    },
+    {
+      "id": "emendas",
+      "tema": "Instituições",
+      "titulo": "Mudar o sistema de emendas parlamentares",
+      "descricao": "Depende de aprovação no Congresso.",
+      "tipo": "legislativa",
+      "proposicoes": [],
+      "palavras": ["emendas parlamentares", "emendas individuais"]
+    },
+    {
+      "id": "tarifa-zero",
+      "tema": "Mobilidade",
+      "titulo": "Transporte público gratuito nos fins de semana e feriados",
+      "descricao": "Promessa de campanha, sem prazo definido.",
+      "tipo": "legislativa",
+      "proposicoes": [],
+      "palavras": ["tarifa zero", "transporte público coletivo"]
+    },
+    {
+      "id": "pe-de-meia",
+      "tema": "Educação",
+      "titulo": "Fortalecer o Pé-de-Meia e levá-lo ao ensino superior",
+      "descricao": "Ampliação do programa de poupança para estudantes.",
+      "tipo": "legislativa",
+      "proposicoes": [],
+      "palavras": ["Pé-de-Meia"]
+    },
+    {
+      "id": "salario-minimo",
+      "tema": "Renda",
+      "titulo": "Salário mínimo sempre acima da inflação",
+      "descricao": "Reajuste pela inflação mais o crescimento do PIB, com ganho real limitado a 2,5% ao ano.",
+      "tipo": "indicador",
+      "indicador": "sm_ganho_real",
+      "regra": "positivo_todo_ano"
+    },
+    {
+      "id": "arcabouco",
+      "tema": "Contas públicas",
+      "titulo": "Manter o arcabouço fiscal",
+      "descricao": "Sem meta numérica no plano; o portal mostra a dívida bruta como termômetro.",
+      "tipo": "indicador",
+      "indicador": "divida_bruta",
+      "regra": "acompanhamento"
+    },
+    {
+      "id": "desmatamento",
+      "tema": "Meio ambiente",
+      "titulo": "Desmatamento zero até 2030",
+      "descricao": "Meta de desmatamento líquido zero; o portal mede a taxa anual Prodes da Amazônia.",
+      "tipo": "indicador",
+      "indicador": "prodes",
+      "regra": "queda_ate_zero",
+      "meta_ano": 2030
+    },
+    {
+      "id": "fome",
+      "tema": "Proteção social",
+      "titulo": "Manter o Brasil fora do Mapa da Fome e reduzir a pobreza",
+      "descricao": "Continuidade das políticas de renda e combate à fome.",
+      "tipo": "indicador",
+      "indicador": "pobreza_extrema",
+      "regra": "queda"
+    },
+    {
+      "id": "reforma-tributaria",
+      "tema": "Economia",
+      "titulo": "Implementar a reforma tributária do consumo e o cashback para baixa renda",
+      "descricao": "As leis já foram aprovadas; a promessa é cumprir as etapas de transição.",
+      "tipo": "execucao",
+      "manual": {"status": "andamento", "nota": "Transição prevista em lei, de 2026 a 2033.", "data": "2026-12-14"}
+    },
+    {
+      "id": "novo-pac",
+      "tema": "Infraestrutura",
+      "titulo": "Lançar nova etapa do PAC",
+      "descricao": "Obras públicas, concessões e investimento privado em transporte, energia e saneamento.",
+      "tipo": "execucao"
+    },
+    {
+      "id": "ensino-integral",
+      "tema": "Educação",
+      "titulo": "Ampliar o ensino em tempo integral",
+      "descricao": "Sem meta numérica no plano.",
+      "tipo": "execucao"
+    },
+    {
+      "id": "alfabetizacao",
+      "tema": "Educação",
+      "titulo": "Alfabetizar 80% das crianças na idade certa",
+      "descricao": "Medido pelo Indicador Criança Alfabetizada (Inep).",
+      "tipo": "execucao"
+    },
+    {
+      "id": "cancer-30-dias",
+      "tema": "Saúde",
+      "titulo": "Diagnóstico e início do tratamento de câncer no SUS em até 30 dias",
+      "descricao": "Dentro do programa Agora Tem Especialistas.",
+      "tipo": "execucao"
+    },
+    {
+      "id": "casas-mulher",
+      "tema": "Mulheres",
+      "titulo": "Concluir 30 Casas da Mulher Brasileira e 15 centros de referência",
+      "descricao": "Sem prazo definido.",
+      "tipo": "execucao"
+    },
+    {
+      "id": "mei-110",
+      "tema": "Economia",
+      "titulo": "Elevar o teto do MEI para R$ 110 mil",
+      "descricao": "Limite de faturamento anual do microempreendedor individual.",
+      "tipo": "execucao",
+      "manual": {"status": "cumprida", "nota": "Imprensa noticiou a sanção antes da eleição; confira a lei e ajuste se necessário.", "data": "2026-10-25"}
+    }
+  ]
+}

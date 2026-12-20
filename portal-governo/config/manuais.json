@@ -1,0 +1,33 @@
+{
+  "_leia": "Indicadores anuais sem API aberta. Acrescente um ponto quando sair o dado novo (o site avisa quando um dado está velho).",
+  "series": {
+    "idh": {
+      "nome": "IDH (PNUD)",
+      "unidade": "índice",
+      "fonte": "https://hdr.undp.org/",
+      "nota": "Cada ponto vem de um relatório diferente do PNUD; a metodologia pode mudar entre edições.",
+      "pontos": [["2023", 0.786], ["2025", 0.798]]
+    },
+    "prodes": {
+      "nome": "Desmatamento na Amazônia (Prodes)",
+      "unidade": "km²/ano",
+      "fonte": "https://terrabrasilis.dpi.inpe.br/",
+      "nota": "Ano Prodes vai de agosto a julho. 2026 é estimativa; a taxa consolidada sai no 1º semestre seguinte.",
+      "pontos": [["2021", 13038], ["2022", 11594], ["2023", 9064], ["2024", 6518], ["2025", 5731], ["2026", 3335]]
+    },
+    "salario_minimo": {
+      "nome": "Salário mínimo",
+      "unidade": "R$",
+      "fonte": "https://www.planalto.gov.br/",
+      "nota": "2027 é o valor da proposta de Orçamento; troque pelo valor do decreto quando sair.",
+      "pontos": [["2022", 1212], ["2023", 1320], ["2024", 1412], ["2025", 1518], ["2026", 1621], ["2027", 1741]]
+    },
+    "mapa_fome": {
+      "nome": "Mapa da Fome (FAO)",
+      "unidade": "situação",
+      "fonte": "https://www.fao.org/publications/home/fao-flagship-publications/the-state-of-food-security-and-nutrition-in-the-world",
+      "nota": "Relatório SOFI anual. 'Fora' = subalimentação abaixo de 2,5% da população.",
+      "pontos": [["2025", "Fora"]]
+    }
+  }
+}

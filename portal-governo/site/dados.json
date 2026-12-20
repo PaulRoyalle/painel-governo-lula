@@ -1,0 +1,715 @@
+{
+ "gerado_em": "2026-12-14T13:01+00:00",
+ "inicio_mandato": "2027-01-05",
+ "inicio_feed": "2026-12-14",
+ "indicadores": {
+  "ipca12": {
+   "nome": "Inflação IPCA em 12 meses",
+   "unidade": "%",
+   "melhor": "baixo",
+   "grupo": "economia",
+   "fonte": "Banco Central, SGS 13522",
+   "link": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=13522",
+   "pontos": [
+    [
+     "2025-04-01",
+     5.53
+    ],
+    [
+     "2025-05-01",
+     5.32
+    ],
+    [
+     "2025-06-01",
+     5.35
+    ],
+    [
+     "2025-07-01",
+     5.23
+    ],
+    [
+     "2025-08-01",
+     5.13
+    ],
+    [
+     "2025-09-01",
+     5.17
+    ],
+    [
+     "2025-10-01",
+     4.68
+    ],
+    [
+     "2025-11-01",
+     4.46
+    ],
+    [
+     "2025-12-01",
+     4.26
+    ],
+    [
+     "2026-01-01",
+     4.44
+    ],
+    [
+     "2026-02-01",
+     3.81
+    ],
+    [
+     "2026-03-01",
+     4.14
+    ],
+    [
+     "2026-04-01",
+     4.39
+    ],
+    [
+     "2026-05-01",
+     4.72
+    ],
+    [
+     "2026-06-01",
+     4.64
+    ],
+    [
+     "2026-07-01",
+     4.44
+    ],
+    [
+     "2026-08-01",
+     4.22
+    ],
+    [
+     "2026-09-01",
+     4.58
+    ],
+    [
+     "2026-10-01",
+     4.63
+    ],
+    [
+     "2026-11-01",
+     4.82
+    ]
+   ],
+   "atualizado": "2026-12-14",
+   "variacao": 0.19
+  },
+  "desemprego": {
+   "nome": "Taxa de desemprego (PNAD Contínua)",
+   "unidade": "%",
+   "melhor": "baixo",
+   "grupo": "economia",
+   "fonte": "Banco Central, SGS 24369",
+   "link": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=24369",
+   "pontos": [
+    [
+     "2025-02-01",
+     6.8
+    ],
+    [
+     "2025-03-01",
+     7.0
+    ],
+    [
+     "2025-04-01",
+     6.6
+    ],
+    [
+     "2025-05-01",
+     6.2
+    ],
+    [
+     "2025-06-01",
+     5.8
+    ],
+    [
+     "2025-07-01",
+     5.6
+    ],
+    [
+     "2025-08-01",
+     5.6
+    ],
+    [
+     "2025-09-01",
+     5.6
+    ],
+    [
+     "2025-10-01",
+     5.4
+    ],
+    [
+     "2025-11-01",
+     5.2
+    ],
+    [
+     "2025-12-01",
+     5.1
+    ],
+    [
+     "2026-01-01",
+     5.4
+    ],
+    [
+     "2026-02-01",
+     5.8
+    ],
+    [
+     "2026-03-01",
+     6.1
+    ],
+    [
+     "2026-04-01",
+     5.8
+    ],
+    [
+     "2026-05-01",
+     5.6
+    ],
+    [
+     "2026-06-01",
+     5.4
+    ],
+    [
+     "2026-07-01",
+     5.3
+    ],
+    [
+     "2026-08-01",
+     5.3
+    ],
+    [
+     "2026-09-01",
+     5.2
+    ],
+    [
+     "2026-10-01",
+     5.1
+    ]
+   ],
+   "atualizado": "2026-12-14",
+   "variacao": -0.1
+  },
+  "divida_bruta": {
+   "nome": "Dívida bruta do governo geral",
+   "unidade": "% do PIB",
+   "melhor": "baixo",
+   "grupo": "economia",
+   "fonte": "Banco Central, SGS 13762",
+   "link": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=13762",
+   "pontos": [
+    [
+     "2025-03-01",
+     75.55
+    ],
+    [
+     "2025-04-01",
+     75.62
+    ],
+    [
+     "2025-05-01",
+     75.75
+    ],
+    [
+     "2025-06-01",
+     76.3
+    ],
+    [
+     "2025-07-01",
+     77.17
+    ],
+    [
+     "2025-08-01",
+     77.31
+    ],
+    [
+     "2025-09-01",
+     77.84
+    ],
+    [
+     "2025-10-01",
+     78.29
+    ],
+    [
+     "2025-11-01",
+     78.95
+    ],
+    [
+     "2025-12-01",
+     78.64
+    ],
+    [
+     "2026-01-01",
+     78.69
+    ],
+    [
+     "2026-02-01",
+     79.12
+    ],
+    [
+     "2026-03-01",
+     79.88
+    ],
+    [
+     "2026-04-01",
+     80.1
+    ],
+    [
+     "2026-05-01",
+     81.04
+    ],
+    [
+     "2026-06-01",
+     81.95
+    ],
+    [
+     "2026-07-01",
+     82.55
+    ],
+    [
+     "2026-08-01",
+     82.93
+    ],
+    [
+     "2026-09-01",
+     82.95
+    ],
+    [
+     "2026-10-01",
+     83.7
+    ]
+   ],
+   "atualizado": "2026-12-14",
+   "variacao": 0.75
+  },
+  "pib_tri": {
+   "nome": "PIB: trimestre contra o anterior",
+   "unidade": "%",
+   "melhor": "alto",
+   "grupo": "economia",
+   "fonte": "IBGE, Contas Nacionais Trimestrais (tabela 5932)",
+   "nome_api": "Taxa trimestre contra trimestre imediatamente anterior",
+   "link": "https://sidra.ibge.gov.br/tabela/5932",
+   "pontos": [
+    [
+     "2026-T2",
+     0.3
+    ],
+    [
+     "2026-T3",
+     -0.4
+    ]
+   ],
+   "atualizado": "2026-12-14",
+   "variacao": -0.7
+  },
+  "idh": {
+   "nome": "IDH (PNUD)",
+   "unidade": "índice",
+   "grupo": "social",
+   "melhor": "alto",
+   "fonte": "Registro manual",
+   "link": "https://hdr.undp.org/",
+   "nota": "Cada ponto vem de um relatório diferente do PNUD; a metodologia pode mudar entre edições.",
+   "pontos": [
+    [
+     "2023",
+     0.786
+    ],
+    [
+     "2025",
+     0.798
+    ]
+   ],
+   "manual": true,
+   "variacao": 0.012
+  },
+  "prodes": {
+   "nome": "Desmatamento na Amazônia (Prodes)",
+   "unidade": "km²/ano",
+   "grupo": "social",
+   "melhor": "baixo",
+   "fonte": "Registro manual",
+   "link": "https://terrabrasilis.dpi.inpe.br/",
+   "nota": "Ano Prodes vai de agosto a julho. 2026 é estimativa; a taxa consolidada sai no 1º semestre seguinte.",
+   "pontos": [
+    [
+     "2021",
+     13038
+    ],
+    [
+     "2022",
+     11594
+    ],
+    [
+     "2023",
+     9064
+    ],
+    [
+     "2024",
+     6518
+    ],
+    [
+     "2025",
+     5731
+    ],
+    [
+     "2026",
+     3335
+    ]
+   ],
+   "manual": true,
+   "variacao": -2396
+  },
+  "salario_minimo": {
+   "nome": "Salário mínimo",
+   "unidade": "R$",
+   "grupo": "social",
+   "melhor": "alto",
+   "fonte": "Registro manual",
+   "link": "https://www.planalto.gov.br/",
+   "nota": "2027 é o valor da proposta de Orçamento; troque pelo valor do decreto quando sair.",
+   "pontos": [
+    [
+     "2022",
+     1212
+    ],
+    [
+     "2023",
+     1320
+    ],
+    [
+     "2024",
+     1412
+    ],
+    [
+     "2025",
+     1518
+    ],
+    [
+     "2026",
+     1621
+    ],
+    [
+     "2027",
+     1741
+    ]
+   ],
+   "manual": true,
+   "variacao": 120
+  },
+  "mapa_fome": {
+   "nome": "Mapa da Fome (FAO)",
+   "unidade": "situação",
+   "grupo": "social",
+   "melhor": "alto",
+   "fonte": "Registro manual",
+   "link": "https://www.fao.org/publications/home/fao-flagship-publications/the-state-of-food-security-and-nutrition-in-the-world",
+   "nota": "Relatório SOFI anual. 'Fora' = subalimentação abaixo de 2,5% da população.",
+   "pontos": [
+    [
+     "2025",
+     "Fora"
+    ]
+   ],
+   "manual": true
+  },
+  "sm_ganho_real": {
+   "nome": "Ganho real do salário mínimo",
+   "unidade": "% acima do IPCA",
+   "melhor": "alto",
+   "grupo": "social",
+   "pontos": [
+    [
+     "2026",
+     2.42
+    ]
+   ],
+   "fonte": "Cálculo do portal: reajuste do mínimo ÷ IPCA de dezembro do ano anterior",
+   "atualizado": "2026-12-14"
+  }
+ },
+ "proposicoes": {
+  "2500080": {
+   "id": 2500080,
+   "rotulo": "PEC 18/2025",
+   "sigla": "PEC",
+   "numero": 18,
+   "ano": 2025,
+   "ementa": "Altera os art. 21, 22, 23, 24 e 144 da Constituição, para dispor sobre competências da União, dos Estados, do Distrito Federal e dos Municípios relativas à segurança pública.",
+   "apresentacao": "2025-04-24",
+   "situacao_camara": "Aguardando Apreciação pelo Senado Federal",
+   "ultima_tramitacao": "Expedição de Documento",
+   "despacho": "",
+   "data_status": "2026-11-26",
+   "estagio": 4,
+   "situacao": "Aprovada e publicada",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2500080",
+   "senado": {
+    "situacao": "APROVADA",
+    "data": "2026-11-26",
+    "tramitando": "Não",
+    "info": "PUBLICACAO_OFICIAL"
+   },
+   "votacoes": [
+    {
+     "id": "2500080-332",
+     "data": "2026-03-04",
+     "orgao": "PLEN",
+     "descricao": "Aprovação da redação final da PEC 18/2025.",
+     "aprovada": 1,
+     "proposicao_id": "2500080",
+     "orientacao_governo": null
+    },
+    {
+     "id": "2500080-330",
+     "data": "2026-03-04",
+     "orgao": "PLEN",
+     "descricao": "Aprovação da PEC 18/2025 em segundo turno: 461 sim, 14 não.",
+     "aprovada": 1,
+     "proposicao_id": "2500080",
+     "orientacao_governo": "Sim",
+     "governo_venceu": true
+    }
+   ],
+   "promessas": [
+    "ministerio-seguranca"
+   ]
+  }
+ },
+ "sancoes": [],
+ "plenario": [],
+ "governo_plenario": {
+  "votacoes": 0,
+  "vitorias": 0,
+  "periodo": "transicao"
+ },
+ "promessas": [
+  {
+   "id": "ministerio-seguranca",
+   "tema": "Segurança pública",
+   "titulo": "Criar o Ministério da Segurança Pública",
+   "descricao": "O plano condiciona a criação do ministério à aprovação da PEC da Segurança Pública.",
+   "tipo": "legislativa",
+   "proposicoes": [
+    2500080
+   ],
+   "status": "andamento",
+   "motivo": "PEC 18/2025: Aprovada e publicada. Falta o governo executar."
+  },
+  {
+   "id": "fim-6x1",
+   "tema": "Trabalho",
+   "titulo": "Acabar com a escala 6x1",
+   "descricao": "Duas folgas semanais e redução gradual da jornada, sem redução salarial.",
+   "tipo": "legislativa",
+   "proposicoes": [],
+   "manual": true,
+   "data_manual": "2026-10-16",
+   "status": "cumprida",
+   "motivo": "Emenda Constitucional 141/2026 promulgada em 16/10/2026, antes do início do novo mandato."
+  },
+  {
+   "id": "aplicativos",
+   "tema": "Trabalho",
+   "titulo": "Regulamentar o trabalho por aplicativos",
+   "descricao": "Remuneração e direitos previdenciários de motoristas e entregadores de plataformas.",
+   "tipo": "legislativa",
+   "proposicoes": [],
+   "status": "nao_iniciada",
+   "motivo": "Nenhum projeto ligado a esta promessa no Congresso ainda."
+  },
+  {
+   "id": "negociacao-servidores",
+   "tema": "Administração",
+   "titulo": "Regulamentar a negociação coletiva com servidores públicos",
+   "descricao": "Depende de lei; ainda sem projeto identificado.",
+   "tipo": "legislativa",
+   "proposicoes": [],
+   "status": "nao_iniciada",
+   "motivo": "Nenhum projeto ligado a esta promessa no Congresso ainda."
+  },
+  {
+   "id": "emendas",
+   "tema": "Instituições",
+   "titulo": "Mudar o sistema de emendas parlamentares",
+   "descricao": "Depende de aprovação no Congresso.",
+   "tipo": "legislativa",
+   "proposicoes": [],
+   "status": "nao_iniciada",
+   "motivo": "Nenhum projeto ligado a esta promessa no Congresso ainda."
+  },
+  {
+   "id": "tarifa-zero",
+   "tema": "Mobilidade",
+   "titulo": "Transporte público gratuito nos fins de semana e feriados",
+   "descricao": "Promessa de campanha, sem prazo definido.",
+   "tipo": "legislativa",
+   "proposicoes": [],
+   "status": "nao_iniciada",
+   "motivo": "Nenhum projeto ligado a esta promessa no Congresso ainda."
+  },
+  {
+   "id": "pe-de-meia",
+   "tema": "Educação",
+   "titulo": "Fortalecer o Pé-de-Meia e levá-lo ao ensino superior",
+   "descricao": "Ampliação do programa de poupança para estudantes.",
+   "tipo": "legislativa",
+   "proposicoes": [],
+   "status": "nao_iniciada",
+   "motivo": "Nenhum projeto ligado a esta promessa no Congresso ainda."
+  },
+  {
+   "id": "salario-minimo",
+   "tema": "Renda",
+   "titulo": "Salário mínimo sempre acima da inflação",
+   "descricao": "Reajuste pela inflação mais o crescimento do PIB, com ganho real limitado a 2,5% ao ano.",
+   "tipo": "indicador",
+   "proposicoes": [],
+   "indicador": "sm_ganho_real",
+   "status": "acompanhamento",
+   "motivo": "Só há um dado: 2026."
+  },
+  {
+   "id": "arcabouco",
+   "tema": "Contas públicas",
+   "titulo": "Manter o arcabouço fiscal",
+   "descricao": "Sem meta numérica no plano; o portal mostra a dívida bruta como termômetro.",
+   "tipo": "indicador",
+   "proposicoes": [],
+   "indicador": "divida_bruta",
+   "status": "acompanhamento",
+   "motivo": "out/2026: 83,7 % do PIB (antes: 82,95 em set/2026)."
+  },
+  {
+   "id": "desmatamento",
+   "tema": "Meio ambiente",
+   "titulo": "Desmatamento zero até 2030",
+   "descricao": "Meta de desmatamento líquido zero; o portal mede a taxa anual Prodes da Amazônia.",
+   "tipo": "indicador",
+   "proposicoes": [],
+   "indicador": "prodes",
+   "status": "andamento",
+   "motivo": "2026: 3.335 km²/ano (queda frente a 2025). Meta: zero até 2030."
+  },
+  {
+   "id": "fome",
+   "tema": "Proteção social",
+   "titulo": "Manter o Brasil fora do Mapa da Fome e reduzir a pobreza",
+   "descricao": "Continuidade das políticas de renda e combate à fome.",
+   "tipo": "indicador",
+   "proposicoes": [],
+   "indicador": "pobreza_extrema",
+   "status": "sem_dado",
+   "motivo": "Sem dado automático ainda."
+  },
+  {
+   "id": "reforma-tributaria",
+   "tema": "Economia",
+   "titulo": "Implementar a reforma tributária do consumo e o cashback para baixa renda",
+   "descricao": "As leis já foram aprovadas; a promessa é cumprir as etapas de transição.",
+   "tipo": "execucao",
+   "proposicoes": [],
+   "manual": true,
+   "data_manual": "2026-12-14",
+   "status": "andamento",
+   "motivo": "Transição prevista em lei, de 2026 a 2033."
+  },
+  {
+   "id": "novo-pac",
+   "tema": "Infraestrutura",
+   "titulo": "Lançar nova etapa do PAC",
+   "descricao": "Obras públicas, concessões e investimento privado em transporte, energia e saneamento.",
+   "tipo": "execucao",
+   "proposicoes": [],
+   "status": "sem_dado",
+   "motivo": "Sem dado automático ainda."
+  },
+  {
+   "id": "ensino-integral",
+   "tema": "Educação",
+   "titulo": "Ampliar o ensino em tempo integral",
+   "descricao": "Sem meta numérica no plano.",
+   "tipo": "execucao",
+   "proposicoes": [],
+   "status": "sem_dado",
+   "motivo": "Sem dado automático ainda."
+  },
+  {
+   "id": "alfabetizacao",
+   "tema": "Educação",
+   "titulo": "Alfabetizar 80% das crianças na idade certa",
+   "descricao": "Medido pelo Indicador Criança Alfabetizada (Inep).",
+   "tipo": "execucao",
+   "proposicoes": [],
+   "status": "sem_dado",
+   "motivo": "Sem dado automático ainda."
+  },
+  {
+   "id": "cancer-30-dias",
+   "tema": "Saúde",
+   "titulo": "Diagnóstico e início do tratamento de câncer no SUS em até 30 dias",
+   "descricao": "Dentro do programa Agora Tem Especialistas.",
+   "tipo": "execucao",
+   "proposicoes": [],
+   "status": "sem_dado",
+   "motivo": "Sem dado automático ainda."
+  },
+  {
+   "id": "casas-mulher",
+   "tema": "Mulheres",
+   "titulo": "Concluir 30 Casas da Mulher Brasileira e 15 centros de referência",
+   "descricao": "Sem prazo definido.",
+   "tipo": "execucao",
+   "proposicoes": [],
+   "status": "sem_dado",
+   "motivo": "Sem dado automático ainda."
+  },
+  {
+   "id": "mei-110",
+   "tema": "Economia",
+   "titulo": "Elevar o teto do MEI para R$ 110 mil",
+   "descricao": "Limite de faturamento anual do microempreendedor individual.",
+   "tipo": "execucao",
+   "proposicoes": [],
+   "manual": true,
+   "data_manual": "2026-10-25",
+   "status": "cumprida",
+   "motivo": "Imprensa noticiou a sanção antes da eleição; confira a lei e ajuste se necessário."
+  }
+ ],
+ "placar": {
+  "indice": 35,
+  "contagem": {
+   "cumprida": 2,
+   "andamento": 3,
+   "nao_iniciada": 5,
+   "parada": 0,
+   "descumprida": 0,
+   "acompanhamento": 2,
+   "sem_dado": 6
+  },
+  "avaliadas": 10,
+  "total": 18
+ },
+ "fonte_plano": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/propostas-de-governo-dos-candidatos-ao-cargo-de-presidente-da-republica-eleicoes-2026/lula-propostas-de-governo",
+ "log": [
+  "SGS 432 Taxa Selic (meta)",
+  "SGS 13522 Inflação IPCA em 12 meses",
+  "SGS 24369 Taxa de desemprego (PNAD Contínua)",
+  "SGS 13762 Dívida bruta do governo geral",
+  "SGS 1 Dólar (PTAX compra)",
+  "IBGE PIB",
+  "Banco Mundial SI.POV.DDAY",
+  "Banco Mundial SI.POV.GINI",
+  "Banco Mundial SN.ITK.DEFC.ZS",
+  "Banco Mundial NY.GDP.PCAP.KD",
+  "Câmara PEC 18/2025",
+  "Câmara PEC 221/2019",
+  "Câmara PLP 152/2025",
+  "Câmara PLP 12/2024",
+  "Câmara: feed do Executivo",
+  "Câmara: votações do Plenário"
+ ]
+}
