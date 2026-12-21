@@ -453,6 +453,53 @@ def placar(avaliadas):
     indice = round(100 * sum(peso[a["status"]] for a in contaveis) / len(contaveis)) if contaveis else None
     return {"indice": indice, "contagem": cont, "avaliadas": len(contaveis), "total": len(avaliadas)}
 
+# ---------------------------------------------------------------- plano de governo e impostos
+PESO = {"cumprida": 1, "andamento": 0.5, "parada": 0, "nao_iniciada": 0, "descumprida": 0}
+
+def avaliar_plano(plano, avaliadas, props):
+    """Status de cada item do plano: promessa ligada > manual > projeto do Executivo com as palavras > sem dado."""
+    por_id = {a["id"]: a for a in avaliadas}
+    eixos = []
+    for e in plano.get("eixos", []):
+        itens = []
+        for it in e["itens"]:
+            r = {k: it.get(k) for k in ("id", "texto", "pagina", "promessa")}
+            st, mot, links = "sem_dado", "Sem acompanhamento automático ainda.", []
+            pr = por_id.get(it.get("promessa"))
+            if pr:
+                st, mot, links = pr["status"], pr["motivo"], pr.get("proposicoes", [])
+            elif it.get("palavras"):
+                achados = [p for p in props.values() if p.get("do_executivo")
+                           and any(w.lower() in (p.get("ementa") or "").lower() for w in it["palavras"])]
+                if achados:
+                    melhor = max(achados, key=lambda p: p.get("estagio", 0))
+                    st = "cumprida" if melhor.get("estagio", 0) >= 4 else "parada" if melhor.get("estagio", 0) < 0 else "andamento"
+                    mot = f'{melhor["rotulo"]}: {melhor["situacao"]}.'
+                    links = [p["id"] for p in achados]
+            if it.get("manual"):
+                st, mot = it["manual"]["status"], it["manual"].get("nota", mot)
+                r["manual"] = True
+            r.update(status=st, motivo=mot, proposicoes=links)
+            itens.append(r)
+        av = [i for i in itens if i["status"] in PESO]
+        cont = {k: sum(1 for i in itens if i["status"] == k) for k in ("cumprida", "andamento", "nao_iniciada", "parada", "descumprida", "acompanhamento", "sem_dado")}
+        eixos.append({"id": e["id"], "numero": e["numero"], "nome": e["nome"], "titulo": e["titulo"], "itens": itens,
+                      "total": len(itens), "avaliados": len(av), "contagem": cont,
+                      "evolucao": round(100 * sum(PESO[i["status"]] for i in av) / len(av)) if av else None})
+    tot = [i for e in eixos for i in e["itens"]]
+    av = [i for i in tot if i["status"] in PESO]
+    return {"fonte": plano.get("fonte"), "pagina_tse": plano.get("pagina_tse"), "paginas": plano.get("paginas"), "eixos": eixos,
+            "total": len(tot), "avaliados": len(av),
+            "evolucao": round(100 * sum(PESO[i["status"]] for i in av) / len(av)) if av else None}
+
+PALAVRAS_TRIBUTO = ("tribut", "imposto", "alíquota", "contribuição social", "cofins", "csll", "iof", "ipi ",
+                    "imposto de renda", "importação", "isenção", "desoneração", "reoneração", "taxa ")
+
+def projetos_tributarios(props):
+    return sorted((p["id"] for p in props.values() if p.get("do_executivo")
+                   and any(w in (p.get("ementa") or "").lower() for w in PALAVRAS_TRIBUTO)),
+                  key=lambda i: props[str(i)].get("apresentacao", ""), reverse=True)
+
 # ---------------------------------------------------------------- nota do governo
 def _clamp(x):
     return max(0.0, min(10.0, x))
@@ -546,6 +593,13 @@ def gerar_noticias(antigo, novo, noticias):
         d, a, des = ap[-1]
         add(f"aprov-{d}", d, "aprovacao", f"Pesquisa {novo['aprovacao'].get('instituto')}: {fmt(a)}% aprovam e {fmt(des)}% desaprovam o governo",
             "", novo["aprovacao"].get("fonte", ""))
+    for m in (novo.get("impostos") or {}).get("medidas", []):
+        add(f"imp-{m['data']}-{m['titulo'][:40]}", m["data"] if len(m["data"]) > 4 else m["data"] + "-01", "imposto",
+            f"Impostos: {m['titulo']} ({m['tipo']})", m.get("o_que", ""), m.get("fonte", ""))
+    for pid in (novo.get("impostos") or {}).get("projetos", []):
+        p = novo["proposicoes"].get(str(pid))
+        if p:
+            add(f"impproj-{pid}", p.get("apresentacao"), "imposto", f"Governo enviou proposta sobre tributos: {p['rotulo']}", p.get("ementa", ""), p.get("link", ""))
     for f in novo["sancoes"]:
         add(f"san-{f['id']}", f["data"], "sancao", "Presidente comunicou sanção de lei", f["ementa"], f["link"])
     ind_ant = antigo.get("indicadores", {})
@@ -613,6 +667,12 @@ def main():
             "cortes": ler(os.path.join(CFG, "cortes.json"), {}),
             "fora_plano": ler(os.path.join(CFG, "fora_plano.json"), {}).get("medidas", []),
             "log": LOG[-60:]}
+    novo["plano"] = avaliar_plano(ler(os.path.join(CFG, "plano.json"), {}), avaliadas, props)
+    novo["impostos"] = ler(os.path.join(CFG, "impostos.json"), {})
+    novo["impostos"]["projetos"] = projetos_tributarios(props)
+    for a in avaliadas:
+        a["eixo"] = next((p.get("eixo") for p in promessas if p["id"] == a["id"]), None)
+        a["origem"] = next((p.get("origem") for p in promessas if p["id"] == a["id"]), "plano")
     aprov = ler(os.path.join(CFG, "aprovacao.json"), {})
     novo["aprovacao"] = aprov
     novo["nota"] = calcular_nota(ler(os.path.join(CFG, "nota.json"), {}), ind, novo["placar"], aprov)

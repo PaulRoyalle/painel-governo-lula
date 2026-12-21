@@ -1,0 +1,1126 @@
+{
+ "_leia": "Plano de governo registrado no TSE, organizado pelos 13 eixos do documento. Os textos são resumos com a página do original. Cada item pode ter: 'promessa' (liga a uma promessa acompanhada em promessas.json, que define o status), 'palavras' (projetos do Executivo cuja ementa tenha essas palavras viram 'em andamento') e 'manual' ({status, nota, data}) para fixar o status.",
+ "fonte": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/arquivos/proposta-pt/@@display-file/file/proposta-pt.pdf",
+ "paginas": 84,
+ "pagina_tse": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/propostas-de-governo-dos-candidatos-ao-cargo-de-presidente-da-republica-eleicoes-2026/lula-propostas-de-governo",
+ "eixos": [
+  {
+   "id": "democracia",
+   "numero": 1,
+   "nome": "Democracia e Estado",
+   "titulo": "Fortalecer a democracia, a participação social e modernizar o Estado",
+   "itens": [
+    {
+     "id": "democracia-1",
+     "texto": "Fazer a reforma política e eleitoral",
+     "pagina": 15,
+     "palavras": [
+      "reforma política",
+      "sistema eleitoral"
+     ]
+    },
+    {
+     "id": "democracia-2",
+     "texto": "Aprofundar a participação e o controle social, com conferências nacionais",
+     "pagina": 15
+    },
+    {
+     "id": "democracia-3",
+     "texto": "Tornar o PPA 2028-2031 e o ciclo orçamentário mais participativos",
+     "pagina": 15
+    },
+    {
+     "id": "democracia-4",
+     "texto": "Debater com a sociedade o modelo de emendas parlamentares",
+     "pagina": 15
+    },
+    {
+     "id": "democracia-5",
+     "texto": "Regular plataformas digitais e redes sociais contra desinformação e discurso de ódio",
+     "pagina": 16,
+     "palavras": [
+      "plataformas digitais",
+      "redes sociais"
+     ]
+    },
+    {
+     "id": "democracia-6",
+     "texto": "Manter diálogo com o Judiciário para reduzir a morosidade",
+     "pagina": 16
+    },
+    {
+     "id": "democracia-7",
+     "texto": "Valorizar servidores pela Mesa Nacional de Negociação",
+     "pagina": 16
+    },
+    {
+     "id": "democracia-8",
+     "texto": "Ampliar serviços públicos digitais e o Gov.br",
+     "pagina": 16
+    },
+    {
+     "id": "democracia-9",
+     "texto": "Instituir a Política Nacional de Letramento Digital",
+     "pagina": 17,
+     "palavras": [
+      "letramento digital"
+     ]
+    },
+    {
+     "id": "democracia-10",
+     "texto": "Criar um Conselho Nacional pela Soberania Digital",
+     "pagina": 17,
+     "palavras": [
+      "soberania digital"
+     ]
+    },
+    {
+     "id": "democracia-11",
+     "texto": "Centralizar serviços de suporte entre órgãos federais",
+     "pagina": 17
+    },
+    {
+     "id": "democracia-12",
+     "texto": "Ampliar o poder de compra do Estado e o Contrata+ Brasil",
+     "pagina": 17
+    },
+    {
+     "id": "democracia-13",
+     "texto": "Continuar o Imóvel da Gente e o Fundo Imobiliário da União",
+     "pagina": 17
+    },
+    {
+     "id": "democracia-14",
+     "texto": "Fortalecer a cooperação com estados e municípios",
+     "pagina": 18
+    },
+    {
+     "id": "democracia-15",
+     "texto": "Aprofundar o Plano de Integridade e o combate à corrupção",
+     "pagina": 18
+    },
+    {
+     "id": "democracia-16",
+     "texto": "Transformar o Portal da Transparência em plataforma de dados abertos com IA",
+     "pagina": 18
+    },
+    {
+     "id": "democracia-17",
+     "texto": "Fortalecer a Ouvidoria-Geral da União e as consultas públicas",
+     "pagina": 18
+    }
+   ]
+  },
+  {
+   "id": "desigualdades",
+   "numero": 2,
+   "nome": "Combate às desigualdades",
+   "titulo": "Combater as desigualdades",
+   "itens": [
+    {
+     "id": "desigualdades-1",
+     "texto": "Manter, aperfeiçoar e ampliar a proteção social e o Bolsa Família",
+     "pagina": 18,
+     "promessa": "fome",
+     "palavras": [
+      "Bolsa Família"
+     ]
+    },
+    {
+     "id": "desigualdades-2",
+     "texto": "Regulamentar o Estatuto da Igualdade Racial e manter o combate ao racismo",
+     "pagina": 19,
+     "palavras": [
+      "Igualdade Racial"
+     ]
+    },
+    {
+     "id": "desigualdades-3",
+     "texto": "Executar as medidas da V Conferência de Promoção da Igualdade Racial",
+     "pagina": 19
+    },
+    {
+     "id": "desigualdades-4",
+     "texto": "Acelerar a política de educação quilombola e criar campi quilombo nos IFs",
+     "pagina": 20
+    },
+    {
+     "id": "desigualdades-5",
+     "texto": "Acelerar a titulação de territórios quilombolas",
+     "pagina": 20
+    },
+    {
+     "id": "desigualdades-6",
+     "texto": "Demarcar e desintrusar terras indígenas",
+     "pagina": 21,
+     "palavras": [
+      "terras indígenas",
+      "terra indígena"
+     ]
+    },
+    {
+     "id": "desigualdades-7",
+     "texto": "Implantar plenamente a Universidade Indígena",
+     "pagina": 21,
+     "palavras": [
+      "Universidade Indígena"
+     ]
+    },
+    {
+     "id": "desigualdades-8",
+     "texto": "Concluir 30 Casas da Mulher Brasileira e 15 centros de referência",
+     "pagina": 21,
+     "promessa": "casas-mulher"
+    },
+    {
+     "id": "desigualdades-9",
+     "texto": "Ampliar Salas Lilás e kits de monitoramento de agressores",
+     "pagina": 21
+    },
+    {
+     "id": "desigualdades-10",
+     "texto": "Ampliar a autonomia econômica das mulheres (Pronaf Mulher, Mulheres Mil)",
+     "pagina": 21
+    },
+    {
+     "id": "desigualdades-11",
+     "texto": "Expandir Centros-Dia, vagas em instituições de longa permanência e atendimento domiciliar a idosos",
+     "pagina": 22
+    },
+    {
+     "id": "desigualdades-12",
+     "texto": "Criar parcerias para contratar pessoas com mais de 60 anos",
+     "pagina": 23
+    },
+    {
+     "id": "desigualdades-13",
+     "texto": "Ampliar o Viver sem Limite e fiscalizar as cotas para pessoas com deficiência",
+     "pagina": 23
+    },
+    {
+     "id": "desigualdades-14",
+     "texto": "Ampliar centros de reabilitação e oficinas ortopédicas",
+     "pagina": 23
+    },
+    {
+     "id": "desigualdades-15",
+     "texto": "Enfrentar a pobreza infantil e regular o uso de telas e jogos digitais por idade",
+     "pagina": 24,
+     "palavras": [
+      "jogos eletrônicos",
+      "uso de telas"
+     ]
+    },
+    {
+     "id": "desigualdades-16",
+     "texto": "Ampliar Pé-de-Meia, assistência estudantil e aprendizagem para jovens",
+     "pagina": 24,
+     "palavras": [
+      "Pé-de-Meia"
+     ]
+    },
+    {
+     "id": "desigualdades-17",
+     "texto": "Fortalecer a saúde mental da juventude e a cultura nas periferias",
+     "pagina": 25
+    },
+    {
+     "id": "desigualdades-18",
+     "texto": "Fortalecer o SUAS e integrá-lo à agenda climática",
+     "pagina": 25
+    },
+    {
+     "id": "desigualdades-19",
+     "texto": "Expandir a Política Nacional de Cuidados (Cuidotecas, lavanderias, cozinhas e restaurantes populares)",
+     "pagina": 26
+    },
+    {
+     "id": "desigualdades-20",
+     "texto": "Criar programa de capacitação de cuidadores",
+     "pagina": 26
+    }
+   ]
+  },
+  {
+   "id": "seguranca",
+   "numero": 3,
+   "nome": "Segurança pública",
+   "titulo": "Proteger a vida com uma segurança pública mais eficiente e integrada",
+   "itens": [
+    {
+     "id": "seguranca-1",
+     "texto": "Aprovar a PEC da Segurança Pública e criar o Ministério da Segurança Pública",
+     "pagina": 27,
+     "promessa": "ministerio-seguranca"
+    },
+    {
+     "id": "seguranca-2",
+     "texto": "Manter a asfixia financeira do crime organizado",
+     "pagina": 27,
+     "palavras": [
+      "organizações criminosas",
+      "facções"
+     ]
+    },
+    {
+     "id": "seguranca-3",
+     "texto": "Executar o Programa Brasil Contra o Crime Organizado, com R$ 10 bi",
+     "pagina": 27
+    },
+    {
+     "id": "seguranca-4",
+     "texto": "Priorizar a urbanização de favelas e periferias",
+     "pagina": 28
+    },
+    {
+     "id": "seguranca-5",
+     "texto": "Consolidar o Sistema de Inteligência e ampliar as forças integradas (FICCOs)",
+     "pagina": 28
+    },
+    {
+     "id": "seguranca-6",
+     "texto": "Aprimorar a rastreabilidade de armas e munições",
+     "pagina": 28,
+     "palavras": [
+      "armas de fogo",
+      "munições"
+     ]
+    },
+    {
+     "id": "seguranca-7",
+     "texto": "Cumprir as metas do Plano Pena Justa e criar o Pacto Nacional de Execução Penal",
+     "pagina": 28
+    },
+    {
+     "id": "seguranca-8",
+     "texto": "Ampliar o sistema penitenciário federal e classificar presos perigosos",
+     "pagina": 28
+    },
+    {
+     "id": "seguranca-9",
+     "texto": "Reforçar a segurança na Amazônia Legal com radares, drones e satélites",
+     "pagina": 29
+    },
+    {
+     "id": "seguranca-10",
+     "texto": "Exigir investigação financeira contra a mineração ilegal",
+     "pagina": 29
+    },
+    {
+     "id": "seguranca-11",
+     "texto": "Expandir o Celular Seguro",
+     "pagina": 29
+    },
+    {
+     "id": "seguranca-12",
+     "texto": "Reforçar o combate a crimes financeiros e cibernéticos",
+     "pagina": 29
+    },
+    {
+     "id": "seguranca-13",
+     "texto": "Prevenir a violência com foco na juventude negra e justiça restaurativa",
+     "pagina": 29
+    },
+    {
+     "id": "seguranca-14",
+     "texto": "Consolidar uma política migratória humanista",
+     "pagina": 30
+    },
+    {
+     "id": "seguranca-15",
+     "texto": "Policiamento de proximidade e padronização das câmeras corporais",
+     "pagina": 30
+    }
+   ]
+  },
+  {
+   "id": "educacao",
+   "numero": 4,
+   "nome": "Educação",
+   "titulo": "Garantir o direito à educação",
+   "itens": [
+    {
+     "id": "educacao-1",
+     "texto": "Cumprir as metas do PNE 2026-2036",
+     "pagina": 31
+    },
+    {
+     "id": "educacao-2",
+     "texto": "Alfabetizar 80% das crianças na idade certa",
+     "pagina": 31,
+     "promessa": "alfabetizacao"
+    },
+    {
+     "id": "educacao-3",
+     "texto": "Criar estratégia de recomposição das aprendizagens",
+     "pagina": 31
+    },
+    {
+     "id": "educacao-4",
+     "texto": "Enfrentar o analfabetismo adulto",
+     "pagina": 31
+    },
+    {
+     "id": "educacao-5",
+     "texto": "Ampliar creches e escolas infantis no Novo PAC",
+     "pagina": 31
+    },
+    {
+     "id": "educacao-6",
+     "texto": "Priorizar a expansão do ensino em tempo integral",
+     "pagina": 31,
+     "promessa": "ensino-integral"
+    },
+    {
+     "id": "educacao-7",
+     "texto": "Universalizar a internet nas escolas (hoje 75%)",
+     "pagina": 32
+    },
+    {
+     "id": "educacao-8",
+     "texto": "Manter e fortalecer o Pé-de-Meia",
+     "pagina": 32
+    },
+    {
+     "id": "educacao-9",
+     "texto": "Ampliar o MEC Livros e o MEC Idiomas",
+     "pagina": 32
+    },
+    {
+     "id": "educacao-10",
+     "texto": "Manter o piso do magistério e ampliar Pé-de-Meia Licenciatura e Mais Professores",
+     "pagina": 32,
+     "palavras": [
+      "piso salarial",
+      "magistério"
+     ]
+    },
+    {
+     "id": "educacao-11",
+     "texto": "Abrir 111 novas unidades de Institutos Federais",
+     "pagina": 33
+    },
+    {
+     "id": "educacao-12",
+     "texto": "Concluir obras de universidades, o ITA no Ceará e a Universidade do Esporte",
+     "pagina": 33
+    },
+    {
+     "id": "educacao-13",
+     "texto": "Novo ciclo de expansão do ensino superior público",
+     "pagina": 33
+    },
+    {
+     "id": "educacao-14",
+     "texto": "Aperfeiçoar a assistência estudantil",
+     "pagina": 33
+    },
+    {
+     "id": "educacao-15",
+     "texto": "Ampliar a pós-graduação em regiões pouco atendidas",
+     "pagina": 34
+    },
+    {
+     "id": "educacao-16",
+     "texto": "Implantar novos hospitais universitários",
+     "pagina": 34
+    }
+   ]
+  },
+  {
+   "id": "saude",
+   "numero": 5,
+   "nome": "Saúde",
+   "titulo": "Fortalecer a saúde com equidade, inovação e soberania",
+   "itens": [
+    {
+     "id": "saude-1",
+     "texto": "Expandir as equipes de Saúde da Família e multiprofissionais",
+     "pagina": 34
+    },
+    {
+     "id": "saude-2",
+     "texto": "Ampliar a telessaúde na atenção básica",
+     "pagina": 35
+    },
+    {
+     "id": "saude-3",
+     "texto": "Prontuário único e marcação de consultas pelo celular",
+     "pagina": 35
+    },
+    {
+     "id": "saude-4",
+     "texto": "Usar IA na triagem e regulação",
+     "pagina": 35
+    },
+    {
+     "id": "saude-5",
+     "texto": "Fixar médicos pelo Mais Médicos",
+     "pagina": 35,
+     "palavras": [
+      "Mais Médicos"
+     ]
+    },
+    {
+     "id": "saude-6",
+     "texto": "Universalizar a saúde bucal (Brasil Sorridente)",
+     "pagina": 36
+    },
+    {
+     "id": "saude-7",
+     "texto": "Manter o Farmácia Popular gratuito e incluir exames laboratoriais",
+     "pagina": 36,
+     "palavras": [
+      "Farmácia Popular"
+     ]
+    },
+    {
+     "id": "saude-8",
+     "texto": "Ampliar a vacinação nas escolas e incorporar novas vacinas",
+     "pagina": 36
+    },
+    {
+     "id": "saude-9",
+     "texto": "Ampliar o Agora Tem Especialistas com terceiro turno, mutirões e fila digital única",
+     "pagina": 37,
+     "promessa": "cancer-30-dias",
+     "palavras": [
+      "Agora Tem Especialistas"
+     ]
+    },
+    {
+     "id": "saude-10",
+     "texto": "Parcerias com hospitais privados para exames e cirurgias",
+     "pagina": 37
+    },
+    {
+     "id": "saude-11",
+     "texto": "Expandir o transporte sanitário",
+     "pagina": 38
+    },
+    {
+     "id": "saude-12",
+     "texto": "Consolidar a rede pública de tratamento do câncer",
+     "pagina": 38,
+     "promessa": "cancer-30-dias"
+    },
+    {
+     "id": "saude-13",
+     "texto": "Ampliar contraceptivos de longa duração e o Dignidade Menstrual",
+     "pagina": 38
+    },
+    {
+     "id": "saude-14",
+     "texto": "Reduzir a mortalidade materna",
+     "pagina": 39
+    },
+    {
+     "id": "saude-15",
+     "texto": "Ampliar CAPS e saúde mental de crianças e jovens",
+     "pagina": 39
+    },
+    {
+     "id": "saude-16",
+     "texto": "Biodiversidade amazônica em insumos farmacêuticos e sequenciamento genômico",
+     "pagina": 40
+    }
+   ]
+  },
+  {
+   "id": "cultura",
+   "numero": 6,
+   "nome": "Cultura e esporte",
+   "titulo": "Ampliar o acesso à cultura e ao esporte",
+   "itens": [
+    {
+     "id": "cultura-1",
+     "texto": "Aperfeiçoar as leis Aldir Blanc e Rouanet e desconcentrar recursos",
+     "pagina": 40,
+     "palavras": [
+      "Aldir Blanc",
+      "Rouanet"
+     ]
+    },
+    {
+     "id": "cultura-2",
+     "texto": "Proteger mestres da cultura popular e seus direitos autorais",
+     "pagina": 41
+    },
+    {
+     "id": "cultura-3",
+     "texto": "Consolidar os Pontos de Cultura e a infraestrutura cultural nas periferias",
+     "pagina": 41
+    },
+    {
+     "id": "cultura-4",
+     "texto": "Ampliar equipamentos culturais, bibliotecas e restauros",
+     "pagina": 41
+    },
+    {
+     "id": "cultura-5",
+     "texto": "Aprovar a regulamentação do streaming",
+     "pagina": 42,
+     "palavras": [
+      "vídeo sob demanda",
+      "streaming"
+     ]
+    },
+    {
+     "id": "cultura-6",
+     "texto": "Política industrial para o audiovisual",
+     "pagina": 42
+    },
+    {
+     "id": "cultura-7",
+     "texto": "Lei de direito autoral digital e regras de IA que remunerem criadores",
+     "pagina": 42,
+     "palavras": [
+      "direito autoral",
+      "inteligência artificial"
+     ]
+    },
+    {
+     "id": "cultura-8",
+     "texto": "Crédito e cursos técnicos para a economia criativa",
+     "pagina": 42
+    },
+    {
+     "id": "cultura-9",
+     "texto": "Mais Cultura nas Escolas",
+     "pagina": 43
+    },
+    {
+     "id": "cultura-10",
+     "texto": "Realizar a Copa do Mundo de Futebol Feminino em 8 capitais",
+     "pagina": 43
+    },
+    {
+     "id": "cultura-11",
+     "texto": "Implantar a Universidade do Esporte e a rede de pesquisa do esporte",
+     "pagina": 43
+    },
+    {
+     "id": "cultura-12",
+     "texto": "Ampliar as Arenas Brasil além de 500 unidades",
+     "pagina": 44
+    }
+   ]
+  },
+  {
+   "id": "cidades",
+   "numero": 7,
+   "nome": "Cidades e moradia",
+   "titulo": "Fortalecer o direito à cidade",
+   "itens": [
+    {
+     "id": "cidades-1",
+     "texto": "Fortalecer a capacidade técnica e financeira dos municípios",
+     "pagina": 44
+    },
+    {
+     "id": "cidades-2",
+     "texto": "Manter e ampliar o Minha Casa Minha Vida em todas as faixas",
+     "pagina": 46,
+     "palavras": [
+      "Minha Casa, Minha Vida",
+      "Minha Casa Minha Vida"
+     ]
+    },
+    {
+     "id": "cidades-3",
+     "texto": "Usar terrenos da União para moradia e ampliar o Reforma Casa Brasil",
+     "pagina": 46
+    },
+    {
+     "id": "cidades-4",
+     "texto": "Concluir as 144 obras do Periferia Viva",
+     "pagina": 46
+    },
+    {
+     "id": "cidades-5",
+     "texto": "Universalizar água tratada e esgoto",
+     "pagina": 47,
+     "palavras": [
+      "saneamento"
+     ]
+    },
+    {
+     "id": "cidades-6",
+     "texto": "Transporte de alta capacidade e ônibus elétricos",
+     "pagina": 47
+    },
+    {
+     "id": "cidades-7",
+     "texto": "Integrar regiões metropolitanas e cidades médias",
+     "pagina": 47
+    },
+    {
+     "id": "cidades-8",
+     "texto": "Contenção de encostas, drenagem e prevenção de desastres",
+     "pagina": 47
+    },
+    {
+     "id": "cidades-9",
+     "texto": "Resíduos sólidos, biogás e biometano",
+     "pagina": 47
+    }
+   ]
+  },
+  {
+   "id": "economia",
+   "numero": 8,
+   "nome": "Economia e indústria",
+   "titulo": "Economia mais sustentável, produtiva e digital",
+   "itens": [
+    {
+     "id": "economia-1",
+     "texto": "Elevar a taxa de investimento da economia",
+     "pagina": 48
+    },
+    {
+     "id": "economia-2",
+     "texto": "Reduzir os juros de forma sustentada com inflação sob controle",
+     "pagina": 49
+    },
+    {
+     "id": "economia-3",
+     "texto": "Manter o arcabouço fiscal",
+     "pagina": 49,
+     "promessa": "arcabouco"
+    },
+    {
+     "id": "economia-4",
+     "texto": "Implementar a reforma tributária do consumo",
+     "pagina": 49,
+     "promessa": "reforma-tributaria"
+    },
+    {
+     "id": "economia-5",
+     "texto": "Aprofundar o mercado de capitais (debêntures de infraestrutura, FIPs)",
+     "pagina": 49
+    },
+    {
+     "id": "economia-6",
+     "texto": "Monitorar o endividamento das famílias e controlar apostas on-line e crédito",
+     "pagina": 49,
+     "palavras": [
+      "apostas"
+     ]
+    },
+    {
+     "id": "economia-7",
+     "texto": "Fortalecer a Nova Indústria Brasil com foco em IA e minerais críticos",
+     "pagina": 50
+    },
+    {
+     "id": "economia-8",
+     "texto": "Continuar o Programa Conhecimento Brasil",
+     "pagina": 51
+    },
+    {
+     "id": "economia-9",
+     "texto": "Regulamentar o mercado de carbono (SBCE)",
+     "pagina": 52,
+     "palavras": [
+      "emissões de gases",
+      "mercado de carbono"
+     ]
+    },
+    {
+     "id": "economia-10",
+     "texto": "Política para minerais críticos e terras raras",
+     "pagina": 53,
+     "palavras": [
+      "minerais críticos",
+      "terras raras"
+     ]
+    },
+    {
+     "id": "economia-11",
+     "texto": "Abrir mercados e estimular exportações industriais",
+     "pagina": 53
+    },
+    {
+     "id": "economia-12",
+     "texto": "Manter concessões rodoviárias e intensificar as ferroviárias",
+     "pagina": 53
+    },
+    {
+     "id": "economia-13",
+     "texto": "Nova etapa do Novo PAC",
+     "pagina": 54,
+     "promessa": "novo-pac"
+    },
+    {
+     "id": "economia-14",
+     "texto": "Soberania digital: supercomputadores e infraestrutura nacional",
+     "pagina": 55
+    },
+    {
+     "id": "economia-15",
+     "texto": "Exigir eficiência energética e energia renovável de data centers",
+     "pagina": 55,
+     "palavras": [
+      "data center",
+      "datacenter"
+     ]
+    },
+    {
+     "id": "economia-16",
+     "texto": "Modelos de IA em português e plataforma nacional de dados",
+     "pagina": 55
+    },
+    {
+     "id": "economia-17",
+     "texto": "Levar fibra óptica aos 11% de municípios sem cobertura e 5G ao campo",
+     "pagina": 56
+    },
+    {
+     "id": "economia-18",
+     "texto": "Regulamentar o Fundo Nacional de Desenvolvimento Regional",
+     "pagina": 56,
+     "palavras": [
+      "Desenvolvimento Regional"
+     ]
+    },
+    {
+     "id": "economia-19",
+     "texto": "Simplificar o ambiente de negócios e ampliar fundos garantidores para pequenas empresas",
+     "pagina": 58
+    }
+   ]
+  },
+  {
+   "id": "agro",
+   "numero": 9,
+   "nome": "Agricultura e alimentação",
+   "titulo": "Segurança alimentar e produção agrícola",
+   "itens": [
+    {
+     "id": "agro-1",
+     "texto": "Manter 45% da merenda comprada da agricultura familiar",
+     "pagina": 58
+    },
+    {
+     "id": "agro-2",
+     "texto": "Usar o Imposto Seletivo contra produtos nocivos à saúde",
+     "pagina": 59
+    },
+    {
+     "id": "agro-3",
+     "texto": "Expandir o Plano Safra da Agricultura Familiar",
+     "pagina": 59
+    },
+    {
+     "id": "agro-4",
+     "texto": "Ampliar o PAA e a assistência técnica rural",
+     "pagina": 59
+    },
+    {
+     "id": "agro-5",
+     "texto": "Mecanização, Garantia-Safra e seguro rural da agricultura familiar",
+     "pagina": 60
+    },
+    {
+     "id": "agro-6",
+     "texto": "Assentar famílias acampadas e acelerar a regularização fundiária",
+     "pagina": 60,
+     "palavras": [
+      "reforma agrária"
+     ]
+    },
+    {
+     "id": "agro-7",
+     "texto": "Universalizar a energia elétrica no campo",
+     "pagina": 61
+    },
+    {
+     "id": "agro-8",
+     "texto": "Apoiar a pesca artesanal e a aquicultura familiar",
+     "pagina": 61
+    },
+    {
+     "id": "agro-9",
+     "texto": "Ampliar o Plano Safra, seguro rural e rastreabilidade do rebanho",
+     "pagina": 62
+    },
+    {
+     "id": "agro-10",
+     "texto": "Recuperar pastagens degradadas",
+     "pagina": 62
+    },
+    {
+     "id": "agro-11",
+     "texto": "Fortalecer a Embrapa e ampliar biocombustíveis",
+     "pagina": 62
+    },
+    {
+     "id": "agro-12",
+     "texto": "Acelerar a produção nacional de fertilizantes",
+     "pagina": 63,
+     "palavras": [
+      "fertilizantes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "energia",
+   "numero": 10,
+   "nome": "Energia",
+   "titulo": "Segurança energética e transição",
+   "itens": [
+    {
+     "id": "energia-1",
+     "texto": "Consolidar a Política Nacional de Transição Energética",
+     "pagina": 63
+    },
+    {
+     "id": "energia-2",
+     "texto": "Ampliar renováveis, armazenamento e baterias",
+     "pagina": 64
+    },
+    {
+     "id": "energia-3",
+     "texto": "Reduzir a produção de carvão",
+     "pagina": 64
+    },
+    {
+     "id": "energia-4",
+     "texto": "Leilões de transmissão e Luz para Todos",
+     "pagina": 65
+    },
+    {
+     "id": "energia-5",
+     "texto": "Debater a modicidade tarifária da energia",
+     "pagina": 66,
+     "palavras": [
+      "tarifa de energia",
+      "energia elétrica"
+     ]
+    },
+    {
+     "id": "energia-6",
+     "texto": "Petrobras de volta à distribuição de combustíveis e expansão do refino",
+     "pagina": 66
+    },
+    {
+     "id": "energia-7",
+     "texto": "Expandir gás natural e biometano",
+     "pagina": 67
+    },
+    {
+     "id": "energia-8",
+     "texto": "Aprimorar o RenovaBio e acelerar SAF e biometano",
+     "pagina": 67,
+     "palavras": [
+      "combustíveis sustentáveis",
+      "combustível do futuro"
+     ]
+    },
+    {
+     "id": "energia-9",
+     "texto": "Avançar no ciclo do combustível nuclear",
+     "pagina": 68
+    },
+    {
+     "id": "energia-10",
+     "texto": "Reduzir a volatilidade do preço dos combustíveis",
+     "pagina": 67
+    }
+   ]
+  },
+  {
+   "id": "ambiente",
+   "numero": 11,
+   "nome": "Meio ambiente e clima",
+   "titulo": "Sustentabilidade ambiental e climática",
+   "itens": [
+    {
+     "id": "ambiente-1",
+     "texto": "Desmatamento líquido zero até 2030",
+     "pagina": 71,
+     "promessa": "desmatamento"
+    },
+    {
+     "id": "ambiente-2",
+     "texto": "Reduzir as emissões em 59% a 67% até 2035 (NDC)",
+     "pagina": 70
+    },
+    {
+     "id": "ambiente-3",
+     "texto": "Implementar os planos de manejo do fogo e de controle do desmatamento",
+     "pagina": 70
+    },
+    {
+     "id": "ambiente-4",
+     "texto": "Garantir a efetividade do Código Florestal e da Lei da Mata Atlântica",
+     "pagina": 70
+    },
+    {
+     "id": "ambiente-5",
+     "texto": "Destinar terras públicas a unidades de conservação e territórios tradicionais",
+     "pagina": 70
+    },
+    {
+     "id": "ambiente-6",
+     "texto": "Manter Fundo Clima, Eco Invest e Fundo Florestas Tropicais para Sempre",
+     "pagina": 71
+    },
+    {
+     "id": "ambiente-7",
+     "texto": "Ampliar o ProPatinhas e realizar a Conferência de Direitos dos Animais em 2028",
+     "pagina": 72
+    },
+    {
+     "id": "ambiente-8",
+     "texto": "Financiamento climático permanente para o Semiárido",
+     "pagina": 72
+    },
+    {
+     "id": "ambiente-9",
+     "texto": "Monitoramento por satélite e IA contra crimes ambientais",
+     "pagina": 72
+    },
+    {
+     "id": "ambiente-10",
+     "texto": "Segurança hídrica e proteção contra cheias",
+     "pagina": 72
+    },
+    {
+     "id": "ambiente-11",
+     "texto": "Planos de adaptação ao calor extremo",
+     "pagina": 73
+    }
+   ]
+  },
+  {
+   "id": "trabalho",
+   "numero": 12,
+   "nome": "Trabalho e previdência",
+   "titulo": "Valorizar o trabalho",
+   "itens": [
+    {
+     "id": "trabalho-1",
+     "texto": "Acabar com a escala 6x1 e reduzir a jornada para 40 horas sem cortar salário",
+     "pagina": 75,
+     "promessa": "fim-6x1"
+    },
+    {
+     "id": "trabalho-2",
+     "texto": "Continuar a valorização do salário mínimo",
+     "pagina": 74,
+     "promessa": "salario-minimo"
+    },
+    {
+     "id": "trabalho-3",
+     "texto": "Reconstruir o Sistema Público de Emprego com IA no SINE",
+     "pagina": 75
+    },
+    {
+     "id": "trabalho-4",
+     "texto": "Combater a pejotização fraudulenta e fortalecer a fiscalização",
+     "pagina": 75
+    },
+    {
+     "id": "trabalho-5",
+     "texto": "Proteger trabalhadores de aplicativos",
+     "pagina": 76,
+     "promessa": "aplicativos"
+    },
+    {
+     "id": "trabalho-6",
+     "texto": "Combater o trabalho escravo e o trabalho infantil",
+     "pagina": 76
+    },
+    {
+     "id": "trabalho-7",
+     "texto": "Planos obrigatórios de igualdade salarial entre homens e mulheres",
+     "pagina": 77
+    },
+    {
+     "id": "trabalho-8",
+     "texto": "Crédito e compras públicas para economia solidária, autônomos e MEIs",
+     "pagina": 77
+    },
+    {
+     "id": "trabalho-9",
+     "texto": "Regulamentar a negociação coletiva no setor público",
+     "pagina": 77,
+     "promessa": "negociacao-servidores"
+    },
+    {
+     "id": "trabalho-10",
+     "texto": "Modernizar o INSS, reduzir filas e diversificar o custeio da Previdência",
+     "pagina": 78,
+     "palavras": [
+      "Previdência Social",
+      "INSS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soberania",
+   "numero": 13,
+   "nome": "Soberania e política externa",
+   "titulo": "Soberania nacional e protagonismo internacional",
+   "itens": [
+    {
+     "id": "soberania-1",
+     "texto": "Fortalecer a indústria de defesa",
+     "pagina": 78
+    },
+    {
+     "id": "soberania-2",
+     "texto": "Reforçar a defesa cibernética",
+     "pagina": 79
+    },
+    {
+     "id": "soberania-3",
+     "texto": "Estruturar uma inteligência de Estado civil",
+     "pagina": 79
+    },
+    {
+     "id": "soberania-4",
+     "texto": "Proteger fronteiras, Amazônia e Amazônia Azul",
+     "pagina": 80
+    },
+    {
+     "id": "soberania-5",
+     "texto": "Aprofundar o Mercosul e a integração sul-americana",
+     "pagina": 81
+    },
+    {
+     "id": "soberania-6",
+     "texto": "Abrir novos acordos comerciais",
+     "pagina": 81,
+     "palavras": [
+      "acordo comercial",
+      "Acordo de Parceria"
+     ]
+    },
+    {
+     "id": "soberania-7",
+     "texto": "Defender a reforma da ONU, OMC, FMI e Banco Mundial",
+     "pagina": 82
+    },
+    {
+     "id": "soberania-8",
+     "texto": "Aprofundar relações com África, BRICS e Sul Global",
+     "pagina": 83
+    },
+    {
+     "id": "soberania-9",
+     "texto": "Propor governança internacional para IA",
+     "pagina": 83
+    },
+    {
+     "id": "soberania-10",
+     "texto": "Fortalecer a assistência consular e a diáspora",
+     "pagina": 84
+    }
+   ]
+  }
+ ]
+}

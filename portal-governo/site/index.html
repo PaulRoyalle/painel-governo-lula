@@ -35,7 +35,7 @@ section.b.aba{border-top:0}
 </style>
 <header><div class="w">
  <div class="top"><b>Painel do governo 2027–2030</b><span class="mut" id="atual">Carregando dados…</span></div>
- <nav class="scroll"><a href="#resumo">Resumo</a><a href="#promessas">Promessas</a><a href="#tributaria">Reforma tributária</a><a href="#fora">Fora do plano</a><a href="#noticias">Notícias</a><a href="#congresso">Congresso</a><a href="#cortes">Cortes</a><a href="#indicadores">Indicadores</a><a href="#metodo">Como funciona</a></nav>
+ <nav class="scroll"><a href="#resumo">Resumo</a><a href="#promessas">Promessas e plano</a><a href="#impostos">Impostos</a><a href="#tributaria">Reforma tributária</a><a href="#fora">Fora do plano</a><a href="#noticias">Notícias</a><a href="#congresso">Congresso</a><a href="#cortes">Cortes</a><a href="#indicadores">Indicadores</a><a href="#metodo">Como funciona</a></nav>
 </div></header>
 
 <style>
@@ -105,14 +105,42 @@ section.b h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}
 .p .m{grid-column:2;font-size:14px}
 .tag{white-space:nowrap;font-size:12px;font-weight:600;border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:2px}
 </style>
+<style>
+.eix{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px;margin:18px 0 8px}
+.ex{border:1px solid var(--rule);border-radius:8px;padding:12px 14px;background:none;text-align:left;cursor:pointer;min-height:44px}
+.ex[aria-pressed=true]{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.ex h3{font:600 15px/1.25 Inter,sans-serif;display:flex;justify-content:space-between;gap:8px}
+.ex .pc2{font:700 26px/1.1 "Libre Caslon Text",serif;margin:6px 0 4px}
+.pb{display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--rule)}.pb span{display:block;height:100%}
+.ex small{display:block;color:var(--mut);font-size:12px;margin-top:5px}
+.sub{display:flex;gap:8px;margin:26px 0 6px;flex-wrap:wrap}
+.sub button{border:0;border-bottom:3px solid transparent;background:none;padding:10px 4px;margin-right:14px;font-weight:600;cursor:pointer;min-height:44px}
+.sub button[aria-pressed=true]{border-color:var(--teal);color:var(--teal)}
+.eixo-bl{border-top:1px solid var(--rule);padding:18px 0}
+.eixo-bl h3{font:400 24px/1.2 "Libre Caslon Text",serif;margin-bottom:4px}
+.it{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;padding:9px 0;border-bottom:1px dashed var(--rule);font-size:15px}
+.it .mut{grid-column:2/4;font-size:13px}
+.it a.pg{font-size:12px;white-space:nowrap}
+</style>
 <section class="b aba" id="promessas"><div class="w">
- <h2>Promessas</h2>
- <p class="mut">Cada promessa recebe um status automático. Onde não há dado oficial, o status é manual e aparece marcado.</p>
- <div class="big"><strong id="indice">–</strong><div><b>índice de cumprimento</b><div class="mut" id="indice-exp">de 0 a 100</div></div></div>
- <div class="stack-bar" id="barra"></div>
- <div class="leg" id="legenda"></div>
- <div class="filt" id="filtro"></div>
- <div class="prom" id="lista-prom"></div>
+ <h2>Promessas e plano de governo</h2>
+ <p class="mut">Evolução de cada área do plano registrado no TSE. Cumprida vale 100%, em andamento 50%; itens sem acompanhamento ficam fora da conta, e o cartão mostra quantos já são acompanhados.</p>
+ <div class="big"><strong id="pl-ev">–</strong><div><b>evolução geral do plano</b><div class="mut" id="pl-ev-exp"></div></div></div>
+ <div class="eix" id="eixos"></div>
+ <div class="sub" id="subaba"><button data-k="campanha" aria-pressed="true">Promessas acompanhadas</button><button data-k="plano" aria-pressed="false">Plano de governo completo</button></div>
+ <div id="sub-campanha">
+  <p class="mut">Os compromissos principais, com status calculado por dados oficiais. As marcadas como "fora do plano" foram feitas na campanha, mas não estão no documento do TSE.</p>
+  <div class="big"><strong id="indice">–</strong><div><b>índice de cumprimento</b><div class="mut" id="indice-exp">de 0 a 100</div></div></div>
+  <div class="stack-bar" id="barra"></div>
+  <div class="leg" id="legenda"></div>
+  <div class="filt" id="filtro"></div>
+  <div class="prom" id="lista-prom"></div>
+ </div>
+ <div id="sub-plano" hidden>
+  <p>Todas as propostas dos 13 eixos do plano, resumidas, com a página de cada uma no original. <a id="pl-pdf" href="#" target="_blank" rel="noopener"><b>Abrir o plano original na íntegra (PDF do TSE)</b></a></p>
+  <div class="filt" id="filtro-pl"></div>
+  <div id="plano-lista"></div>
+ </div>
 </div></section>
 
 
@@ -138,6 +166,26 @@ section.b h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}
  <p class="mut" id="tr-resumo"></p>
  <div class="carga" id="carga"></div>
  <div class="tr" id="tr"></div>
+</div></section>
+
+<style>
+.imp-k{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin:16px 0}
+.imp-k div{padding:12px 14px;border-radius:8px;background:var(--soft)}
+.imp-k b{display:block;font:700 34px/1.1 "Libre Caslon Text",serif}
+.im{display:grid;grid-template-columns:84px minmax(0,1fr);gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.im time{color:var(--mut);font-size:13px;padding-top:3px}
+.im h3{font:600 16px/1.3 Inter,sans-serif}
+.im p{margin:4px 0 0;font-size:14px}
+.im .mut{font-size:13px}
+</style>
+<section class="b aba" id="impostos"><div class="w">
+ <h2>Impostos</h2>
+ <p class="mut">Tributos federais criados, aumentados, reduzidos ou substituídos. Propostas do governo sobre tributos em tramitação na Câmara entram sozinhas no fim da página.</p>
+ <div class="imp-k" id="imp-k"></div>
+ <div class="filt" id="filtro-imp"></div>
+ <div id="imp-lista"></div>
+ <h3 style="margin-top:28px;font:400 26px 'Libre Caslon Text',serif">No Congresso agora</h3>
+ <div class="scroll"><table class="stack"><thead><tr><th>Proposta</th><th>Situação</th></tr></thead><tbody id="imp-proj"></tbody></table></div>
 </div></section>
 
 <section class="b aba" id="fora"><div class="w">
@@ -246,7 +294,7 @@ footer{padding:28px 0 40px;border-top:1px solid var(--rule)}
 {
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const ST={cumprida:['Cumprida','var(--ok)'],andamento:['Em andamento','var(--and)'],nao_iniciada:['Não iniciada','light-dark(#c9ced4,#3a474c)'],parada:['Parada','var(--par)'],descumprida:['Descumprida','var(--bad)'],acompanhamento:['Acompanhamento','var(--teal)'],sem_dado:['Sem dado','var(--rule)']};
+const ST={cumprida:['Cumprida','var(--ok)'],andamento:['Em andamento','var(--and)'],nao_iniciada:['Não iniciada','light-dark(#c9ced4,#3a474c)'],parada:['Parada','var(--par)'],descumprida:['Descumprida','var(--bad)'],acompanhamento:['Acompanhamento','var(--teal)'],sem_dado:['Sem acompanhamento','var(--rule)']};
 const nf=(v,d)=>typeof v==='number'?v.toLocaleString('pt-BR',{maximumFractionDigits:d??(Math.abs(v)<10?3:2)}):esc(v);
 const dbr=s=>{if(!s)return'';const m=String(s).match(/^(\d{4})-(\d{2})-(\d{2})/);return m?`${m[3]}/${m[2]}/${m[1]}`:esc(s)};
 const per=s=>{const m=String(s).match(/^(\d{4})-(\d{2})-\d{2}$/);return m?`${['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'][+m[2]-1]}/${m[1]}`:esc(String(s).replace('-T',' T'))};
@@ -269,7 +317,7 @@ function render(){
  $('#barra').innerHTML=Object.keys(ST).filter(k=>c[k]).map(k=>`<span title="${ST[k][0]}: ${c[k]}" style="width:${100*c[k]/pl.total}%;background:${ST[k][1]}"></span>`).join('');
  $('#legenda').innerHTML=Object.keys(ST).filter(k=>c[k]).map(k=>`<span><i style="background:${ST[k][1]}"></i>${ST[k][0]} ${c[k]}</span>`).join('');
  resumo();
- promessas();tributaria();fora();noticias();congresso();cortes();indicadores();aba();
+ promessas();impostos();tributaria();fora();noticias();congresso();cortes();indicadores();aba();
 }
 
 function botoes(el,opts,cur,cb){el.innerHTML=opts.map(([k,t])=>`<button data-k="${esc(k)}" aria-pressed="${k===cur}">${esc(t)}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(b)cb(b.dataset.k)}}
@@ -360,14 +408,45 @@ function resumo(){
  grafico($('#hist-ch'),[{nome:'Nota',cor:'var(--ink)',pts:Hn.map(x=>[x[0],x[1]])}],{h:110,min:0,max:10,faixas:[[0,5,'var(--bad)'],[5,7,'var(--and)'],[7,10,'var(--ok)']]});
 }
 
+let subp='campanha',fe='todos',fimp='todos';
+const NOMEX=()=>Object.fromEntries((D.plano?.eixos||[]).map(e=>[e.id,e.nome]));
+function barra(c,t){return Object.keys(ST).filter(k=>c[k]).map(k=>`<span title="${ST[k][0]}: ${c[k]}" style="width:${100*c[k]/t}%;background:${ST[k][1]}"></span>`).join('')}
+function chip(s){return `<span class="tag" style="background:${ST[s][1]};color:${["sem_dado","nao_iniciada"].includes(s)?"var(--ink)":"var(--bg)"}">${ST[s][0]}</span>`}
+function links(ids){return ids?.length?' '+ids.map(id=>D.proposicoes[id]).filter(Boolean).map(x=>`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.rotulo)}</a>`).join(', '):''}
 function promessas(){
- const P=D.promessas;
- botoes($('#filtro'),[['todas','Todas ('+P.length+')'],...Object.keys(ST).filter(k=>P.some(p=>p.status===k)).map(k=>[k,ST[k][0]])],fp,k=>{fp=k;promessas()});
+ const PL=D.plano||{eixos:[]};
+ $('#pl-ev').textContent=PL.evolucao!=null?PL.evolucao+'%':'–';
+ $('#pl-ev-exp').textContent=`${PL.avaliados||0} de ${PL.total||0} propostas do plano já acompanhadas`;
+ $('#pl-pdf').href=PL.fonte||'#';
+ $('#eixos').innerHTML=PL.eixos.map(e=>{const ev=e.evolucao;return`<button class="ex" data-k="${esc(e.id)}" aria-pressed="${fe===e.id}"><h3><span>${e.numero}. ${esc(e.nome)}</span></h3><div class="pc2" style="color:${ev==null?'var(--mut)':ev>=70?'var(--ok)':ev>=40?'var(--and)':'var(--bad)'}">${ev!=null?ev+'%':'—'}</div><div class="pb">${barra(e.contagem,e.total)}</div><small>${e.avaliados} de ${e.total} propostas acompanhadas</small></button>`}).join('');
+ $('#eixos').onclick=ev=>{const b=ev.target.closest('.ex');if(!b)return;fe=fe===b.dataset.k?'todos':b.dataset.k;subp='plano';promessas();$('#subaba').scrollIntoView({behavior:'smooth'})};
+ document.querySelectorAll('#subaba button').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.k===subp);b.onclick=()=>{subp=b.dataset.k;promessas()}});
+ $('#sub-campanha').hidden=subp!=='campanha';$('#sub-plano').hidden=subp!=='plano';
+ // promessas acompanhadas
+ const P=D.promessas,NX=NOMEX();
+ botoes($('#filtro'),[['todas','Todas ('+P.length+')'],...Object.keys(ST).filter(k=>P.some(p=>p.status===k)).map(k=>[k,ST[k][0]]),['campanha','Fora do plano']],fp,k=>{fp=k;promessas()});
  const ordem=Object.keys(ST);
- $('#lista-prom').innerHTML=P.filter(p=>fp==='todas'||p.status===fp).sort((a,b)=>ordem.indexOf(a.status)-ordem.indexOf(b.status)).map(p=>`<div class="p"><span class="dot" style="background:${ST[p.status][1]}"></span><div><div class="t">${esc(p.tema)}</div><h3>${esc(p.titulo)}<span class="tag" style="background:${ST[p.status][1]};color:${["sem_dado","nao_iniciada"].includes(p.status)?"var(--ink)":"var(--bg)"}">${ST[p.status][0]}</span>${p.manual?'<span class="tag" style="border:1px solid var(--rule)">manual</span>':''}</h3></div><div class="m">${esc(p.motivo)}${p.proposicoes?.length?' '+p.proposicoes.map(id=>D.proposicoes[id]).filter(Boolean).map(x=>`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.rotulo)}</a>`).join(', '):''}</div></div>`).join('');
+ $('#lista-prom').innerHTML=P.filter(p=>fp==='todas'||p.status===fp||(fp==='campanha'&&p.origem==='campanha')).sort((a,b)=>ordem.indexOf(a.status)-ordem.indexOf(b.status)).map(p=>`<div class="p"><span class="dot" style="background:${ST[p.status][1]}"></span><div><div class="t">${esc(NX[p.eixo]||p.tema)}${p.origem==='campanha'?' · fora do plano':''}</div><h3>${esc(p.titulo)}${chip(p.status)}${p.manual?'<span class="tag" style="border:1px solid var(--rule)">manual</span>':''}</h3></div><div class="m">${esc(p.motivo)}${links(p.proposicoes)}</div></div>`).join('');
+ // plano completo
+ botoes($('#filtro-pl'),[['todos','Todos os eixos'],...PL.eixos.map(e=>[e.id,e.nome])],fe,k=>{fe=k;promessas()});
+ $('#plano-lista').innerHTML=PL.eixos.filter(e=>fe==='todos'||e.id===fe).map(e=>`<div class="eixo-bl"><h3>${e.numero}. ${esc(e.titulo)}</h3><div class="mut">Evolução: <b>${e.evolucao!=null?e.evolucao+'%':'sem dado'}</b> · ${e.avaliados} de ${e.total} propostas acompanhadas</div>
+  ${e.itens.map(i=>`<div class="it"><span class="dot" style="background:${ST[i.status][1]};margin-top:6px"></span><div>${esc(i.texto)} ${i.status!=='sem_dado'?chip(i.status):''}</div><a class="pg" href="${esc(PL.fonte)}#page=${i.pagina}" target="_blank" rel="noopener">p. ${i.pagina}</a>${i.status!=='sem_dado'?`<div class="mut">${esc(i.motivo)}${links(i.proposicoes)}</div>`:''}</div>`).join('')}</div>`).join('');
+}
+const TI={criado:['Criado','var(--bad)'],aumentado:['Aumentado','var(--and)'],reduzido:['Reduzido','var(--ok)'],substituido:['Substituído','var(--teal)'],proposto:['Proposto (não aprovado)','var(--par)']};
+function impostos(){
+ const M=(D.impostos?.medidas||[]).slice().sort((a,b)=>b.data.localeCompare(a.data));
+ const n=k=>M.filter(m=>m.tipo===k).length;
+ $('#imp-k').innerHTML=Object.entries(TI).map(([k,[t,c]])=>`<div><span class="mut">${t}</span><b style="color:${c}">${n(k)}</b></div>`).join('');
+ botoes($('#filtro-imp'),[['todos','Todos'],...Object.keys(TI).filter(n).map(k=>[k,TI[k][0]])],fimp,k=>{fimp=k;impostos()});
+ const ano=d=>d.slice(0,4),mand=d=>d>='2027'?'4º mandato':'3º mandato (2023–2026)';
+ let ult='';
+ $('#imp-lista').innerHTML=M.filter(m=>fimp==='todos'||m.tipo===fimp).map(m=>{const g=mand(m.data),hd=g!==ult?`<h3 style="margin:22px 0 4px;font:600 13px Inter;color:var(--mut)">${g}</h3>`:'';ult=g;
+  return hd+`<div class="im"><time>${m.data.length>4?per(m.data+'-01'):esc(m.data)}</time><div><h3>${esc(m.titulo)} <span class="tag" style="background:${TI[m.tipo]?.[1]||'var(--par)'};color:var(--bg)">${TI[m.tipo]?.[0]||esc(m.tipo)}</span></h3><p>${esc(m.o_que)}</p><div class="mut">${esc(m.instrumento)} · ${esc(m.situacao)} · afeta: ${esc(m.quem_paga)}${m.fonte?` · <a href="${esc(m.fonte)}" target="_blank" rel="noopener">fonte</a>`:''}</div></div></div>`}).join('');
+ const Pj=(D.impostos?.projetos||[]).map(id=>D.proposicoes[id]).filter(Boolean);
+ $('#imp-proj').innerHTML=Pj.map(p=>`<tr><td><a href="${esc(p.link)}" target="_blank" rel="noopener"><b>${esc(p.rotulo)}</b></a><div class="mut">${esc((p.ementa||'').slice(0,220))}</div></td><td>${esc(p.situacao)}<div class="mut">${dbr(p.data_status)}</div></td></tr>`).join('')||'<tr><td colspan="2" class="mut">Nenhuma proposta tributária do governo em tramitação agora.</td></tr>';
 }
 
-const TN={nota:'Nota do governo',aprovacao:'Pesquisa de aprovação',corte:'Cortes no Orçamento',fora_plano:'Fora do plano',projeto:'Projeto do governo',tramitacao:'Tramitação',votacao:'Votação',derrota:'Derrota no Plenário',sancao:'Sanção',indicador:'Indicador',promessa:'Promessa'};
+const TN={imposto:'Impostos',nota:'Nota do governo',aprovacao:'Pesquisa de aprovação',corte:'Cortes no Orçamento',fora_plano:'Fora do plano',projeto:'Projeto do governo',tramitacao:'Tramitação',votacao:'Votação',derrota:'Derrota no Plenário',sancao:'Sanção',indicador:'Indicador',promessa:'Promessa'};
 function noticias(){
  const tipos=[...new Set(N.map(n=>n.tipo))];
  botoes($('#filtro-not'),[['todas','Todas'],...tipos.map(t=>[t,TN[t]||t])],fn,k=>{fn=k;nShow=25;noticias()});

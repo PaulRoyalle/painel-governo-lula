@@ -18,7 +18,9 @@
       ],
       "palavras": [
         "Ministério da Segurança Pública"
-      ]
+      ],
+      "eixo": "seguranca",
+      "origem": "plano"
     },
     {
       "id": "fim-6x1",
@@ -37,7 +39,9 @@
         "status": "cumprida",
         "nota": "Emenda Constitucional 141/2026 promulgada em 16/10/2026, antes do início do novo mandato.",
         "data": "2026-10-16"
-      }
+      },
+      "eixo": "trabalho",
+      "origem": "plano"
     },
     {
       "id": "aplicativos",
@@ -60,7 +64,9 @@
       "palavras": [
         "aplicativo",
         "plataforma digital"
-      ]
+      ],
+      "eixo": "trabalho",
+      "origem": "plano"
     },
     {
       "id": "negociacao-servidores",
@@ -72,7 +78,9 @@
       "palavras": [
         "negociação coletiva",
         "servidores públicos"
-      ]
+      ],
+      "eixo": "trabalho",
+      "origem": "plano"
     },
     {
       "id": "emendas",
@@ -84,7 +92,9 @@
       "palavras": [
         "emendas parlamentares",
         "emendas individuais"
-      ]
+      ],
+      "eixo": "democracia",
+      "origem": "plano"
     },
     {
       "id": "tarifa-zero",
@@ -96,7 +106,9 @@
       "palavras": [
         "tarifa zero",
         "transporte público coletivo"
-      ]
+      ],
+      "eixo": "cidades",
+      "origem": "campanha"
     },
     {
       "id": "pe-de-meia",
@@ -107,7 +119,9 @@
       "proposicoes": [],
       "palavras": [
         "Pé-de-Meia"
-      ]
+      ],
+      "eixo": "educacao",
+      "origem": "plano"
     },
     {
       "id": "salario-minimo",
@@ -116,7 +130,9 @@
       "descricao": "Reajuste pela inflação mais o crescimento do PIB, com ganho real limitado a 2,5% ao ano.",
       "tipo": "indicador",
       "indicador": "sm_ganho_real",
-      "regra": "positivo_todo_ano"
+      "regra": "positivo_todo_ano",
+      "eixo": "trabalho",
+      "origem": "plano"
     },
     {
       "id": "arcabouco",
@@ -125,7 +141,9 @@
       "descricao": "Sem meta numérica no plano; o portal mostra a dívida bruta como termômetro.",
       "tipo": "indicador",
       "indicador": "divida_bruta",
-      "regra": "acompanhamento"
+      "regra": "acompanhamento",
+      "eixo": "economia",
+      "origem": "plano"
     },
     {
       "id": "desmatamento",
@@ -135,7 +153,9 @@
       "tipo": "indicador",
       "indicador": "prodes",
       "regra": "queda_ate_zero",
-      "meta_ano": 2030
+      "meta_ano": 2030,
+      "eixo": "ambiente",
+      "origem": "plano"
     },
     {
       "id": "fome",
@@ -144,7 +164,9 @@
       "descricao": "Continuidade das políticas de renda e combate à fome.",
       "tipo": "indicador",
       "indicador": "pobreza_extrema",
-      "regra": "queda"
+      "regra": "queda",
+      "eixo": "desigualdades",
+      "origem": "plano"
     },
     {
       "id": "reforma-tributaria",
@@ -160,42 +182,54 @@
       "palavras": [
         "Imposto Seletivo",
         "Bens e Serviços"
-      ]
+      ],
+      "eixo": "economia",
+      "origem": "plano"
     },
     {
       "id": "novo-pac",
       "tema": "Infraestrutura",
       "titulo": "Lançar nova etapa do PAC",
       "descricao": "Obras públicas, concessões e investimento privado em transporte, energia e saneamento.",
-      "tipo": "execucao"
+      "tipo": "execucao",
+      "eixo": "economia",
+      "origem": "plano"
     },
     {
       "id": "ensino-integral",
       "tema": "Educação",
       "titulo": "Ampliar o ensino em tempo integral",
       "descricao": "Sem meta numérica no plano.",
-      "tipo": "execucao"
+      "tipo": "execucao",
+      "eixo": "educacao",
+      "origem": "plano"
     },
     {
       "id": "alfabetizacao",
       "tema": "Educação",
       "titulo": "Alfabetizar 80% das crianças na idade certa",
       "descricao": "Medido pelo Indicador Criança Alfabetizada (Inep).",
-      "tipo": "execucao"
+      "tipo": "execucao",
+      "eixo": "educacao",
+      "origem": "plano"
     },
     {
       "id": "cancer-30-dias",
       "tema": "Saúde",
       "titulo": "Diagnóstico e início do tratamento de câncer no SUS em até 30 dias",
       "descricao": "Dentro do programa Agora Tem Especialistas.",
-      "tipo": "execucao"
+      "tipo": "execucao",
+      "eixo": "saude",
+      "origem": "plano"
     },
     {
       "id": "casas-mulher",
       "tema": "Mulheres",
       "titulo": "Concluir 30 Casas da Mulher Brasileira e 15 centros de referência",
       "descricao": "Sem prazo definido.",
-      "tipo": "execucao"
+      "tipo": "execucao",
+      "eixo": "desigualdades",
+      "origem": "plano"
     },
     {
       "id": "mei-110",
@@ -207,7 +241,9 @@
         "status": "cumprida",
         "nota": "Imprensa noticiou a sanção antes da eleição; confira a lei e ajuste se necessário.",
         "data": "2026-10-25"
-      }
+      },
+      "eixo": "economia",
+      "origem": "campanha"
     }
   ]
 }
