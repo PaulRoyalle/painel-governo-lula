@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T19:35+00:00",
+ "gerado_em": "2026-12-21T00:40+00:00",
  "inicio_mandato": "2027-01-05",
  "inicio_feed": "2026-11-01",
  "indicadores": {
@@ -205,7 +205,8 @@
     ]
    ],
    "atualizado": "2026-12-20",
-   "variacao": 0.0
+   "variacao": 0.0,
+   "aviso": "fonte indisponível na última coleta"
   },
   "ipca12": {
    "nome": "Inflação IPCA em 12 meses",
@@ -597,7 +598,8 @@
     ]
    ],
    "atualizado": "2026-12-20",
-   "variacao": 0.19
+   "variacao": 0.19,
+   "aviso": "fonte indisponível na última coleta"
   },
   "desemprego": {
    "nome": "Taxa de desemprego (PNAD Contínua)",
@@ -985,7 +987,8 @@
     ]
    ],
    "atualizado": "2026-12-20",
-   "variacao": -0.1
+   "variacao": -0.1,
+   "aviso": "fonte indisponível na última coleta"
   },
   "divida_bruta": {
    "nome": "Dívida bruta do governo geral",
@@ -1373,7 +1376,8 @@
     ]
    ],
    "atualizado": "2026-12-20",
-   "variacao": 0.82
+   "variacao": 0.82,
+   "aviso": "fonte indisponível na última coleta"
   },
   "dolar": {
    "nome": "Dólar (PTAX compra)",
@@ -1577,7 +1581,8 @@
     ]
    ],
    "atualizado": "2026-12-20",
-   "variacao": 0.131
+   "variacao": 0.131,
+   "aviso": "fonte indisponível na última coleta"
   },
   "endividamento": {
    "nome": "Endividamento das famílias",
@@ -1961,7 +1966,8 @@
     ]
    ],
    "atualizado": "2026-12-20",
-   "variacao": -0.05
+   "variacao": -0.05,
+   "aviso": "fonte indisponível na última coleta"
   },
   "endividamento_sem_casa": {
    "nome": "Endividamento das famílias sem financiamento imobiliário",
@@ -2345,7 +2351,8 @@
     ]
    ],
    "atualizado": "2026-12-20",
-   "variacao": -0.09
+   "variacao": -0.09,
+   "aviso": "fonte indisponível na última coleta"
   },
   "comprometimento": {
    "nome": "Renda comprometida com dívidas",
@@ -2729,7 +2736,8 @@
     ]
    ],
    "atualizado": "2026-12-20",
-   "variacao": 0.09
+   "variacao": 0.09,
+   "aviso": "fonte indisponível na última coleta"
   },
   "inadimplencia_pf": {
    "nome": "Inadimplência das pessoas físicas (atraso > 90 dias)",
@@ -3117,7 +3125,8 @@
     ]
    ],
    "atualizado": "2026-12-20",
-   "variacao": 0.1
+   "variacao": 0.1,
+   "aviso": "fonte indisponível na última coleta"
   },
   "pib_4tri": {
    "nome": "PIB: crescimento em 4 trimestres",
@@ -3448,7 +3457,7 @@
      3
     ]
    ],
-   "atualizado": "2026-12-20",
+   "atualizado": "2026-12-21",
    "variacao": -0.8
   },
   "gini": {
@@ -3560,7 +3569,7 @@
      50.3
     ]
    ],
-   "atualizado": "2026-12-20",
+   "atualizado": "2026-12-21",
    "variacao": -1.2
   },
   "subalimentacao": {
@@ -3668,7 +3677,7 @@
      2.5
     ]
    ],
-   "atualizado": "2026-12-20",
+   "atualizado": "2026-12-21",
    "variacao": -0.2
   },
   "pib_per_capita": {
@@ -3780,7 +3789,7 @@
      9747.996
     ]
    ],
-   "atualizado": "2026-12-20",
+   "atualizado": "2026-12-21",
    "variacao": 181.251
   },
   "pobreza_aprendizagem": {
@@ -3804,7 +3813,7 @@
      46.898
     ]
    ],
-   "atualizado": "2026-12-20",
+   "atualizado": "2026-12-21",
    "variacao": -1.349
   },
   "capital_humano": {
@@ -3832,7 +3841,7 @@
      0.551
     ]
    ],
-   "atualizado": "2026-12-20",
+   "atualizado": "2026-12-21",
    "variacao": 0.005
   },
   "alfabetizacao_adultos": {
@@ -3936,7 +3945,7 @@
      95.09
     ]
    ],
-   "atualizado": "2026-12-20",
+   "atualizado": "2026-12-21",
    "variacao": 0.35
   },
   "idh": {
@@ -4206,7 +4215,7 @@
     ]
    ],
    "fonte": "Cálculo do portal: reajuste do mínimo ÷ IPCA de dezembro do ano anterior",
-   "atualizado": "2026-12-20",
+   "atualizado": "2026-12-21",
    "variacao": -0.13
   }
  },
@@ -7967,14 +7976,23 @@
  "fora_plano": [],
  "log": [
   "SGS 432 Taxa Selic (meta)",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2023 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 13522 Inflação IPCA em 12 meses",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=01/01/2019 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 24369 Taxa de desemprego (PNAD Contínua)",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=01/01/2019 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 13762 Dívida bruta do governo geral",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2019 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 1 Dólar (PTAX compra)",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2023 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 29037 Endividamento das famílias",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.29037/dados?formato=json&dataInicial=01/01/2019 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 29038 Endividamento das famílias sem financiamento imobiliário",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.29038/dados?formato=json&dataInicial=01/01/2019 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 29034 Renda comprometida com dívidas",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.29034/dados?formato=json&dataInicial=01/01/2019 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 21112 Inadimplência das pessoas físicas (atraso > 90 dias)",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.21112/dados?formato=json&dataInicial=01/01/2019 -> Expecting value: line 1 column 1 (char 0)",
   "IBGE PIB",
   "  falhou: https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6562/p/last%2024/c11255/90707 -> HTTP Error 403: Forbidden",
   "  falhou: https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6564/p/last%2024/c11255/90707 -> HTTP Error 403: Forbidden",
@@ -7993,7 +8011,6 @@
   "  falhou: https://dadosabertos.camara.leg.br/api/v2/proposicoes/2419243 -> <urlopen error timed out>",
   "Câmara: feed do Executivo",
   "  falhou: https://dadosabertos.camara.leg.br/api/v2/proposicoes?autor=Poder%20Executivo&dataApresentacaoInicio=2026-11-01&itens=100&pagina=1&ordem=DESC&ordenarPor=id -> <urlopen error timed out>",
-  "  falhou: https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664602 -> <urlopen error timed out>",
   "  tempo da coleta esgotado: fontes restantes ficam com o último valor bom",
   "Câmara: votações do Plenário"
  ],
@@ -8206,6 +8223,14 @@
  "historico_nota": [
   [
    "2026-12-20",
+   6.3,
+   4.6,
+   8.1,
+   6.5,
+   6.0
+  ],
+  [
+   "2026-12-21",
    6.3,
    4.6,
    8.1,
