@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T00:40+00:00",
+ "gerado_em": "2026-12-21T10:48+00:00",
  "inicio_mandato": "2027-01-05",
  "inicio_feed": "2026-11-01",
  "indicadores": {
@@ -200,13 +200,12 @@
      13.75
     ],
     [
-     "2026-12-20",
+     "2026-12-21",
      13.75
     ]
    ],
-   "atualizado": "2026-12-20",
-   "variacao": 0.0,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-21",
+   "variacao": 0.0
   },
   "ipca12": {
    "nome": "Inflação IPCA em 12 meses",
@@ -597,9 +596,8 @@
      4.82
     ]
    ],
-   "atualizado": "2026-12-20",
-   "variacao": 0.19,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-21",
+   "variacao": 0.19
   },
   "desemprego": {
    "nome": "Taxa de desemprego (PNAD Contínua)",
@@ -986,9 +984,8 @@
      5.1
     ]
    ],
-   "atualizado": "2026-12-20",
-   "variacao": -0.1,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-21",
+   "variacao": -0.1
   },
   "divida_bruta": {
    "nome": "Dívida bruta do governo geral",
@@ -1375,9 +1372,8 @@
      83.28
     ]
    ],
-   "atualizado": "2026-12-20",
-   "variacao": 0.82,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-21",
+   "variacao": 0.82
   },
   "dolar": {
    "nome": "Dólar (PTAX compra)",
@@ -1580,9 +1576,8 @@
      5.6807
     ]
    ],
-   "atualizado": "2026-12-20",
-   "variacao": 0.131,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-21",
+   "variacao": 0.131
   },
   "endividamento": {
    "nome": "Endividamento das famílias",
@@ -1965,9 +1960,8 @@
      50.02
     ]
    ],
-   "atualizado": "2026-12-20",
-   "variacao": -0.05,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-21",
+   "variacao": -0.05
   },
   "endividamento_sem_casa": {
    "nome": "Endividamento das famílias sem financiamento imobiliário",
@@ -2350,9 +2344,8 @@
      30.84
     ]
    ],
-   "atualizado": "2026-12-20",
-   "variacao": -0.09,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-21",
+   "variacao": -0.09
   },
   "comprometimento": {
    "nome": "Renda comprometida com dívidas",
@@ -2735,9 +2728,8 @@
      29.02
     ]
    ],
-   "atualizado": "2026-12-20",
-   "variacao": 0.09,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-21",
+   "variacao": 0.09
   },
   "inadimplencia_pf": {
    "nome": "Inadimplência das pessoas físicas (atraso > 90 dias)",
@@ -3124,9 +3116,8 @@
      8.2
     ]
    ],
-   "atualizado": "2026-12-20",
-   "variacao": 0.1,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-21",
+   "variacao": 0.1
   },
   "pib_4tri": {
    "nome": "PIB: crescimento em 4 trimestres",
@@ -3234,9 +3225,8 @@
      2.0
     ]
    ],
-   "atualizado": "2026-12-20",
-   "variacao": -0.3,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-21",
+   "variacao": -0.3
   },
   "pib_tri": {
    "nome": "PIB: trimestre contra o anterior",
@@ -3344,9 +3334,8 @@
      -0.4
     ]
    ],
-   "atualizado": "2026-12-20",
-   "variacao": -0.7,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-21",
+   "variacao": -0.7
   },
   "pobreza_extrema": {
    "nome": "Pobreza extrema (linha internacional)",
@@ -7976,26 +7965,15 @@
  "fora_plano": [],
  "log": [
   "SGS 432 Taxa Selic (meta)",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2023 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 13522 Inflação IPCA em 12 meses",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=01/01/2019 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 24369 Taxa de desemprego (PNAD Contínua)",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=01/01/2019 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 13762 Dívida bruta do governo geral",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2019 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 1 Dólar (PTAX compra)",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2023 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 29037 Endividamento das famílias",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.29037/dados?formato=json&dataInicial=01/01/2019 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 29038 Endividamento das famílias sem financiamento imobiliário",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.29038/dados?formato=json&dataInicial=01/01/2019 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 29034 Renda comprometida com dívidas",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.29034/dados?formato=json&dataInicial=01/01/2019 -> Expecting value: line 1 column 1 (char 0)",
   "SGS 21112 Inadimplência das pessoas físicas (atraso > 90 dias)",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.21112/dados?formato=json&dataInicial=01/01/2019 -> Expecting value: line 1 column 1 (char 0)",
   "IBGE PIB",
-  "  falhou: https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6562/p/last%2024/c11255/90707 -> HTTP Error 403: Forbidden",
-  "  falhou: https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6564/p/last%2024/c11255/90707 -> HTTP Error 403: Forbidden",
   "Banco Mundial SI.POV.DDAY",
   "Banco Mundial SI.POV.GINI",
   "Banco Mundial SN.ITK.DEFC.ZS",
@@ -8006,12 +7984,8 @@
   "Câmara PEC 18/2025",
   "Câmara PEC 221/2019",
   "Câmara PLP 152/2025",
-  "  falhou: https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537739 -> <urlopen error timed out>",
   "Câmara PLP 12/2024",
-  "  falhou: https://dadosabertos.camara.leg.br/api/v2/proposicoes/2419243 -> <urlopen error timed out>",
   "Câmara: feed do Executivo",
-  "  falhou: https://dadosabertos.camara.leg.br/api/v2/proposicoes?autor=Poder%20Executivo&dataApresentacaoInicio=2026-11-01&itens=100&pagina=1&ordem=DESC&ordenarPor=id -> <urlopen error timed out>",
-  "  tempo da coleta esgotado: fontes restantes ficam com o último valor bom",
   "Câmara: votações do Plenário"
  ],
  "aprovacao": {
