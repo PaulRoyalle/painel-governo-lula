@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T11:31+00:00",
+ "gerado_em": "2026-12-21T21:09+00:00",
  "inicio_mandato": "2027-01-05",
  "inicio_feed": "2026-11-01",
  "indicadores": {
@@ -1572,12 +1572,12 @@
      5.5501
     ],
     [
-     "2026-12-18",
-     5.6807
+     "2026-12-21",
+     5.6759
     ]
    ],
    "atualizado": "2026-12-21",
-   "variacao": 0.131
+   "variacao": 0.126
   },
   "endividamento": {
    "nome": "Endividamento das famílias",
@@ -5392,7 +5392,7 @@
     "situacao": "AGUARDANDO INSTALAÇÃO DA COMISSÃO",
     "data": "2026-12-17",
     "tramitando": "Sim",
-    "info": "EVENTO_LEGISLATIVO"
+    "info": "DOCUMENTO"
    },
    "votacoes": [],
    "promessas": [],
@@ -5681,15 +5681,15 @@
    "situacao_camara": "Aguardando Apreciação pelo Senado Federal",
    "ultima_tramitacao": "Apresentação de Proposição",
    "despacho": "Apresentação do DOC n. 2281/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº 1916/2026, que comunica remessa de Projeto de Lei à sanção\".",
-   "data_status": "2026-12-15",
-   "estagio": 3,
-   "situacao": "Aprovada no Senado",
+   "data_status": "2026-12-18",
+   "estagio": 2,
+   "situacao": "Aprovada na Câmara, no Senado",
    "link": "https://www.camara.leg.br/propostas-legislativas/2650051",
    "senado": {
-    "situacao": "APROVADA",
-    "data": "2026-12-15",
+    "situacao": "REMETIDA À SANÇÃO",
+    "data": "2026-12-21",
     "tramitando": "Não",
-    "info": "DOCUMENTO"
+    "info": "EVENTO_LEGISLATIVO"
    },
    "votacoes": [
     {
@@ -5711,6 +5711,31 @@
      "orientacao_governo": null
     }
    ],
+   "promessas": [],
+   "do_executivo": true
+  },
+  "2667676": {
+   "id": "2667676",
+   "rotulo": "MPV 1408/2026",
+   "sigla": "MPV",
+   "numero": 1408,
+   "ano": 2026,
+   "ementa": "Institui regime jurídico transitório destinado à preservação da integridade e da disponibilidade dos depósitos judiciais, dos depósitos administrativos e dos valores destinados ao pagamento de precatórios e requisições de pequeno valor mantidos no Banco de Brasília S.A., para fins da execução dos termos do acordo homologado pelo Supremo Tribunal Federal nos autos da Ação Cível Originária nº 3.755, e estabelece medidas patrimoniais, financeiras e fiscais necessárias à sua implementação.",
+   "apresentacao": "2026-12-19",
+   "situacao_camara": null,
+   "ultima_tramitacao": "Abertura de Prazo",
+   "despacho": "Prazo para Emendas: 19/12/2026 a 04/02/2027.Comissão Mista: Declaração incidental de inconstitucionalidade do art. 5º, caput, art. 6º, §§ 1º e 2º, da Resolução do Congresso Nacional nº 1/2002, com eficácia ex nunc - Ação Direta de Inconstitucionalidade nº 4.029 (DOU de 16/03/2012) .Sobrestar Pauta: ",
+   "data_status": "2026-12-21",
+   "estagio": 1,
+   "situacao": "Em tramitação no Senado",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2667676",
+   "senado": {
+    "situacao": "AGUARDANDO DESIGNAÇÃO MEMBROS COMISSÃO",
+    "data": "2026-12-21",
+    "tramitando": "Sim",
+    "info": "EVENTO_LEGISLATIVO"
+   },
+   "votacoes": [],
    "promessas": [],
    "do_executivo": true
   }

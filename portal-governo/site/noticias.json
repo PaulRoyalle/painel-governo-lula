@@ -45,6 +45,24 @@
   "detectado": "2026-12-20"
  },
  {
+  "chave": "nova-2667676",
+  "data": "2026-12-19",
+  "tipo": "projeto",
+  "titulo": "Governo apresentou MPV 1408/2026",
+  "texto": "Institui regime jurídico transitório destinado à preservação da integridade e da disponibilidade dos depósitos judiciais, dos depósitos administrativos e dos valores destinados ao pagamento de precatórios e requisições de pequeno valor mantidos no Banco de Brasília S.A., para fins da execução dos termos do acordo homologado pelo Supremo Tribunal Federal nos autos da Ação Cível Originária nº 3.755, e estabelece medidas patrimoniais, financeiras e fiscais necessárias à sua implementação.",
+  "link": "https://www.camara.leg.br/propostas-legislativas/2667676",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "sit-2650051-Aprovada na Câmara, no Senado",
+  "data": "2026-12-18",
+  "tipo": "tramitacao",
+  "titulo": "PL 5742/2026: Aprovada na Câmara, no Senado",
+  "texto": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil.",
+  "link": "https://www.camara.leg.br/propostas-legislativas/2650051",
+  "detectado": "2026-12-21"
+ },
+ {
   "chave": "san-2667332",
   "data": "2026-12-17",
   "tipo": "sancao",
