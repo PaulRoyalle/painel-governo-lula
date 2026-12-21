@@ -1,5 +1,23 @@
 [
  {
+  "chave": "imp-2027-01-CBS substitui PIS e Cofins",
+  "data": "2027-01",
+  "tipo": "imposto",
+  "titulo": "Impostos: CBS substitui PIS e Cofins (substituido)",
+  "texto": "Novo tributo federal sobre consumo; alíquota de 10,5% fixada pelo Senado para 2027.",
+  "link": "https://www.contabeis.com.br/noticias/71840/todos-os-impostos-e-taxas-que-aumentaram-desde-2023/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2027-01-Imposto Seletivo",
+  "data": "2027-01",
+  "tipo": "imposto",
+  "titulo": "Impostos: Imposto Seletivo (criado)",
+  "texto": "Imposto extra sobre produtos nocivos à saúde ou ao meio ambiente, como cigarro, bebidas e mineração.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
   "chave": "prom-aplicativos-andamento-2026-12-20",
   "data": "2026-12-20",
   "tipo": "promessa",
@@ -115,6 +133,15 @@
   "texto": "Comunica, o Excelentíssimo Senhor Presidente da República, a sanção do  Projeto de Lei nº 4.799, de 2024, que “Institui a Semana Nacional de Educação Cidadã\" e restitui, para o arquivo do Congresso Nacional, autógrafo do texto ora convertido na Lei nº 15.562, de 2 de dezembro de 2026.",
   "link": "https://www.camara.leg.br/propostas-legislativas/2664027",
   "detectado": "2026-12-20"
+ },
+ {
+  "chave": "impproj-2662263",
+  "data": "2026-12-04",
+  "tipo": "imposto",
+  "titulo": "Governo enviou proposta sobre tributos: MPV 1404/2026",
+  "texto": "Autoriza a União a destinar recursos para disponibilizar linhas de financiamento reembolsável aos prestadores de serviços aéreos regulares e altera a Lei nº 11.371, de 28 de novembro de 2006, para dispor sobre a redução da alíquota do imposto sobre a renda retido na fonte - IRRF incidente sobre as operações que menciona.",
+  "link": "https://www.camara.leg.br/propostas-legislativas/2662263",
+  "detectado": "2026-12-21"
  },
  {
   "chave": "nova-2662268",
@@ -234,6 +261,15 @@
   "detectado": "2026-12-20"
  },
  {
+  "chave": "impproj-2651102",
+  "data": "2026-11-05",
+  "tipo": "imposto",
+  "titulo": "Governo enviou proposta sobre tributos: PEC 22/2026",
+  "texto": "Altera o Ato das Disposições Constitucionais Transitórias para disciplinar a transição para a cobrança do Imposto Seletivo.",
+  "link": "https://www.camara.leg.br/propostas-legislativas/2651102",
+  "detectado": "2026-12-21"
+ },
+ {
   "chave": "nova-2651102",
   "data": "2026-11-05",
   "tipo": "projeto",
@@ -243,6 +279,15 @@
   "detectado": "2026-12-20"
  },
  {
+  "chave": "impproj-2651183",
+  "data": "2026-11-04",
+  "tipo": "imposto",
+  "titulo": "Governo enviou proposta sobre tributos: MPV 1399/2026",
+  "texto": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
+  "link": "https://www.camara.leg.br/propostas-legislativas/2651183",
+  "detectado": "2026-12-21"
+ },
+ {
   "chave": "nova-2651183",
   "data": "2026-11-04",
   "tipo": "projeto",
@@ -250,6 +295,15 @@
   "texto": "Estabelece alíquotas e normas complementares aplicáveis ao Imposto Seletivo para o ano-calendário de 2027, em Regime de Implementação Gradual",
   "link": "https://www.camara.leg.br/propostas-legislativas/2651183",
   "detectado": "2026-12-20"
+ },
+ {
+  "chave": "impproj-2650051",
+  "data": "2026-11-03",
+  "tipo": "imposto",
+  "titulo": "Governo enviou proposta sobre tributos: PL 5742/2026",
+  "texto": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil.",
+  "link": "https://www.camara.leg.br/propostas-legislativas/2650051",
+  "detectado": "2026-12-21"
  },
  {
   "chave": "nova-2650051",
@@ -448,5 +502,185 @@
   "texto": "Aprovação da PEC 18/2025 em segundo turno: 461 sim, 14 não.",
   "link": "https://www.camara.leg.br/propostas-legislativas/2500080",
   "detectado": "2026-12-14"
+ },
+ {
+  "chave": "imp-2025-11-Imposto mínimo sobre altas rendas e IR s",
+  "data": "2025-11",
+  "tipo": "imposto",
+  "titulo": "Impostos: Imposto mínimo sobre altas rendas e IR sobre dividendos (criado)",
+  "texto": "Alíquota mínima para quem ganha muito e retenção sobre lucros e dividendos acima de um limite mensal.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2025-11-Isenção de IR para quem ganha até R$ 5 m",
+  "data": "2025-11",
+  "tipo": "imposto",
+  "titulo": "Impostos: Isenção de IR para quem ganha até R$ 5 mil (reduzido)",
+  "texto": "Isenção total até R$ 5 mil por mês e redução parcial até cerca de R$ 7 mil, a partir de 2026.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2025-06-MP 1.303/2025 (tributação de investiment",
+  "data": "2025-06",
+  "tipo": "imposto",
+  "titulo": "Impostos: MP 1.303/2025 (tributação de investimentos) (proposto)",
+  "texto": "Previa IR sobre LCI, LCA, criptoativos e outros. Caducou em 08/10/2025; parte voltou em outros projetos.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2025-05-IOF sobre câmbio, cartão no exterior, cr",
+  "data": "2025-05",
+  "tipo": "imposto",
+  "titulo": "Impostos: IOF sobre câmbio, cartão no exterior, crédito a empresas, VGBL e cooperativas (aumentado)",
+  "texto": "Alta de alíquotas do IOF por decreto.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2025-CSLL de fintechs e instituições de pagam",
+  "data": "2025-01",
+  "tipo": "imposto",
+  "titulo": "Impostos: CSLL de fintechs e instituições de pagamento (aumentado)",
+  "texto": "Alíquota maior para o setor; retomada depois que a MP 1.303 caducou.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2025-IR retido sobre Juros sobre Capital Próp",
+  "data": "2025-01",
+  "tipo": "imposto",
+  "titulo": "Impostos: IR retido sobre Juros sobre Capital Próprio (JCP) (aumentado)",
+  "texto": "Retenção na fonte maior; retomada depois que a MP 1.303 caducou.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2025-IR sobre fundos imobiliários e Fiagro",
+  "data": "2025-01",
+  "tipo": "imposto",
+  "titulo": "Impostos: IR sobre fundos imobiliários e Fiagro (criado)",
+  "texto": "Fim da isenção para parte dos cotistas; retomado depois da MP 1.303.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2025-01-Cesta básica nacional com alíquota zero",
+  "data": "2025-01",
+  "tipo": "imposto",
+  "titulo": "Impostos: Cesta básica nacional com alíquota zero (reduzido)",
+  "texto": "Itens da cesta básica ficam sem IBS e CBS na reforma tributária.",
+  "link": "https://www.contabeis.com.br/noticias/71840/todos-os-impostos-e-taxas-que-aumentaram-desde-2023/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2024-12-Imposto mínimo global de 15% sobre multi",
+  "data": "2024-12",
+  "tipo": "imposto",
+  "titulo": "Impostos: Imposto mínimo global de 15% sobre multinacionais (criado)",
+  "texto": "Adicional de CSLL para grupos com receita global alta que pagam menos de 15%.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2024-09-Reoneração da folha de pagamento",
+  "data": "2024-09",
+  "tipo": "imposto",
+  "titulo": "Impostos: Reoneração da folha de pagamento (aumentado)",
+  "texto": "Volta gradual da contribuição sobre a folha para 17 setores e municípios, até 2028.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2024-06-Imposto de Importação sobre compras de a",
+  "data": "2024-06",
+  "tipo": "imposto",
+  "titulo": "Impostos: Imposto de Importação sobre compras de até US$ 50 (taxa das blusinhas) (criado)",
+  "texto": "Alíquota de 20% em compras internacionais pequenas, antes isentas no Remessa Conforme.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2024-Imposto de Importação de painéis solares",
+  "data": "2024-01",
+  "tipo": "imposto",
+  "titulo": "Impostos: Imposto de Importação de painéis solares, aço e ferro (aumentado)",
+  "texto": "Retomada e alta de alíquotas de importação.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2023-12-Tributação de fundos exclusivos e offsho",
+  "data": "2023-12",
+  "tipo": "imposto",
+  "titulo": "Impostos: Tributação de fundos exclusivos e offshores (criado)",
+  "texto": "Come-cotas para fundos exclusivos e IR anual sobre rendimentos no exterior.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2023-12-Tributação das apostas on-line (bets)",
+  "data": "2023-12",
+  "tipo": "imposto",
+  "titulo": "Impostos: Tributação das apostas on-line (bets) (criado)",
+  "texto": "Cobrança de 12% sobre a receita das casas de apostas, com alta posterior até 18%.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2023-12-IRPJ e CSLL sobre benefícios fiscais de ",
+  "data": "2023-12",
+  "tipo": "imposto",
+  "titulo": "Impostos: IRPJ e CSLL sobre benefícios fiscais de ICMS (subvenções) (aumentado)",
+  "texto": "Benefícios estaduais passam a entrar na base do imposto federal.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2023-11-Imposto de Importação de carros elétrico",
+  "data": "2023-11",
+  "tipo": "imposto",
+  "titulo": "Impostos: Imposto de Importação de carros elétricos e híbridos (aumentado)",
+  "texto": "Fim da isenção, com alíquota subindo aos poucos até 35% em 2026.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2023-09-PIS/Cofins sobre diesel e biodiesel",
+  "data": "2023-09",
+  "tipo": "imposto",
+  "titulo": "Impostos: PIS/Cofins sobre diesel e biodiesel (aumentado)",
+  "texto": "Fim da desoneração dos combustíveis.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2023-03-PIS/Cofins sobre gasolina e etanol",
+  "data": "2023-03",
+  "tipo": "imposto",
+  "titulo": "Impostos: PIS/Cofins sobre gasolina e etanol (aumentado)",
+  "texto": "Volta da cobrança federal que estava zerada.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2023-03-Imposto temporário sobre exportação de p",
+  "data": "2023-03",
+  "tipo": "imposto",
+  "titulo": "Impostos: Imposto temporário sobre exportação de petróleo cru (criado)",
+  "texto": "Cobrança provisória sobre o petróleo exportado.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
+ },
+ {
+  "chave": "imp-2023-01-PIS/Cofins sobre receitas financeiras de",
+  "data": "2023-01",
+  "tipo": "imposto",
+  "titulo": "Impostos: PIS/Cofins sobre receitas financeiras de grandes empresas (aumentado)",
+  "texto": "Revogação do corte de alíquotas feito no fim de 2022.",
+  "link": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "detectado": "2026-12-21"
  }
 ]

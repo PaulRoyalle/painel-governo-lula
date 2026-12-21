@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T10:48+00:00",
+ "gerado_em": "2026-12-21T11:31+00:00",
  "inicio_mandato": "2027-01-05",
  "inicio_feed": "2026-11-01",
  "indicadores": {
@@ -7630,7 +7630,9 @@
     "2662264"
    ],
    "status": "andamento",
-   "motivo": "PEC 18/2025: Virou lei ou emenda. Falta o governo executar."
+   "motivo": "PEC 18/2025: Virou lei ou emenda. Falta o governo executar.",
+   "eixo": "seguranca",
+   "origem": "plano"
   },
   {
    "id": "fim-6x1",
@@ -7644,7 +7646,9 @@
    "manual": true,
    "data_manual": "2026-10-16",
    "status": "cumprida",
-   "motivo": "Emenda Constitucional 141/2026 promulgada em 16/10/2026, antes do início do novo mandato."
+   "motivo": "Emenda Constitucional 141/2026 promulgada em 16/10/2026, antes do início do novo mandato.",
+   "eixo": "trabalho",
+   "origem": "plano"
   },
   {
    "id": "aplicativos",
@@ -7657,7 +7661,9 @@
     "2419243"
    ],
    "status": "andamento",
-   "motivo": "PLP 152/2025: Pronta para Pauta."
+   "motivo": "PLP 152/2025: Pronta para Pauta.",
+   "eixo": "trabalho",
+   "origem": "plano"
   },
   {
    "id": "negociacao-servidores",
@@ -7667,7 +7673,9 @@
    "tipo": "legislativa",
    "proposicoes": [],
    "status": "nao_iniciada",
-   "motivo": "Nenhum projeto ligado a esta promessa no Congresso ainda."
+   "motivo": "Nenhum projeto ligado a esta promessa no Congresso ainda.",
+   "eixo": "trabalho",
+   "origem": "plano"
   },
   {
    "id": "emendas",
@@ -7677,7 +7685,9 @@
    "tipo": "legislativa",
    "proposicoes": [],
    "status": "nao_iniciada",
-   "motivo": "Nenhum projeto ligado a esta promessa no Congresso ainda."
+   "motivo": "Nenhum projeto ligado a esta promessa no Congresso ainda.",
+   "eixo": "democracia",
+   "origem": "plano"
   },
   {
    "id": "tarifa-zero",
@@ -7687,7 +7697,9 @@
    "tipo": "legislativa",
    "proposicoes": [],
    "status": "nao_iniciada",
-   "motivo": "Nenhum projeto ligado a esta promessa no Congresso ainda."
+   "motivo": "Nenhum projeto ligado a esta promessa no Congresso ainda.",
+   "eixo": "cidades",
+   "origem": "campanha"
   },
   {
    "id": "pe-de-meia",
@@ -7697,7 +7709,9 @@
    "tipo": "legislativa",
    "proposicoes": [],
    "status": "nao_iniciada",
-   "motivo": "Nenhum projeto ligado a esta promessa no Congresso ainda."
+   "motivo": "Nenhum projeto ligado a esta promessa no Congresso ainda.",
+   "eixo": "educacao",
+   "origem": "plano"
   },
   {
    "id": "salario-minimo",
@@ -7708,7 +7722,9 @@
    "proposicoes": [],
    "indicador": "sm_ganho_real",
    "status": "cumprida",
-   "motivo": "Ganho real em 2026: +2.42%."
+   "motivo": "Ganho real em 2026: +2.42%.",
+   "eixo": "trabalho",
+   "origem": "plano"
   },
   {
    "id": "arcabouco",
@@ -7719,7 +7735,9 @@
    "proposicoes": [],
    "indicador": "divida_bruta",
    "status": "acompanhamento",
-   "motivo": "out/2026: 83,28 % do PIB (antes: 82,46 em set/2026)."
+   "motivo": "out/2026: 83,28 % do PIB (antes: 82,46 em set/2026).",
+   "eixo": "economia",
+   "origem": "plano"
   },
   {
    "id": "desmatamento",
@@ -7730,7 +7748,9 @@
    "proposicoes": [],
    "indicador": "prodes",
    "status": "andamento",
-   "motivo": "2026: 3.335 km²/ano (queda frente a 2025). Meta: zero até 2030."
+   "motivo": "2026: 3.335 km²/ano (queda frente a 2025). Meta: zero até 2030.",
+   "eixo": "ambiente",
+   "origem": "plano"
   },
   {
    "id": "fome",
@@ -7741,7 +7761,9 @@
    "proposicoes": [],
    "indicador": "pobreza_extrema",
    "status": "andamento",
-   "motivo": "2024: 3 % da população (antes: 3,8 em 2023)."
+   "motivo": "2024: 3 % da população (antes: 3,8 em 2023).",
+   "eixo": "desigualdades",
+   "origem": "plano"
   },
   {
    "id": "reforma-tributaria",
@@ -7756,7 +7778,9 @@
    "manual": true,
    "data_manual": "2026-12-14",
    "status": "andamento",
-   "motivo": "Transição prevista em lei, de 2026 a 2033."
+   "motivo": "Transição prevista em lei, de 2026 a 2033.",
+   "eixo": "economia",
+   "origem": "plano"
   },
   {
    "id": "novo-pac",
@@ -7766,7 +7790,9 @@
    "tipo": "execucao",
    "proposicoes": [],
    "status": "sem_dado",
-   "motivo": "Sem dado automático ainda."
+   "motivo": "Sem dado automático ainda.",
+   "eixo": "economia",
+   "origem": "plano"
   },
   {
    "id": "ensino-integral",
@@ -7776,7 +7802,9 @@
    "tipo": "execucao",
    "proposicoes": [],
    "status": "sem_dado",
-   "motivo": "Sem dado automático ainda."
+   "motivo": "Sem dado automático ainda.",
+   "eixo": "educacao",
+   "origem": "plano"
   },
   {
    "id": "alfabetizacao",
@@ -7786,7 +7814,9 @@
    "tipo": "execucao",
    "proposicoes": [],
    "status": "sem_dado",
-   "motivo": "Sem dado automático ainda."
+   "motivo": "Sem dado automático ainda.",
+   "eixo": "educacao",
+   "origem": "plano"
   },
   {
    "id": "cancer-30-dias",
@@ -7796,7 +7826,9 @@
    "tipo": "execucao",
    "proposicoes": [],
    "status": "sem_dado",
-   "motivo": "Sem dado automático ainda."
+   "motivo": "Sem dado automático ainda.",
+   "eixo": "saude",
+   "origem": "plano"
   },
   {
    "id": "casas-mulher",
@@ -7806,7 +7838,9 @@
    "tipo": "execucao",
    "proposicoes": [],
    "status": "sem_dado",
-   "motivo": "Sem dado automático ainda."
+   "motivo": "Sem dado automático ainda.",
+   "eixo": "desigualdades",
+   "origem": "plano"
   },
   {
    "id": "mei-110",
@@ -7818,7 +7852,9 @@
    "manual": true,
    "data_manual": "2026-10-25",
    "status": "cumprida",
-   "motivo": "Imprensa noticiou a sanção antes da eleição; confira a lei e ajuste se necessário."
+   "motivo": "Imprensa noticiou a sanção antes da eleição; confira a lei e ajuste se necessário.",
+   "eixo": "economia",
+   "origem": "campanha"
   }
  ],
  "placar": {
@@ -7988,6 +8024,2112 @@
   "Câmara: feed do Executivo",
   "Câmara: votações do Plenário"
  ],
+ "plano": {
+  "fonte": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/arquivos/proposta-pt/@@display-file/file/proposta-pt.pdf",
+  "pagina_tse": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/propostas-de-governo-dos-candidatos-ao-cargo-de-presidente-da-republica-eleicoes-2026/lula-propostas-de-governo",
+  "paginas": 84,
+  "eixos": [
+   {
+    "id": "democracia",
+    "numero": 1,
+    "nome": "Democracia e Estado",
+    "titulo": "Fortalecer a democracia, a participação social e modernizar o Estado",
+    "itens": [
+     {
+      "id": "democracia-1",
+      "texto": "Fazer a reforma política e eleitoral",
+      "pagina": 15,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-2",
+      "texto": "Aprofundar a participação e o controle social, com conferências nacionais",
+      "pagina": 15,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-3",
+      "texto": "Tornar o PPA 2028-2031 e o ciclo orçamentário mais participativos",
+      "pagina": 15,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-4",
+      "texto": "Debater com a sociedade o modelo de emendas parlamentares",
+      "pagina": 15,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-5",
+      "texto": "Regular plataformas digitais e redes sociais contra desinformação e discurso de ódio",
+      "pagina": 16,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-6",
+      "texto": "Manter diálogo com o Judiciário para reduzir a morosidade",
+      "pagina": 16,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-7",
+      "texto": "Valorizar servidores pela Mesa Nacional de Negociação",
+      "pagina": 16,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-8",
+      "texto": "Ampliar serviços públicos digitais e o Gov.br",
+      "pagina": 16,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-9",
+      "texto": "Instituir a Política Nacional de Letramento Digital",
+      "pagina": 17,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-10",
+      "texto": "Criar um Conselho Nacional pela Soberania Digital",
+      "pagina": 17,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-11",
+      "texto": "Centralizar serviços de suporte entre órgãos federais",
+      "pagina": 17,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-12",
+      "texto": "Ampliar o poder de compra do Estado e o Contrata+ Brasil",
+      "pagina": 17,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-13",
+      "texto": "Continuar o Imóvel da Gente e o Fundo Imobiliário da União",
+      "pagina": 17,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-14",
+      "texto": "Fortalecer a cooperação com estados e municípios",
+      "pagina": 18,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-15",
+      "texto": "Aprofundar o Plano de Integridade e o combate à corrupção",
+      "pagina": 18,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-16",
+      "texto": "Transformar o Portal da Transparência em plataforma de dados abertos com IA",
+      "pagina": 18,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "democracia-17",
+      "texto": "Fortalecer a Ouvidoria-Geral da União e as consultas públicas",
+      "pagina": 18,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     }
+    ],
+    "total": 17,
+    "avaliados": 0,
+    "contagem": {
+     "cumprida": 0,
+     "andamento": 0,
+     "nao_iniciada": 0,
+     "parada": 0,
+     "descumprida": 0,
+     "acompanhamento": 0,
+     "sem_dado": 17
+    },
+    "evolucao": null
+   },
+   {
+    "id": "desigualdades",
+    "numero": 2,
+    "nome": "Combate às desigualdades",
+    "titulo": "Combater as desigualdades",
+    "itens": [
+     {
+      "id": "desigualdades-1",
+      "texto": "Manter, aperfeiçoar e ampliar a proteção social e o Bolsa Família",
+      "pagina": 18,
+      "promessa": "fome",
+      "status": "andamento",
+      "motivo": "2024: 3 % da população (antes: 3,8 em 2023).",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-2",
+      "texto": "Regulamentar o Estatuto da Igualdade Racial e manter o combate ao racismo",
+      "pagina": 19,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-3",
+      "texto": "Executar as medidas da V Conferência de Promoção da Igualdade Racial",
+      "pagina": 19,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-4",
+      "texto": "Acelerar a política de educação quilombola e criar campi quilombo nos IFs",
+      "pagina": 20,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-5",
+      "texto": "Acelerar a titulação de territórios quilombolas",
+      "pagina": 20,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-6",
+      "texto": "Demarcar e desintrusar terras indígenas",
+      "pagina": 21,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-7",
+      "texto": "Implantar plenamente a Universidade Indígena",
+      "pagina": 21,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-8",
+      "texto": "Concluir 30 Casas da Mulher Brasileira e 15 centros de referência",
+      "pagina": 21,
+      "promessa": "casas-mulher",
+      "status": "sem_dado",
+      "motivo": "Sem dado automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-9",
+      "texto": "Ampliar Salas Lilás e kits de monitoramento de agressores",
+      "pagina": 21,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-10",
+      "texto": "Ampliar a autonomia econômica das mulheres (Pronaf Mulher, Mulheres Mil)",
+      "pagina": 21,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-11",
+      "texto": "Expandir Centros-Dia, vagas em instituições de longa permanência e atendimento domiciliar a idosos",
+      "pagina": 22,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-12",
+      "texto": "Criar parcerias para contratar pessoas com mais de 60 anos",
+      "pagina": 23,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-13",
+      "texto": "Ampliar o Viver sem Limite e fiscalizar as cotas para pessoas com deficiência",
+      "pagina": 23,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-14",
+      "texto": "Ampliar centros de reabilitação e oficinas ortopédicas",
+      "pagina": 23,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-15",
+      "texto": "Enfrentar a pobreza infantil e regular o uso de telas e jogos digitais por idade",
+      "pagina": 24,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-16",
+      "texto": "Ampliar Pé-de-Meia, assistência estudantil e aprendizagem para jovens",
+      "pagina": 24,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-17",
+      "texto": "Fortalecer a saúde mental da juventude e a cultura nas periferias",
+      "pagina": 25,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-18",
+      "texto": "Fortalecer o SUAS e integrá-lo à agenda climática",
+      "pagina": 25,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-19",
+      "texto": "Expandir a Política Nacional de Cuidados (Cuidotecas, lavanderias, cozinhas e restaurantes populares)",
+      "pagina": 26,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "desigualdades-20",
+      "texto": "Criar programa de capacitação de cuidadores",
+      "pagina": 26,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     }
+    ],
+    "total": 20,
+    "avaliados": 1,
+    "contagem": {
+     "cumprida": 0,
+     "andamento": 1,
+     "nao_iniciada": 0,
+     "parada": 0,
+     "descumprida": 0,
+     "acompanhamento": 0,
+     "sem_dado": 19
+    },
+    "evolucao": 50
+   },
+   {
+    "id": "seguranca",
+    "numero": 3,
+    "nome": "Segurança pública",
+    "titulo": "Proteger a vida com uma segurança pública mais eficiente e integrada",
+    "itens": [
+     {
+      "id": "seguranca-1",
+      "texto": "Aprovar a PEC da Segurança Pública e criar o Ministério da Segurança Pública",
+      "pagina": 27,
+      "promessa": "ministerio-seguranca",
+      "status": "andamento",
+      "motivo": "PEC 18/2025: Virou lei ou emenda. Falta o governo executar.",
+      "proposicoes": [
+       2500080,
+       "2662264"
+      ]
+     },
+     {
+      "id": "seguranca-2",
+      "texto": "Manter a asfixia financeira do crime organizado",
+      "pagina": 27,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "seguranca-3",
+      "texto": "Executar o Programa Brasil Contra o Crime Organizado, com R$ 10 bi",
+      "pagina": 27,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "seguranca-4",
+      "texto": "Priorizar a urbanização de favelas e periferias",
+      "pagina": 28,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "seguranca-5",
+      "texto": "Consolidar o Sistema de Inteligência e ampliar as forças integradas (FICCOs)",
+      "pagina": 28,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "seguranca-6",
+      "texto": "Aprimorar a rastreabilidade de armas e munições",
+      "pagina": 28,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "seguranca-7",
+      "texto": "Cumprir as metas do Plano Pena Justa e criar o Pacto Nacional de Execução Penal",
+      "pagina": 28,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "seguranca-8",
+      "texto": "Ampliar o sistema penitenciário federal e classificar presos perigosos",
+      "pagina": 28,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "seguranca-9",
+      "texto": "Reforçar a segurança na Amazônia Legal com radares, drones e satélites",
+      "pagina": 29,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "seguranca-10",
+      "texto": "Exigir investigação financeira contra a mineração ilegal",
+      "pagina": 29,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "seguranca-11",
+      "texto": "Expandir o Celular Seguro",
+      "pagina": 29,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "seguranca-12",
+      "texto": "Reforçar o combate a crimes financeiros e cibernéticos",
+      "pagina": 29,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "seguranca-13",
+      "texto": "Prevenir a violência com foco na juventude negra e justiça restaurativa",
+      "pagina": 29,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "seguranca-14",
+      "texto": "Consolidar uma política migratória humanista",
+      "pagina": 30,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "seguranca-15",
+      "texto": "Policiamento de proximidade e padronização das câmeras corporais",
+      "pagina": 30,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     }
+    ],
+    "total": 15,
+    "avaliados": 1,
+    "contagem": {
+     "cumprida": 0,
+     "andamento": 1,
+     "nao_iniciada": 0,
+     "parada": 0,
+     "descumprida": 0,
+     "acompanhamento": 0,
+     "sem_dado": 14
+    },
+    "evolucao": 50
+   },
+   {
+    "id": "educacao",
+    "numero": 4,
+    "nome": "Educação",
+    "titulo": "Garantir o direito à educação",
+    "itens": [
+     {
+      "id": "educacao-1",
+      "texto": "Cumprir as metas do PNE 2026-2036",
+      "pagina": 31,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "educacao-2",
+      "texto": "Alfabetizar 80% das crianças na idade certa",
+      "pagina": 31,
+      "promessa": "alfabetizacao",
+      "status": "sem_dado",
+      "motivo": "Sem dado automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "educacao-3",
+      "texto": "Criar estratégia de recomposição das aprendizagens",
+      "pagina": 31,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "educacao-4",
+      "texto": "Enfrentar o analfabetismo adulto",
+      "pagina": 31,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "educacao-5",
+      "texto": "Ampliar creches e escolas infantis no Novo PAC",
+      "pagina": 31,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "educacao-6",
+      "texto": "Priorizar a expansão do ensino em tempo integral",
+      "pagina": 31,
+      "promessa": "ensino-integral",
+      "status": "sem_dado",
+      "motivo": "Sem dado automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "educacao-7",
+      "texto": "Universalizar a internet nas escolas (hoje 75%)",
+      "pagina": 32,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "educacao-8",
+      "texto": "Manter e fortalecer o Pé-de-Meia",
+      "pagina": 32,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "educacao-9",
+      "texto": "Ampliar o MEC Livros e o MEC Idiomas",
+      "pagina": 32,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "educacao-10",
+      "texto": "Manter o piso do magistério e ampliar Pé-de-Meia Licenciatura e Mais Professores",
+      "pagina": 32,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "educacao-11",
+      "texto": "Abrir 111 novas unidades de Institutos Federais",
+      "pagina": 33,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "educacao-12",
+      "texto": "Concluir obras de universidades, o ITA no Ceará e a Universidade do Esporte",
+      "pagina": 33,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "educacao-13",
+      "texto": "Novo ciclo de expansão do ensino superior público",
+      "pagina": 33,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "educacao-14",
+      "texto": "Aperfeiçoar a assistência estudantil",
+      "pagina": 33,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "educacao-15",
+      "texto": "Ampliar a pós-graduação em regiões pouco atendidas",
+      "pagina": 34,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "educacao-16",
+      "texto": "Implantar novos hospitais universitários",
+      "pagina": 34,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     }
+    ],
+    "total": 16,
+    "avaliados": 0,
+    "contagem": {
+     "cumprida": 0,
+     "andamento": 0,
+     "nao_iniciada": 0,
+     "parada": 0,
+     "descumprida": 0,
+     "acompanhamento": 0,
+     "sem_dado": 16
+    },
+    "evolucao": null
+   },
+   {
+    "id": "saude",
+    "numero": 5,
+    "nome": "Saúde",
+    "titulo": "Fortalecer a saúde com equidade, inovação e soberania",
+    "itens": [
+     {
+      "id": "saude-1",
+      "texto": "Expandir as equipes de Saúde da Família e multiprofissionais",
+      "pagina": 34,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "saude-2",
+      "texto": "Ampliar a telessaúde na atenção básica",
+      "pagina": 35,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "saude-3",
+      "texto": "Prontuário único e marcação de consultas pelo celular",
+      "pagina": 35,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "saude-4",
+      "texto": "Usar IA na triagem e regulação",
+      "pagina": 35,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "saude-5",
+      "texto": "Fixar médicos pelo Mais Médicos",
+      "pagina": 35,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "saude-6",
+      "texto": "Universalizar a saúde bucal (Brasil Sorridente)",
+      "pagina": 36,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "saude-7",
+      "texto": "Manter o Farmácia Popular gratuito e incluir exames laboratoriais",
+      "pagina": 36,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "saude-8",
+      "texto": "Ampliar a vacinação nas escolas e incorporar novas vacinas",
+      "pagina": 36,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "saude-9",
+      "texto": "Ampliar o Agora Tem Especialistas com terceiro turno, mutirões e fila digital única",
+      "pagina": 37,
+      "promessa": "cancer-30-dias",
+      "status": "sem_dado",
+      "motivo": "Sem dado automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "saude-10",
+      "texto": "Parcerias com hospitais privados para exames e cirurgias",
+      "pagina": 37,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "saude-11",
+      "texto": "Expandir o transporte sanitário",
+      "pagina": 38,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "saude-12",
+      "texto": "Consolidar a rede pública de tratamento do câncer",
+      "pagina": 38,
+      "promessa": "cancer-30-dias",
+      "status": "sem_dado",
+      "motivo": "Sem dado automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "saude-13",
+      "texto": "Ampliar contraceptivos de longa duração e o Dignidade Menstrual",
+      "pagina": 38,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "saude-14",
+      "texto": "Reduzir a mortalidade materna",
+      "pagina": 39,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "saude-15",
+      "texto": "Ampliar CAPS e saúde mental de crianças e jovens",
+      "pagina": 39,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "saude-16",
+      "texto": "Biodiversidade amazônica em insumos farmacêuticos e sequenciamento genômico",
+      "pagina": 40,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     }
+    ],
+    "total": 16,
+    "avaliados": 0,
+    "contagem": {
+     "cumprida": 0,
+     "andamento": 0,
+     "nao_iniciada": 0,
+     "parada": 0,
+     "descumprida": 0,
+     "acompanhamento": 0,
+     "sem_dado": 16
+    },
+    "evolucao": null
+   },
+   {
+    "id": "cultura",
+    "numero": 6,
+    "nome": "Cultura e esporte",
+    "titulo": "Ampliar o acesso à cultura e ao esporte",
+    "itens": [
+     {
+      "id": "cultura-1",
+      "texto": "Aperfeiçoar as leis Aldir Blanc e Rouanet e desconcentrar recursos",
+      "pagina": 40,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cultura-2",
+      "texto": "Proteger mestres da cultura popular e seus direitos autorais",
+      "pagina": 41,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cultura-3",
+      "texto": "Consolidar os Pontos de Cultura e a infraestrutura cultural nas periferias",
+      "pagina": 41,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cultura-4",
+      "texto": "Ampliar equipamentos culturais, bibliotecas e restauros",
+      "pagina": 41,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cultura-5",
+      "texto": "Aprovar a regulamentação do streaming",
+      "pagina": 42,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cultura-6",
+      "texto": "Política industrial para o audiovisual",
+      "pagina": 42,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cultura-7",
+      "texto": "Lei de direito autoral digital e regras de IA que remunerem criadores",
+      "pagina": 42,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cultura-8",
+      "texto": "Crédito e cursos técnicos para a economia criativa",
+      "pagina": 42,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cultura-9",
+      "texto": "Mais Cultura nas Escolas",
+      "pagina": 43,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cultura-10",
+      "texto": "Realizar a Copa do Mundo de Futebol Feminino em 8 capitais",
+      "pagina": 43,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cultura-11",
+      "texto": "Implantar a Universidade do Esporte e a rede de pesquisa do esporte",
+      "pagina": 43,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cultura-12",
+      "texto": "Ampliar as Arenas Brasil além de 500 unidades",
+      "pagina": 44,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     }
+    ],
+    "total": 12,
+    "avaliados": 0,
+    "contagem": {
+     "cumprida": 0,
+     "andamento": 0,
+     "nao_iniciada": 0,
+     "parada": 0,
+     "descumprida": 0,
+     "acompanhamento": 0,
+     "sem_dado": 12
+    },
+    "evolucao": null
+   },
+   {
+    "id": "cidades",
+    "numero": 7,
+    "nome": "Cidades e moradia",
+    "titulo": "Fortalecer o direito à cidade",
+    "itens": [
+     {
+      "id": "cidades-1",
+      "texto": "Fortalecer a capacidade técnica e financeira dos municípios",
+      "pagina": 44,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cidades-2",
+      "texto": "Manter e ampliar o Minha Casa Minha Vida em todas as faixas",
+      "pagina": 46,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cidades-3",
+      "texto": "Usar terrenos da União para moradia e ampliar o Reforma Casa Brasil",
+      "pagina": 46,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cidades-4",
+      "texto": "Concluir as 144 obras do Periferia Viva",
+      "pagina": 46,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cidades-5",
+      "texto": "Universalizar água tratada e esgoto",
+      "pagina": 47,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cidades-6",
+      "texto": "Transporte de alta capacidade e ônibus elétricos",
+      "pagina": 47,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cidades-7",
+      "texto": "Integrar regiões metropolitanas e cidades médias",
+      "pagina": 47,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cidades-8",
+      "texto": "Contenção de encostas, drenagem e prevenção de desastres",
+      "pagina": 47,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "cidades-9",
+      "texto": "Resíduos sólidos, biogás e biometano",
+      "pagina": 47,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     }
+    ],
+    "total": 9,
+    "avaliados": 0,
+    "contagem": {
+     "cumprida": 0,
+     "andamento": 0,
+     "nao_iniciada": 0,
+     "parada": 0,
+     "descumprida": 0,
+     "acompanhamento": 0,
+     "sem_dado": 9
+    },
+    "evolucao": null
+   },
+   {
+    "id": "economia",
+    "numero": 8,
+    "nome": "Economia e indústria",
+    "titulo": "Economia mais sustentável, produtiva e digital",
+    "itens": [
+     {
+      "id": "economia-1",
+      "texto": "Elevar a taxa de investimento da economia",
+      "pagina": 48,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-2",
+      "texto": "Reduzir os juros de forma sustentada com inflação sob controle",
+      "pagina": 49,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-3",
+      "texto": "Manter o arcabouço fiscal",
+      "pagina": 49,
+      "promessa": "arcabouco",
+      "status": "acompanhamento",
+      "motivo": "out/2026: 83,28 % do PIB (antes: 82,46 em set/2026).",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-4",
+      "texto": "Implementar a reforma tributária do consumo",
+      "pagina": 49,
+      "promessa": "reforma-tributaria",
+      "status": "andamento",
+      "motivo": "Transição prevista em lei, de 2026 a 2033.",
+      "proposicoes": [
+       "2651183",
+       "2651102"
+      ]
+     },
+     {
+      "id": "economia-5",
+      "texto": "Aprofundar o mercado de capitais (debêntures de infraestrutura, FIPs)",
+      "pagina": 49,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-6",
+      "texto": "Monitorar o endividamento das famílias e controlar apostas on-line e crédito",
+      "pagina": 49,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-7",
+      "texto": "Fortalecer a Nova Indústria Brasil com foco em IA e minerais críticos",
+      "pagina": 50,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-8",
+      "texto": "Continuar o Programa Conhecimento Brasil",
+      "pagina": 51,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-9",
+      "texto": "Regulamentar o mercado de carbono (SBCE)",
+      "pagina": 52,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-10",
+      "texto": "Política para minerais críticos e terras raras",
+      "pagina": 53,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-11",
+      "texto": "Abrir mercados e estimular exportações industriais",
+      "pagina": 53,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-12",
+      "texto": "Manter concessões rodoviárias e intensificar as ferroviárias",
+      "pagina": 53,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-13",
+      "texto": "Nova etapa do Novo PAC",
+      "pagina": 54,
+      "promessa": "novo-pac",
+      "status": "sem_dado",
+      "motivo": "Sem dado automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-14",
+      "texto": "Soberania digital: supercomputadores e infraestrutura nacional",
+      "pagina": 55,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-15",
+      "texto": "Exigir eficiência energética e energia renovável de data centers",
+      "pagina": 55,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-16",
+      "texto": "Modelos de IA em português e plataforma nacional de dados",
+      "pagina": 55,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-17",
+      "texto": "Levar fibra óptica aos 11% de municípios sem cobertura e 5G ao campo",
+      "pagina": 56,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-18",
+      "texto": "Regulamentar o Fundo Nacional de Desenvolvimento Regional",
+      "pagina": 56,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "economia-19",
+      "texto": "Simplificar o ambiente de negócios e ampliar fundos garantidores para pequenas empresas",
+      "pagina": 58,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     }
+    ],
+    "total": 19,
+    "avaliados": 1,
+    "contagem": {
+     "cumprida": 0,
+     "andamento": 1,
+     "nao_iniciada": 0,
+     "parada": 0,
+     "descumprida": 0,
+     "acompanhamento": 1,
+     "sem_dado": 17
+    },
+    "evolucao": 50
+   },
+   {
+    "id": "agro",
+    "numero": 9,
+    "nome": "Agricultura e alimentação",
+    "titulo": "Segurança alimentar e produção agrícola",
+    "itens": [
+     {
+      "id": "agro-1",
+      "texto": "Manter 45% da merenda comprada da agricultura familiar",
+      "pagina": 58,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "agro-2",
+      "texto": "Usar o Imposto Seletivo contra produtos nocivos à saúde",
+      "pagina": 59,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "agro-3",
+      "texto": "Expandir o Plano Safra da Agricultura Familiar",
+      "pagina": 59,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "agro-4",
+      "texto": "Ampliar o PAA e a assistência técnica rural",
+      "pagina": 59,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "agro-5",
+      "texto": "Mecanização, Garantia-Safra e seguro rural da agricultura familiar",
+      "pagina": 60,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "agro-6",
+      "texto": "Assentar famílias acampadas e acelerar a regularização fundiária",
+      "pagina": 60,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "agro-7",
+      "texto": "Universalizar a energia elétrica no campo",
+      "pagina": 61,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "agro-8",
+      "texto": "Apoiar a pesca artesanal e a aquicultura familiar",
+      "pagina": 61,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "agro-9",
+      "texto": "Ampliar o Plano Safra, seguro rural e rastreabilidade do rebanho",
+      "pagina": 62,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "agro-10",
+      "texto": "Recuperar pastagens degradadas",
+      "pagina": 62,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "agro-11",
+      "texto": "Fortalecer a Embrapa e ampliar biocombustíveis",
+      "pagina": 62,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "agro-12",
+      "texto": "Acelerar a produção nacional de fertilizantes",
+      "pagina": 63,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     }
+    ],
+    "total": 12,
+    "avaliados": 0,
+    "contagem": {
+     "cumprida": 0,
+     "andamento": 0,
+     "nao_iniciada": 0,
+     "parada": 0,
+     "descumprida": 0,
+     "acompanhamento": 0,
+     "sem_dado": 12
+    },
+    "evolucao": null
+   },
+   {
+    "id": "energia",
+    "numero": 10,
+    "nome": "Energia",
+    "titulo": "Segurança energética e transição",
+    "itens": [
+     {
+      "id": "energia-1",
+      "texto": "Consolidar a Política Nacional de Transição Energética",
+      "pagina": 63,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "energia-2",
+      "texto": "Ampliar renováveis, armazenamento e baterias",
+      "pagina": 64,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "energia-3",
+      "texto": "Reduzir a produção de carvão",
+      "pagina": 64,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "energia-4",
+      "texto": "Leilões de transmissão e Luz para Todos",
+      "pagina": 65,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "energia-5",
+      "texto": "Debater a modicidade tarifária da energia",
+      "pagina": 66,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "energia-6",
+      "texto": "Petrobras de volta à distribuição de combustíveis e expansão do refino",
+      "pagina": 66,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "energia-7",
+      "texto": "Expandir gás natural e biometano",
+      "pagina": 67,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "energia-8",
+      "texto": "Aprimorar o RenovaBio e acelerar SAF e biometano",
+      "pagina": 67,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "energia-9",
+      "texto": "Avançar no ciclo do combustível nuclear",
+      "pagina": 68,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "energia-10",
+      "texto": "Reduzir a volatilidade do preço dos combustíveis",
+      "pagina": 67,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     }
+    ],
+    "total": 10,
+    "avaliados": 0,
+    "contagem": {
+     "cumprida": 0,
+     "andamento": 0,
+     "nao_iniciada": 0,
+     "parada": 0,
+     "descumprida": 0,
+     "acompanhamento": 0,
+     "sem_dado": 10
+    },
+    "evolucao": null
+   },
+   {
+    "id": "ambiente",
+    "numero": 11,
+    "nome": "Meio ambiente e clima",
+    "titulo": "Sustentabilidade ambiental e climática",
+    "itens": [
+     {
+      "id": "ambiente-1",
+      "texto": "Desmatamento líquido zero até 2030",
+      "pagina": 71,
+      "promessa": "desmatamento",
+      "status": "andamento",
+      "motivo": "2026: 3.335 km²/ano (queda frente a 2025). Meta: zero até 2030.",
+      "proposicoes": []
+     },
+     {
+      "id": "ambiente-2",
+      "texto": "Reduzir as emissões em 59% a 67% até 2035 (NDC)",
+      "pagina": 70,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "ambiente-3",
+      "texto": "Implementar os planos de manejo do fogo e de controle do desmatamento",
+      "pagina": 70,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "ambiente-4",
+      "texto": "Garantir a efetividade do Código Florestal e da Lei da Mata Atlântica",
+      "pagina": 70,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "ambiente-5",
+      "texto": "Destinar terras públicas a unidades de conservação e territórios tradicionais",
+      "pagina": 70,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "ambiente-6",
+      "texto": "Manter Fundo Clima, Eco Invest e Fundo Florestas Tropicais para Sempre",
+      "pagina": 71,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "ambiente-7",
+      "texto": "Ampliar o ProPatinhas e realizar a Conferência de Direitos dos Animais em 2028",
+      "pagina": 72,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "ambiente-8",
+      "texto": "Financiamento climático permanente para o Semiárido",
+      "pagina": 72,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "ambiente-9",
+      "texto": "Monitoramento por satélite e IA contra crimes ambientais",
+      "pagina": 72,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "ambiente-10",
+      "texto": "Segurança hídrica e proteção contra cheias",
+      "pagina": 72,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "ambiente-11",
+      "texto": "Planos de adaptação ao calor extremo",
+      "pagina": 73,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     }
+    ],
+    "total": 11,
+    "avaliados": 1,
+    "contagem": {
+     "cumprida": 0,
+     "andamento": 1,
+     "nao_iniciada": 0,
+     "parada": 0,
+     "descumprida": 0,
+     "acompanhamento": 0,
+     "sem_dado": 10
+    },
+    "evolucao": 50
+   },
+   {
+    "id": "trabalho",
+    "numero": 12,
+    "nome": "Trabalho e previdência",
+    "titulo": "Valorizar o trabalho",
+    "itens": [
+     {
+      "id": "trabalho-1",
+      "texto": "Acabar com a escala 6x1 e reduzir a jornada para 40 horas sem cortar salário",
+      "pagina": 75,
+      "promessa": "fim-6x1",
+      "status": "cumprida",
+      "motivo": "Emenda Constitucional 141/2026 promulgada em 16/10/2026, antes do início do novo mandato.",
+      "proposicoes": [
+       2233802
+      ]
+     },
+     {
+      "id": "trabalho-2",
+      "texto": "Continuar a valorização do salário mínimo",
+      "pagina": 74,
+      "promessa": "salario-minimo",
+      "status": "cumprida",
+      "motivo": "Ganho real em 2026: +2.42%.",
+      "proposicoes": []
+     },
+     {
+      "id": "trabalho-3",
+      "texto": "Reconstruir o Sistema Público de Emprego com IA no SINE",
+      "pagina": 75,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "trabalho-4",
+      "texto": "Combater a pejotização fraudulenta e fortalecer a fiscalização",
+      "pagina": 75,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "trabalho-5",
+      "texto": "Proteger trabalhadores de aplicativos",
+      "pagina": 76,
+      "promessa": "aplicativos",
+      "status": "andamento",
+      "motivo": "PLP 152/2025: Pronta para Pauta.",
+      "proposicoes": [
+       "2537739",
+       "2419243"
+      ]
+     },
+     {
+      "id": "trabalho-6",
+      "texto": "Combater o trabalho escravo e o trabalho infantil",
+      "pagina": 76,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "trabalho-7",
+      "texto": "Planos obrigatórios de igualdade salarial entre homens e mulheres",
+      "pagina": 77,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "trabalho-8",
+      "texto": "Crédito e compras públicas para economia solidária, autônomos e MEIs",
+      "pagina": 77,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "trabalho-9",
+      "texto": "Regulamentar a negociação coletiva no setor público",
+      "pagina": 77,
+      "promessa": "negociacao-servidores",
+      "status": "nao_iniciada",
+      "motivo": "Nenhum projeto ligado a esta promessa no Congresso ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "trabalho-10",
+      "texto": "Modernizar o INSS, reduzir filas e diversificar o custeio da Previdência",
+      "pagina": 78,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     }
+    ],
+    "total": 10,
+    "avaliados": 4,
+    "contagem": {
+     "cumprida": 2,
+     "andamento": 1,
+     "nao_iniciada": 1,
+     "parada": 0,
+     "descumprida": 0,
+     "acompanhamento": 0,
+     "sem_dado": 6
+    },
+    "evolucao": 62
+   },
+   {
+    "id": "soberania",
+    "numero": 13,
+    "nome": "Soberania e política externa",
+    "titulo": "Soberania nacional e protagonismo internacional",
+    "itens": [
+     {
+      "id": "soberania-1",
+      "texto": "Fortalecer a indústria de defesa",
+      "pagina": 78,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "soberania-2",
+      "texto": "Reforçar a defesa cibernética",
+      "pagina": 79,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "soberania-3",
+      "texto": "Estruturar uma inteligência de Estado civil",
+      "pagina": 79,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "soberania-4",
+      "texto": "Proteger fronteiras, Amazônia e Amazônia Azul",
+      "pagina": 80,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "soberania-5",
+      "texto": "Aprofundar o Mercosul e a integração sul-americana",
+      "pagina": 81,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "soberania-6",
+      "texto": "Abrir novos acordos comerciais",
+      "pagina": 81,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "soberania-7",
+      "texto": "Defender a reforma da ONU, OMC, FMI e Banco Mundial",
+      "pagina": 82,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "soberania-8",
+      "texto": "Aprofundar relações com África, BRICS e Sul Global",
+      "pagina": 83,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "soberania-9",
+      "texto": "Propor governança internacional para IA",
+      "pagina": 83,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     },
+     {
+      "id": "soberania-10",
+      "texto": "Fortalecer a assistência consular e a diáspora",
+      "pagina": 84,
+      "promessa": null,
+      "status": "sem_dado",
+      "motivo": "Sem acompanhamento automático ainda.",
+      "proposicoes": []
+     }
+    ],
+    "total": 10,
+    "avaliados": 0,
+    "contagem": {
+     "cumprida": 0,
+     "andamento": 0,
+     "nao_iniciada": 0,
+     "parada": 0,
+     "descumprida": 0,
+     "acompanhamento": 0,
+     "sem_dado": 10
+    },
+    "evolucao": null
+   }
+  ],
+  "total": 177,
+  "avaliados": 8,
+  "evolucao": 56
+ },
+ "impostos": {
+  "_leia": "Impostos criados, aumentados, reduzidos ou substituídos pelo governo federal. tipo: criado | aumentado | reduzido | substituido | proposto. Acrescente cada medida nova com data (AAAA-MM), o que mudou, instrumento, situação, quem paga e fonte. Projetos do Executivo sobre tributos em tramitação na Câmara aparecem sozinhos na aba.",
+  "fonte_geral": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/",
+  "medidas": [
+   {
+    "data": "2023-01",
+    "tipo": "aumentado",
+    "titulo": "PIS/Cofins sobre receitas financeiras de grandes empresas",
+    "o_que": "Revogação do corte de alíquotas feito no fim de 2022.",
+    "instrumento": "Decreto",
+    "situacao": "em vigor",
+    "quem_paga": "Empresas",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2023-03",
+    "tipo": "aumentado",
+    "titulo": "PIS/Cofins sobre gasolina e etanol",
+    "o_que": "Volta da cobrança federal que estava zerada.",
+    "instrumento": "Medida provisória",
+    "situacao": "em vigor",
+    "quem_paga": "Consumidores de combustível",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2023-03",
+    "tipo": "criado",
+    "titulo": "Imposto temporário sobre exportação de petróleo cru",
+    "o_que": "Cobrança provisória sobre o petróleo exportado.",
+    "instrumento": "Medida provisória",
+    "situacao": "encerrado",
+    "quem_paga": "Petroleiras",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2023-09",
+    "tipo": "aumentado",
+    "titulo": "PIS/Cofins sobre diesel e biodiesel",
+    "o_que": "Fim da desoneração dos combustíveis.",
+    "instrumento": "Medida provisória",
+    "situacao": "em vigor",
+    "quem_paga": "Consumidores de combustível",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2023-11",
+    "tipo": "aumentado",
+    "titulo": "Imposto de Importação de carros elétricos e híbridos",
+    "o_que": "Fim da isenção, com alíquota subindo aos poucos até 35% em 2026.",
+    "instrumento": "Resolução Gecex",
+    "situacao": "em vigor",
+    "quem_paga": "Compradores de carros importados",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2023-12",
+    "tipo": "criado",
+    "titulo": "Tributação de fundos exclusivos e offshores",
+    "o_que": "Come-cotas para fundos exclusivos e IR anual sobre rendimentos no exterior.",
+    "instrumento": "Lei 14.754/2023",
+    "situacao": "em vigor",
+    "quem_paga": "Investidores de alta renda",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2023-12",
+    "tipo": "criado",
+    "titulo": "Tributação das apostas on-line (bets)",
+    "o_que": "Cobrança de 12% sobre a receita das casas de apostas, com alta posterior até 18%.",
+    "instrumento": "Lei 14.790/2023",
+    "situacao": "em vigor",
+    "quem_paga": "Casas de apostas",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2023-12",
+    "tipo": "aumentado",
+    "titulo": "IRPJ e CSLL sobre benefícios fiscais de ICMS (subvenções)",
+    "o_que": "Benefícios estaduais passam a entrar na base do imposto federal.",
+    "instrumento": "Lei",
+    "situacao": "em vigor",
+    "quem_paga": "Empresas",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2024-06",
+    "tipo": "criado",
+    "titulo": "Imposto de Importação sobre compras de até US$ 50 (taxa das blusinhas)",
+    "o_que": "Alíquota de 20% em compras internacionais pequenas, antes isentas no Remessa Conforme.",
+    "instrumento": "Lei 14.902/2024",
+    "situacao": "em vigor",
+    "quem_paga": "Consumidores de sites estrangeiros",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2024-09",
+    "tipo": "aumentado",
+    "titulo": "Reoneração da folha de pagamento",
+    "o_que": "Volta gradual da contribuição sobre a folha para 17 setores e municípios, até 2028.",
+    "instrumento": "Lei 14.973/2024",
+    "situacao": "em vigor",
+    "quem_paga": "Empresas e prefeituras",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2024-12",
+    "tipo": "criado",
+    "titulo": "Imposto mínimo global de 15% sobre multinacionais",
+    "o_que": "Adicional de CSLL para grupos com receita global alta que pagam menos de 15%.",
+    "instrumento": "Lei",
+    "situacao": "em vigor",
+    "quem_paga": "Multinacionais",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2024",
+    "tipo": "aumentado",
+    "titulo": "Imposto de Importação de painéis solares, aço e ferro",
+    "o_que": "Retomada e alta de alíquotas de importação.",
+    "instrumento": "Resolução Gecex",
+    "situacao": "em vigor",
+    "quem_paga": "Indústria e consumidores",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2025-05",
+    "tipo": "aumentado",
+    "titulo": "IOF sobre câmbio, cartão no exterior, crédito a empresas, VGBL e cooperativas",
+    "o_que": "Alta de alíquotas do IOF por decreto.",
+    "instrumento": "Decreto",
+    "situacao": "em vigor",
+    "quem_paga": "Empresas e pessoas físicas",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2025-06",
+    "tipo": "proposto",
+    "titulo": "MP 1.303/2025 (tributação de investimentos)",
+    "o_que": "Previa IR sobre LCI, LCA, criptoativos e outros. Caducou em 08/10/2025; parte voltou em outros projetos.",
+    "instrumento": "Medida provisória",
+    "situacao": "caducou",
+    "quem_paga": "Investidores",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2025",
+    "tipo": "aumentado",
+    "titulo": "CSLL de fintechs e instituições de pagamento",
+    "o_que": "Alíquota maior para o setor; retomada depois que a MP 1.303 caducou.",
+    "instrumento": "Lei",
+    "situacao": "em vigor",
+    "quem_paga": "Fintechs",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2025",
+    "tipo": "aumentado",
+    "titulo": "IR retido sobre Juros sobre Capital Próprio (JCP)",
+    "o_que": "Retenção na fonte maior; retomada depois que a MP 1.303 caducou.",
+    "instrumento": "Lei",
+    "situacao": "em vigor",
+    "quem_paga": "Acionistas",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2025",
+    "tipo": "criado",
+    "titulo": "IR sobre fundos imobiliários e Fiagro",
+    "o_que": "Fim da isenção para parte dos cotistas; retomado depois da MP 1.303.",
+    "instrumento": "Lei",
+    "situacao": "em vigor",
+    "quem_paga": "Investidores",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2025-11",
+    "tipo": "criado",
+    "titulo": "Imposto mínimo sobre altas rendas e IR sobre dividendos",
+    "o_que": "Alíquota mínima para quem ganha muito e retenção sobre lucros e dividendos acima de um limite mensal.",
+    "instrumento": "Lei",
+    "situacao": "em vigor desde 2026",
+    "quem_paga": "Pessoas de alta renda",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2025-11",
+    "tipo": "reduzido",
+    "titulo": "Isenção de IR para quem ganha até R$ 5 mil",
+    "o_que": "Isenção total até R$ 5 mil por mês e redução parcial até cerca de R$ 7 mil, a partir de 2026.",
+    "instrumento": "Lei",
+    "situacao": "em vigor desde 2026",
+    "quem_paga": "Assalariados",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   },
+   {
+    "data": "2025-01",
+    "tipo": "reduzido",
+    "titulo": "Cesta básica nacional com alíquota zero",
+    "o_que": "Itens da cesta básica ficam sem IBS e CBS na reforma tributária.",
+    "instrumento": "Lei Complementar 214/2025",
+    "situacao": "a partir de 2027",
+    "quem_paga": "Consumidores",
+    "fonte": "https://www.contabeis.com.br/noticias/71840/todos-os-impostos-e-taxas-que-aumentaram-desde-2023/"
+   },
+   {
+    "data": "2027-01",
+    "tipo": "substituido",
+    "titulo": "CBS substitui PIS e Cofins",
+    "o_que": "Novo tributo federal sobre consumo; alíquota de 10,5% fixada pelo Senado para 2027.",
+    "instrumento": "Lei Complementar 214/2025 e resolução do Senado",
+    "situacao": "a partir de 2027",
+    "quem_paga": "Consumidores e empresas",
+    "fonte": "https://www.contabeis.com.br/noticias/71840/todos-os-impostos-e-taxas-que-aumentaram-desde-2023/"
+   },
+   {
+    "data": "2027-01",
+    "tipo": "criado",
+    "titulo": "Imposto Seletivo",
+    "o_que": "Imposto extra sobre produtos nocivos à saúde ou ao meio ambiente, como cigarro, bebidas e mineração.",
+    "instrumento": "Lei Complementar 214/2025",
+    "situacao": "a partir de 2027",
+    "quem_paga": "Consumidores desses produtos",
+    "fonte": "https://www.gazetadopovo.com.br/economia/impostos-governo-lula-carga-tributaria-aumento-cada-27-dias/"
+   }
+  ],
+  "projetos": [
+   "2662263",
+   "2651102",
+   "2651183",
+   "2650051"
+  ]
+ },
  "aprovacao": {
   "_leia": "Pesquisa de aprovação do governo. A série principal usa um único instituto (Genial/Quaest) para não misturar metodologias. Acrescente cada rodada nova em 'pontos' como [\"AAAA-MM-01\", aprova, desaprova]. Em 'outras' ficam as últimas rodadas de outros institutos, só para comparação.",
   "instituto": "Genial/Quaest",
