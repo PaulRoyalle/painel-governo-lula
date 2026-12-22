@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T10:25+00:00",
+ "gerado_em": "2026-12-22T19:28+00:00",
  "inicio_mandato": "2027-01-05",
  "inicio_feed": "2026-11-01",
  "indicadores": {
@@ -205,7 +205,8 @@
     ]
    ],
    "atualizado": "2026-12-22",
-   "variacao": 0.0
+   "variacao": 0.0,
+   "aviso": "fonte indisponível na última coleta"
   },
   "ipca12": {
    "nome": "Inflação IPCA em 12 meses",
@@ -597,7 +598,8 @@
     ]
    ],
    "atualizado": "2026-12-22",
-   "variacao": 0.19
+   "variacao": 0.19,
+   "aviso": "fonte indisponível na última coleta"
   },
   "desemprego": {
    "nome": "Taxa de desemprego (PNAD Contínua)",
@@ -985,7 +987,8 @@
     ]
    ],
    "atualizado": "2026-12-22",
-   "variacao": -0.1
+   "variacao": -0.1,
+   "aviso": "fonte indisponível na última coleta"
   },
   "divida_bruta": {
    "nome": "Dívida bruta do governo geral",
@@ -1373,7 +1376,8 @@
     ]
    ],
    "atualizado": "2026-12-22",
-   "variacao": 0.82
+   "variacao": 0.82,
+   "aviso": "fonte indisponível na última coleta"
   },
   "dolar": {
    "nome": "Dólar (PTAX compra)",
@@ -1577,7 +1581,8 @@
     ]
    ],
    "atualizado": "2026-12-22",
-   "variacao": 0.126
+   "variacao": 0.126,
+   "aviso": "fonte indisponível na última coleta"
   },
   "endividamento": {
    "nome": "Endividamento das famílias",
@@ -1961,7 +1966,8 @@
     ]
    ],
    "atualizado": "2026-12-22",
-   "variacao": -0.05
+   "variacao": -0.05,
+   "aviso": "fonte indisponível na última coleta"
   },
   "endividamento_sem_casa": {
    "nome": "Endividamento das famílias sem financiamento imobiliário",
@@ -2345,7 +2351,8 @@
     ]
    ],
    "atualizado": "2026-12-22",
-   "variacao": -0.09
+   "variacao": -0.09,
+   "aviso": "fonte indisponível na última coleta"
   },
   "comprometimento": {
    "nome": "Renda comprometida com dívidas",
@@ -2729,7 +2736,8 @@
     ]
    ],
    "atualizado": "2026-12-22",
-   "variacao": 0.09
+   "variacao": 0.09,
+   "aviso": "fonte indisponível na última coleta"
   },
   "inadimplencia_pf": {
    "nome": "Inadimplência das pessoas físicas (atraso > 90 dias)",
@@ -3117,7 +3125,8 @@
     ]
    ],
    "atualizado": "2026-12-22",
-   "variacao": 0.1
+   "variacao": 0.1,
+   "aviso": "fonte indisponível na última coleta"
   },
   "pib_4tri": {
    "nome": "PIB: crescimento em 4 trimestres",
@@ -5382,8 +5391,8 @@
    "ementa": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, para ampliar a participação das entidades esportivas no produto da arrecadação da loteria de prognósticos numéricos e destinar parcela dessa arrecadação à\nAgência Brasileira de Promoção Internacional do Turismo.",
    "apresentacao": "2026-12-10",
    "situacao_camara": null,
-   "ultima_tramitacao": "Apresentação de Proposição",
-   "despacho": "Apresentação do DOC n. 2208/2026 (Ofício do Congresso Nacional), pelo CN        , que \"De ordem, comunico, nos termos do §7° do art. 2° da Resolução do Congresso Nacional n° 1, de 2002, que está constituída a Comissão Mista incumbida de emitir parecer sobre a Medida Provisória nº 1.407 de 2026. O ca",
+   "ultima_tramitacao": "Notificações",
+   "despacho": "Retificação publicada nartificada do DOU de 22/12/2026, Seção 1, página 1",
    "data_status": "2026-12-17",
    "estagio": 1,
    "situacao": "Em tramitação no Senado",
@@ -5392,7 +5401,7 @@
     "situacao": "AGUARDANDO INSTALAÇÃO DA COMISSÃO",
     "data": "2026-12-17",
     "tramitando": "Sim",
-    "info": "DOCUMENTO"
+    "info": "EVENTO_LEGISLATIVO"
    },
    "votacoes": [],
    "promessas": [],
@@ -5431,12 +5440,12 @@
    "ano": 2026,
    "ementa": "Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administrativas para prevenir e impedir a sua infiltração na administração pública e interromper os fluxos econômicos e patrimoniais relacionados à sua atuação, e altera a Lei nº 14.133, de 1º de abril de 2021.",
    "apresentacao": "2026-12-04",
-   "situacao_camara": "Aguardando Chancela e Publicação do Despacho",
+   "situacao_camara": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
    "ultima_tramitacao": "Apresentação de Proposição",
    "despacho": "Apresentação da MSC n. 920/2026 (Mensagem), pelo Poder Executivo, que \"Submete à deliberação do Congresso Nacional o texto do projeto de lei que 'Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultravi",
    "data_status": "2026-12-04",
    "estagio": 1,
-   "situacao": "Aguardando Chancela e Publicação do Despacho",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
    "link": "https://www.camara.leg.br/propostas-legislativas/2662268",
    "votacoes": [],
    "promessas": [],
@@ -8179,14 +8188,23 @@
  "fora_plano": [],
  "log": [
   "SGS 432 Taxa Selic (meta)",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2023 -> HTTP Error 503: Service Unavailable",
   "SGS 13522 Inflação IPCA em 12 meses",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=01/01/2019 -> HTTP Error 503: Service Unavailable",
   "SGS 24369 Taxa de desemprego (PNAD Contínua)",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=01/01/2019 -> HTTP Error 503: Service Unavailable",
   "SGS 13762 Dívida bruta do governo geral",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2019 -> HTTP Error 503: Service Unavailable",
   "SGS 1 Dólar (PTAX compra)",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2023 -> HTTP Error 503: Service Unavailable",
   "SGS 29037 Endividamento das famílias",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.29037/dados?formato=json&dataInicial=01/01/2019 -> HTTP Error 503: Service Unavailable",
   "SGS 29038 Endividamento das famílias sem financiamento imobiliário",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.29038/dados?formato=json&dataInicial=01/01/2019 -> HTTP Error 503: Service Unavailable",
   "SGS 29034 Renda comprometida com dívidas",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.29034/dados?formato=json&dataInicial=01/01/2019 -> HTTP Error 503: Service Unavailable",
   "SGS 21112 Inadimplência das pessoas físicas (atraso > 90 dias)",
+  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.21112/dados?formato=json&dataInicial=01/01/2019 -> HTTP Error 503: Service Unavailable",
   "IBGE PIB",
   "Banco Mundial SI.POV.DDAY",
   "Banco Mundial SI.POV.GINI",

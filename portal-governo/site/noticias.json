@@ -153,6 +153,15 @@
   "detectado": "2026-12-20"
  },
  {
+  "chave": "sit-2662268-Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+  "data": "2026-12-04",
+  "tipo": "tramitacao",
+  "titulo": "PL 6120/2026: Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+  "texto": "Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administrativas para prevenir e impedir a sua infiltração na administração pública e interromper os fluxos econômicos e patrimoniais relacionados à sua atuação, e altera a Lei nº 14.133, de 1º de abril de 2021.",
+  "link": "https://www.camara.leg.br/propostas-legislativas/2662268",
+  "detectado": "2026-12-22"
+ },
+ {
   "chave": "impproj-2662263",
   "data": "2026-12-04",
   "tipo": "imposto",
