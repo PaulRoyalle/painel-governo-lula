@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T19:28+00:00",
+ "gerado_em": "2026-12-23T01:31+00:00",
  "inicio_mandato": "2027-01-05",
  "inicio_feed": "2026-11-01",
  "indicadores": {
@@ -200,13 +200,12 @@
      13.75
     ],
     [
-     "2026-12-22",
+     "2026-12-23",
      13.75
     ]
    ],
-   "atualizado": "2026-12-22",
-   "variacao": 0.0,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-23",
+   "variacao": 0.0
   },
   "ipca12": {
    "nome": "Inflação IPCA em 12 meses",
@@ -597,9 +596,8 @@
      4.82
     ]
    ],
-   "atualizado": "2026-12-22",
-   "variacao": 0.19,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-23",
+   "variacao": 0.19
   },
   "desemprego": {
    "nome": "Taxa de desemprego (PNAD Contínua)",
@@ -986,9 +984,8 @@
      5.1
     ]
    ],
-   "atualizado": "2026-12-22",
-   "variacao": -0.1,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-23",
+   "variacao": -0.1
   },
   "divida_bruta": {
    "nome": "Dívida bruta do governo geral",
@@ -1375,9 +1372,8 @@
      83.28
     ]
    ],
-   "atualizado": "2026-12-22",
-   "variacao": 0.82,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-23",
+   "variacao": 0.82
   },
   "dolar": {
    "nome": "Dólar (PTAX compra)",
@@ -1576,13 +1572,12 @@
      5.5501
     ],
     [
-     "2026-12-21",
-     5.6759
+     "2026-12-22",
+     5.6635
     ]
    ],
-   "atualizado": "2026-12-22",
-   "variacao": 0.126,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-23",
+   "variacao": 0.113
   },
   "endividamento": {
    "nome": "Endividamento das famílias",
@@ -1965,9 +1960,8 @@
      50.02
     ]
    ],
-   "atualizado": "2026-12-22",
-   "variacao": -0.05,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-23",
+   "variacao": -0.05
   },
   "endividamento_sem_casa": {
    "nome": "Endividamento das famílias sem financiamento imobiliário",
@@ -2350,9 +2344,8 @@
      30.84
     ]
    ],
-   "atualizado": "2026-12-22",
-   "variacao": -0.09,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-23",
+   "variacao": -0.09
   },
   "comprometimento": {
    "nome": "Renda comprometida com dívidas",
@@ -2735,9 +2728,8 @@
      29.02
     ]
    ],
-   "atualizado": "2026-12-22",
-   "variacao": 0.09,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-23",
+   "variacao": 0.09
   },
   "inadimplencia_pf": {
    "nome": "Inadimplência das pessoas físicas (atraso > 90 dias)",
@@ -3124,9 +3116,8 @@
      8.2
     ]
    ],
-   "atualizado": "2026-12-22",
-   "variacao": 0.1,
-   "aviso": "fonte indisponível na última coleta"
+   "atualizado": "2026-12-23",
+   "variacao": 0.1
   },
   "pib_4tri": {
    "nome": "PIB: crescimento em 4 trimestres",
@@ -3234,7 +3225,7 @@
      2.0
     ]
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-23",
    "variacao": -0.3
   },
   "pib_tri": {
@@ -3343,7 +3334,7 @@
      -0.4
     ]
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-23",
    "variacao": -0.7
   },
   "pobreza_extrema": {
@@ -3455,7 +3446,7 @@
      3
     ]
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-23",
    "variacao": -0.8
   },
   "gini": {
@@ -3567,7 +3558,7 @@
      50.3
     ]
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-23",
    "variacao": -1.2
   },
   "subalimentacao": {
@@ -3675,7 +3666,7 @@
      2.5
     ]
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-23",
    "variacao": -0.2
   },
   "pib_per_capita": {
@@ -3787,7 +3778,7 @@
      9747.996
     ]
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-23",
    "variacao": 181.251
   },
   "pobreza_aprendizagem": {
@@ -3811,7 +3802,7 @@
      46.898
     ]
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-23",
    "variacao": -1.349
   },
   "capital_humano": {
@@ -3839,7 +3830,7 @@
      0.551
     ]
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-23",
    "variacao": 0.005
   },
   "alfabetizacao_adultos": {
@@ -3943,7 +3934,7 @@
      95.09
     ]
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-23",
    "variacao": 0.35
   },
   "idh": {
@@ -4213,7 +4204,7 @@
     ]
    ],
    "fonte": "Cálculo do portal: reajuste do mínimo ÷ IPCA de dezembro do ano anterior",
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-23",
    "variacao": -0.13
   }
  },
@@ -8188,23 +8179,14 @@
  "fora_plano": [],
  "log": [
   "SGS 432 Taxa Selic (meta)",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/01/2023 -> HTTP Error 503: Service Unavailable",
   "SGS 13522 Inflação IPCA em 12 meses",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=01/01/2019 -> HTTP Error 503: Service Unavailable",
   "SGS 24369 Taxa de desemprego (PNAD Contínua)",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados?formato=json&dataInicial=01/01/2019 -> HTTP Error 503: Service Unavailable",
   "SGS 13762 Dívida bruta do governo geral",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados?formato=json&dataInicial=01/01/2019 -> HTTP Error 503: Service Unavailable",
   "SGS 1 Dólar (PTAX compra)",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2023 -> HTTP Error 503: Service Unavailable",
   "SGS 29037 Endividamento das famílias",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.29037/dados?formato=json&dataInicial=01/01/2019 -> HTTP Error 503: Service Unavailable",
   "SGS 29038 Endividamento das famílias sem financiamento imobiliário",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.29038/dados?formato=json&dataInicial=01/01/2019 -> HTTP Error 503: Service Unavailable",
   "SGS 29034 Renda comprometida com dívidas",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.29034/dados?formato=json&dataInicial=01/01/2019 -> HTTP Error 503: Service Unavailable",
   "SGS 21112 Inadimplência das pessoas físicas (atraso > 90 dias)",
-  "  falhou: https://api.bcb.gov.br/dados/serie/bcdata.sgs.21112/dados?formato=json&dataInicial=01/01/2019 -> HTTP Error 503: Service Unavailable",
   "IBGE PIB",
   "Banco Mundial SI.POV.DDAY",
   "Banco Mundial SI.POV.GINI",
@@ -10551,6 +10533,14 @@
   ],
   [
    "2026-12-22",
+   6.3,
+   4.6,
+   8.1,
+   6.5,
+   6.0
+  ],
+  [
+   "2026-12-23",
    6.3,
    4.6,
    8.1,
