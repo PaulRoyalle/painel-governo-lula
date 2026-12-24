@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T10:35+00:00",
+ "gerado_em": "2026-12-24T18:53+00:00",
  "inicio_mandato": "2027-01-05",
  "inicio_feed": "2026-11-01",
  "indicadores": {
@@ -1572,12 +1572,12 @@
      5.5501
     ],
     [
-     "2026-12-23",
-     5.6568
+     "2026-12-24",
+     5.6779
     ]
    ],
    "atualizado": "2026-12-24",
-   "variacao": 0.107
+   "variacao": 0.128
   },
   "endividamento": {
    "nome": "Endividamento das famílias",
