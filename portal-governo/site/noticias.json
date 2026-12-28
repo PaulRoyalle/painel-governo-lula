@@ -18,6 +18,42 @@
   "detectado": "2026-12-21"
  },
  {
+  "chave": "ind-endividamento-2026-10-01",
+  "data": "2026-12-28",
+  "tipo": "indicador",
+  "titulo": "Endividamento das famílias: 50,14 % da renda anual (out/2026)",
+  "texto": "Antes: 50,02 (set/2026).",
+  "link": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=29037",
+  "detectado": "2026-12-28"
+ },
+ {
+  "chave": "ind-endividamento_sem_casa-2026-10-01",
+  "data": "2026-12-28",
+  "tipo": "indicador",
+  "titulo": "Endividamento das famílias sem financiamento imobiliário: 30,83 % da renda anual (out/2026)",
+  "texto": "Antes: 30,84 (set/2026).",
+  "link": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=29038",
+  "detectado": "2026-12-28"
+ },
+ {
+  "chave": "ind-comprometimento-2026-10-01",
+  "data": "2026-12-28",
+  "tipo": "indicador",
+  "titulo": "Renda comprometida com dívidas: 28,92 % da renda (out/2026)",
+  "texto": "Antes: 29,02 (set/2026).",
+  "link": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=29034",
+  "detectado": "2026-12-28"
+ },
+ {
+  "chave": "ind-inadimplencia_pf-2026-11-01",
+  "data": "2026-12-28",
+  "tipo": "indicador",
+  "titulo": "Inadimplência das pessoas físicas (atraso > 90 dias): 8,36 % da carteira (nov/2026)",
+  "texto": "Antes: 8,2 (out/2026).",
+  "link": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=21112",
+  "detectado": "2026-12-28"
+ },
+ {
   "chave": "prom-aplicativos-andamento-2026-12-20",
   "data": "2026-12-20",
   "tipo": "promessa",

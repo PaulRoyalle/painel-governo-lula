@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T01:18+00:00",
+ "gerado_em": "2026-12-28T11:46+00:00",
  "inicio_mandato": "2027-01-05",
  "inicio_feed": "2026-11-01",
  "indicadores": {
@@ -1953,15 +1953,19 @@
     ],
     [
      "2026-08-01",
-     50.07
+     50.08
     ],
     [
      "2026-09-01",
-     50.02
+     50.01
+    ],
+    [
+     "2026-10-01",
+     50.14
     ]
    ],
    "atualizado": "2026-12-28",
-   "variacao": -0.05
+   "variacao": 0.13
   },
   "endividamento_sem_casa": {
    "nome": "Endividamento das famílias sem financiamento imobiliário",
@@ -2337,15 +2341,19 @@
     ],
     [
      "2026-08-01",
-     30.93
+     30.94
     ],
     [
      "2026-09-01",
      30.84
+    ],
+    [
+     "2026-10-01",
+     30.83
     ]
    ],
    "atualizado": "2026-12-28",
-   "variacao": -0.09
+   "variacao": -0.01
   },
   "comprometimento": {
    "nome": "Renda comprometida com dívidas",
@@ -2725,11 +2733,15 @@
     ],
     [
      "2026-09-01",
-     29.02
+     28.99
+    ],
+    [
+     "2026-10-01",
+     28.92
     ]
    ],
    "atualizado": "2026-12-28",
-   "variacao": 0.09
+   "variacao": -0.07
   },
   "inadimplencia_pf": {
    "nome": "Inadimplência das pessoas físicas (atraso > 90 dias)",
@@ -3105,19 +3117,23 @@
     ],
     [
      "2026-08-01",
-     8.03
+     8.04
     ],
     [
      "2026-09-01",
-     8.1
+     8.11
     ],
     [
      "2026-10-01",
-     8.2
+     8.21
+    ],
+    [
+     "2026-11-01",
+     8.36
     ]
    ],
    "atualizado": "2026-12-28",
-   "variacao": 0.1
+   "variacao": 0.15
   },
   "pib_4tri": {
    "nome": "PIB: crescimento em 4 trimestres",
@@ -10470,7 +10486,7 @@
     "id": "bolso",
     "nome": "Bolso das famílias",
     "pergunta": "A vida das pessoas melhorou?",
-    "nota": 6.5,
+    "nota": 6.6,
     "situacao": "regular",
     "itens": [
      {
@@ -10482,8 +10498,8 @@
      },
      {
       "nome": "Renda comprometida com dívidas",
-      "nota": 1.0,
-      "valor": "29,02 % da renda (set/2026)",
+      "nota": 1.1,
+      "valor": "28,92 % da renda (out/2026)",
       "explica": "Vale 10 com 20 e 0 com 30.",
       "situacao": "ruim"
      },
@@ -10584,7 +10600,7 @@
    6.3,
    4.6,
    8.1,
-   6.5,
+   6.6,
    6.0
   ]
  ]
