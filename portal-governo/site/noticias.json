@@ -54,6 +54,15 @@
   "detectado": "2026-12-28"
  },
  {
+  "chave": "nova-2668573",
+  "data": "2026-12-24",
+  "tipo": "projeto",
+  "titulo": "Governo apresentou MPV 1409/2026",
+  "texto": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$ 3.023.168.294,00, para o fim que especifica.",
+  "link": "https://www.camara.leg.br/propostas-legislativas/2668573",
+  "detectado": "2026-12-28"
+ },
+ {
   "chave": "prom-aplicativos-andamento-2026-12-20",
   "data": "2026-12-20",
   "tipo": "promessa",
