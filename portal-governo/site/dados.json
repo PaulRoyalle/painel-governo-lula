@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T17:23+00:00",
+ "gerado_em": "2026-12-29T23:46+00:00",
  "inicio_mandato": "2027-01-05",
  "inicio_feed": "2026-11-01",
  "indicadores": {
@@ -982,6 +982,10 @@
     [
      "2026-10-01",
      5.1
+    ],
+    [
+     "2026-11-01",
+     5.0
     ]
    ],
    "atualizado": "2026-12-29",
@@ -10481,7 +10485,7 @@
     "id": "economia",
     "nome": "Economia",
     "pergunta": "A economia vai bem?",
-    "nota": 8.1,
+    "nota": 8.2,
     "situacao": "bom",
     "itens": [
      {
@@ -10493,8 +10497,8 @@
      },
      {
       "nome": "Desemprego",
-      "nota": 9.9,
-      "valor": "5,1 % (out/2026)",
+      "nota": 10.0,
+      "valor": "5 % (nov/2026)",
       "explica": "Vale 10 com 5 e 0 com 12.",
       "situacao": "bom"
      },
@@ -10632,7 +10636,7 @@
    "2026-12-29",
    6.3,
    4.6,
-   8.1,
+   8.2,
    6.6,
    6.0
   ]

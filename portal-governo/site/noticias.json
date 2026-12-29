@@ -18,6 +18,15 @@
   "detectado": "2026-12-21"
  },
  {
+  "chave": "ind-desemprego-2026-11-01",
+  "data": "2026-12-29",
+  "tipo": "indicador",
+  "titulo": "Taxa de desemprego (PNAD Contínua): 5 % (nov/2026)",
+  "texto": "Antes: 5,1 (out/2026).",
+  "link": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=24369",
+  "detectado": "2026-12-29"
+ },
+ {
   "chave": "ind-endividamento-2026-10-01",
   "data": "2026-12-28",
   "tipo": "indicador",
