@@ -18,6 +18,15 @@
   "detectado": "2026-12-21"
  },
  {
+  "chave": "ind-divida_bruta-2026-11-01",
+  "data": "2026-12-30",
+  "tipo": "indicador",
+  "titulo": "Dívida bruta do governo geral: 83,61 % do PIB (nov/2026)",
+  "texto": "Antes: 83,28 (out/2026).",
+  "link": "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=13762",
+  "detectado": "2026-12-30"
+ },
+ {
   "chave": "ind-desemprego-2026-11-01",
   "data": "2026-12-29",
   "tipo": "indicador",
