@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T06:41+00:00",
+ "gerado_em": "2026-12-31T17:19+00:00",
  "inicio_mandato": "2027-01-05",
  "inicio_feed": "2026-11-01",
  "indicadores": {
@@ -1580,7 +1580,7 @@
      5.5501
     ],
     [
-     "2026-12-30",
+     "2026-12-31",
      5.6768
     ]
    ],
@@ -5781,6 +5781,81 @@
    "senado": {
     "situacao": "MATÉRIA DESPACHADA",
     "data": "2026-12-28",
+    "tramitando": "Sim",
+    "info": "PRAZOS"
+   },
+   "votacoes": [],
+   "promessas": [],
+   "do_executivo": true
+  },
+  "2668643": {
+   "id": "2668643",
+   "rotulo": "MPV 1412/2026",
+   "sigla": "MPV",
+   "numero": 1412,
+   "ano": 2026,
+   "ementa": "Altera a Lei Complementar nº 235, de 27 de agosto de 2026, para dispor sobre a apuração e o rateio da subvenção econômica aos produtores e às cooperativas de produtores de etanol hidratado e sobre o compartilhamento de dados e documentos fiscais para essa finalidade.",
+   "apresentacao": "2026-12-31",
+   "situacao_camara": null,
+   "ultima_tramitacao": "Apresentação de Proposição",
+   "despacho": "Publicação da Medida Provisória no Diário Oficial da União.",
+   "data_status": "2026-12-31",
+   "estagio": 1,
+   "situacao": "Em tramitação no Senado",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2668643",
+   "senado": {
+    "situacao": null,
+    "data": "",
+    "tramitando": "Sim",
+    "info": "PRAZOS"
+   },
+   "votacoes": [],
+   "promessas": [],
+   "do_executivo": true
+  },
+  "2668642": {
+   "id": "2668642",
+   "rotulo": "MPV 1411/2026",
+   "sigla": "MPV",
+   "numero": 1411,
+   "ano": 2026,
+   "ementa": "Abre crédito extraordinário, em favor do Ministério do Meio Ambiente e Mudança do Clima, no valor de R$ 15.900.000,00, para o fim que especifica.",
+   "apresentacao": "2026-12-30",
+   "situacao_camara": null,
+   "ultima_tramitacao": "Apresentação de Proposição",
+   "despacho": "Publicação da Medida Provisória no Diário Oficial da União.",
+   "data_status": "2026-12-30",
+   "estagio": 1,
+   "situacao": "Em tramitação no Senado",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2668642",
+   "senado": {
+    "situacao": null,
+    "data": "",
+    "tramitando": "Sim",
+    "info": "PRAZOS"
+   },
+   "votacoes": [],
+   "promessas": [],
+   "do_executivo": true
+  },
+  "2668641": {
+   "id": "2668641",
+   "rotulo": "MPV 1410/2026",
+   "sigla": "MPV",
+   "numero": 1410,
+   "ano": 2026,
+   "ementa": "Abre crédito extraordinário em favor do Ministério do Meio Ambiente e Mudança do Clima, no valor de R$ 87.191.935,00, para os fins que especifica.",
+   "apresentacao": "2026-12-30",
+   "situacao_camara": null,
+   "ultima_tramitacao": "Apresentação de Proposição",
+   "despacho": "Publicação da Medida Provisória no Diário Oficial da União.",
+   "data_status": "2026-12-30",
+   "estagio": 1,
+   "situacao": "Em tramitação no Senado",
+   "link": "https://www.camara.leg.br/propostas-legislativas/2668641",
+   "senado": {
+    "situacao": null,
+    "data": "",
     "tramitando": "Sim",
     "info": "PRAZOS"
    },
