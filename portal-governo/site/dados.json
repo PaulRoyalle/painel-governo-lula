@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T23:50+00:00",
+ "gerado_em": "2027-01-02T06:38+00:00",
  "inicio_mandato": "2027-01-05",
  "inicio_feed": "2026-11-01",
  "indicadores": {
@@ -204,11 +204,11 @@
      13.75
     ],
     [
-     "2027-01-01",
+     "2027-01-02",
      13.75
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": 0.0
   },
   "ipca12": {
@@ -600,7 +600,7 @@
      4.82
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": 0.19
   },
   "desemprego": {
@@ -992,7 +992,7 @@
      5.0
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": -0.1
   },
   "divida_bruta": {
@@ -1384,7 +1384,7 @@
      83.61
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": 0.33
   },
   "dolar": {
@@ -1588,7 +1588,7 @@
      5.6768
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": 0.127
   },
   "endividamento": {
@@ -1976,7 +1976,7 @@
      50.14
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": 0.13
   },
   "endividamento_sem_casa": {
@@ -2364,7 +2364,7 @@
      30.83
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": -0.01
   },
   "comprometimento": {
@@ -2752,7 +2752,7 @@
      28.92
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": -0.07
   },
   "inadimplencia_pf": {
@@ -3144,7 +3144,7 @@
      8.36
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": 0.15
   },
   "pib_4tri": {
@@ -3253,7 +3253,7 @@
      2.0
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": -0.3
   },
   "pib_tri": {
@@ -3362,7 +3362,7 @@
      -0.4
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": -0.7
   },
   "pobreza_extrema": {
@@ -3474,7 +3474,7 @@
      3
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": -0.8
   },
   "gini": {
@@ -3586,7 +3586,7 @@
      50.3
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": -1.2
   },
   "subalimentacao": {
@@ -3694,7 +3694,7 @@
      2.5
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": -0.2
   },
   "pib_per_capita": {
@@ -3806,7 +3806,7 @@
      9747.996
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": 181.251
   },
   "pobreza_aprendizagem": {
@@ -3830,7 +3830,7 @@
      46.898
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": -1.349
   },
   "capital_humano": {
@@ -3858,7 +3858,7 @@
      0.551
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": 0.005
   },
   "alfabetizacao_adultos": {
@@ -3962,7 +3962,7 @@
      95.09
     ]
    ],
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": 0.35
   },
   "idh": {
@@ -4232,7 +4232,7 @@
     ]
    ],
    "fonte": "Cálculo do portal: reajuste do mínimo ÷ IPCA de dezembro do ano anterior",
-   "atualizado": "2027-01-01",
+   "atualizado": "2027-01-02",
    "variacao": -0.13
   }
  },
@@ -10741,6 +10741,14 @@
   ],
   [
    "2027-01-01",
+   6.3,
+   4.6,
+   8.2,
+   6.6,
+   6.0
+  ],
+  [
+   "2027-01-02",
    6.3,
    4.6,
    8.2,
